@@ -1,8 +1,8 @@
 ---
 title: "Public Contribution Challenge"
 week: 13
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "20/20"
 assessor_score: "—"
 description: "Public artifact, evidence, context, response, dan reputation."
 categories: [Public, Contribution]
@@ -22,4 +22,189 @@ Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertang
 [Buka contoh fiktif Minggu 13](../examples/week-13.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Public character, target, dan objective
+
+Topik: Edukasi keamanan digital bagi mahasiswa dalam menghadapi tautan mencurigakan dan potensi phishing.
+
+Saya hadir sebagai **student contributor**, bukan sebagai ahli keamanan siber atau juru bicara resmi kampus. Kontribusi yang diberikan berupa edukasi dasar agar mahasiswa lebih berhati-hati ketika menerima pesan digital yang meminta informasi pribadi atau mengarahkan pengguna ke tautan tertentu.
+
+**Target public:** Mahasiswa yang menggunakan email, media sosial, platform pembelajaran, dan layanan digital untuk kegiatan akademik maupun komunikasi sehari-hari.
+
+**Objective:** Membantu mahasiswa mengenali tanda-tanda umum phishing, memahami pentingnya memeriksa sumber pesan, dan membangun kebiasaan melakukan verifikasi sebelum membuka tautan atau memberikan informasi pribadi.
+
+**Core meaning:** Jangan terburu-buru membuka tautan atau memberikan data pribadi. Periksa sumber, alamat situs, dan konteks pesan sebelum mengambil tindakan.
+
+### TAIDA Map
+
+| Tahap | Kondisi target | Strategi komunikasi |
+|---|---|---|
+| Target | Mahasiswa pengguna layanan digital | Menentukan audiens yang paling relevan |
+| Attention | Mahasiswa sering menerima pesan, tautan, dan pemberitahuan digital | Menggunakan pertanyaan yang dekat dengan pengalaman sehari-hari |
+| Interest | Mahasiswa ingin mengetahui cara mengenali pesan mencurigakan | Menjelaskan tanda-tanda umum phishing |
+| Desire | Mahasiswa ingin menjaga akun dan informasi pribadinya | Menawarkan langkah pemeriksaan yang sederhana |
+| Action | Mahasiswa memeriksa tautan dan tidak membagikan data sembarangan | Mengajak audiens menerapkan checklist keamanan digital |
+
+## Public artifact
+
+### Format dan konsep publikasi
+
+- Format: Carousel media sosial.
+- Jumlah: 3 panel.
+- Audiens: Mahasiswa.
+- Tujuan: Memberikan edukasi dasar mengenai phishing.
+- Gaya bahasa: Sederhana, informatif, tidak menakut-nakuti, dan tidak menyalahkan korban.
+
+### Copy carousel tiga panel
+
+**Panel 1 — Attention**
+
+"Sering menerima pesan berisi tautan hadiah, verifikasi akun, atau pemberitahuan mendesak?
+
+Jangan langsung klik!"
+
+**Panel 2 — Interest**
+
+"Kenali tanda-tanda pesan mencurigakan:
+
+- Alamat pengirim tidak sesuai dengan identitas yang diklaim.
+- Tautan menggunakan domain yang tidak dikenal atau menyerupai situs resmi.
+- Pesan meminta password, kode OTP, atau informasi pribadi.
+- Ada tekanan untuk segera mengklik atau memberikan data."
+
+**Panel 3 — Action**
+
+"Sebelum klik, lakukan 3 langkah:
+
+1. Periksa alamat pengirim dan domain situs.
+2. Konfirmasi informasi melalui kanal resmi.
+3. Jangan pernah membagikan password atau kode OTP.
+
+Berhenti sejenak dan periksa sebelum bertindak."
+
+### Caption publikasi
+
+Keamanan digital bukan hanya tentang teknologi, tetapi juga kebiasaan kita saat menggunakan layanan digital.
+
+Pesan yang terlihat meyakinkan belum tentu berasal dari sumber resmi. Karena itu, biasakan memeriksa alamat pengirim, memastikan domain situs, dan menghindari pemberian informasi pribadi melalui tautan yang tidak jelas.
+
+Jika menerima pesan yang mengatasnamakan suatu institusi, lakukan konfirmasi melalui kanal resmi institusi tersebut.
+
+Materi ini merupakan edukasi umum dan bukan pengganti panduan keamanan dari penyedia layanan.
+
+### Sumber evidence
+
+Materi disusun dengan mengacu pada sumber edukasi keamanan digital berikut:
+
+1. **Google Safety Center — Avoid and report phishing**
+   https://safety.google/security/security-tips/
+
+2. **Cybersecurity and Infrastructure Security Agency (CISA) — Recognize and Report Phishing**
+   https://www.cisa.gov/secure-our-world/recognize-and-report-phishing
+
+3. **Google Account Help — Avoid phishing and scams**
+   https://support.google.com/accounts/answer/1066447
+
+Sumber tersebut digunakan sebagai rujukan untuk menyusun penjelasan mengenai pesan mencurigakan, pemeriksaan tautan, dan perlindungan informasi pribadi.
+
+Setiap informasi teknis harus diperiksa kembali terhadap halaman sumber sebelum materi dipublikasikan. Tidak menggunakan data akun pribadi, alamat email individu, atau tangkapan layar yang mengandung informasi sensitif.
+
+### Batas klaim
+
+Materi tidak menyatakan bahwa semua pesan dari pengirim tidak dikenal pasti merupakan phishing. Materi juga tidak menjanjikan bahwa pemeriksaan sederhana dapat menghilangkan seluruh risiko serangan digital.
+
+Pesan difokuskan pada langkah pencegahan dasar dan pentingnya verifikasi melalui kanal resmi.
+
+## Context-collapse dan reputation check
+
+Sebelum publikasi, materi diperiksa dengan mempertimbangkan kemungkinan dibaca oleh mahasiswa, dosen, staf kampus, orang tua, maupun masyarakat umum.
+
+| Risiko | Dampak potensial | Tindakan pencegahan |
+|---|---|---|
+| Materi dianggap sebagai pengumuman resmi kampus | Kesalahpahaman mengenai kewenangan pembuat konten | Menyatakan bahwa materi merupakan kontribusi edukasi pribadi |
+| Contoh pesan dianggap berasal dari institusi tertentu | Menimbulkan tuduhan tanpa bukti | Menggunakan ilustrasi generik tanpa menyebut institusi |
+| Klaim keamanan terlalu mutlak | Audiens memperoleh rasa aman yang keliru | Menggunakan bahasa indikatif dan menyertakan batas klaim |
+| Informasi teknis kurang akurat | Menurunkan kepercayaan audiens | Memeriksa klaim melalui sumber resmi |
+| Komentar publik berisi informasi pribadi | Risiko kebocoran data | Tidak meminta audiens membagikan password, OTP, atau tangkapan layar sensitif |
+
+### Reputation Check
+
+Saya menghindari penggunaan kalimat yang menyalahkan korban phishing, seperti:
+
+"Pengguna tertipu karena kurang teliti."
+
+Kalimat tersebut diubah menjadi:
+
+"Pesan digital dapat dibuat menyerupai komunikasi resmi. Karena itu, setiap pengguna perlu memiliki kebiasaan memeriksa sumber sebelum memberikan informasi."
+
+Perubahan ini dilakukan agar komunikasi tidak menyudutkan korban dan tetap berfokus pada edukasi.
+
+Saya juga memastikan bahwa materi tidak menggunakan identitas institusi atau mengklaim memiliki kewenangan memberikan peringatan keamanan resmi.
+
+## Response dan correction
+
+Dalam evaluasi materi, salah satu pertanyaan yang perlu diantisipasi adalah:
+
+> "Kalau pesan berasal dari alamat email yang terlihat resmi, apakah berarti aman untuk dibuka?"
+
+Pertanyaan tersebut menunjukkan bahwa audiens dapat salah memahami pemeriksaan alamat pengirim sebagai satu-satunya cara menentukan keamanan pesan.
+
+### Correction Log
+
+| Bagian | Pesan awal | Perbaikan |
+|---|---|---|
+| Pemeriksaan pengirim | Periksa alamat pengirim | Periksa alamat pengirim, domain, dan konteks pesan |
+| Penilaian keamanan | Hindari pesan dari pengirim tidak dikenal | Jangan menyimpulkan keamanan hanya dari nama atau alamat pengirim |
+| Tindakan | Jangan klik tautan mencurigakan | Konfirmasi melalui kanal resmi sebelum memasukkan informasi |
+
+### Response Strategy
+
+Jika pertanyaan atau koreksi muncul setelah publikasi, respons dilakukan dengan langkah berikut:
+
+1. Membaca dan memahami pertanyaan audiens.
+2. Memeriksa apakah materi memang berpotensi menimbulkan salah tafsir.
+3. Membandingkan informasi dengan sumber resmi.
+4. Memperbaiki bagian yang kurang jelas atau kurang akurat.
+5. Menyampaikan koreksi secara terbuka agar audiens mengetahui perubahan informasi.
+
+Koreksi tidak dilakukan dengan menyalahkan audiens, tetapi dengan memperbaiki kualitas pesan yang disampaikan.
+
+### Evaluation Indicators
+
+Keberhasilan kontribusi publik tidak hanya dinilai dari jumlah tayangan atau interaksi, tetapi juga dari:
+
+- Kejelasan pesan yang diterima audiens.
+- Pemahaman audiens terhadap tanda-tanda phishing.
+- Relevansi materi dengan kebutuhan mahasiswa.
+- Pertanyaan dan masukan yang muncul.
+- Ketepatan respons terhadap kesalahpahaman.
+- Konsistensi antara materi publikasi dan sumber rujukan.
+
+Jumlah engagement tidak dianggap sebagai bukti bahwa risiko phishing telah berhasil dikurangi.
+
+## Penggunaan AI
+
+AI digunakan sebagai alat bantu dalam proses penyusunan materi, bukan sebagai sumber utama fakta.
+
+Penggunaannya meliputi:
+
+1. Menghasilkan alternatif headline dan susunan pesan carousel.
+2. Menyederhanakan istilah keamanan digital agar mudah dipahami mahasiswa.
+3. Memeriksa kemungkinan klaim absolut dan kalimat yang berpotensi menyalahkan korban.
+4. Menyusun alternatif caption dan ajakan bertindak.
+5. Memeriksa konsistensi pesan antara carousel dan caption.
+
+Seluruh klaim faktual diperiksa kembali melalui sumber resmi. AI tidak digunakan untuk mengarang data engagement, testimoni audiens, atau hasil evaluasi.
+
+Keputusan akhir mengenai isi materi, sumber, dan koreksi tetap berada pada pembuat konten.
+
+## Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Public character, batas kewenangan, target audiens, dan objective dinyatakan secara jelas. |
+| Objective & State | 4 | TAIDA map menunjukkan perjalanan audiens dari attention hingga action dengan core meaning yang konsisten. |
+| Repertoire, Language & AI | 4 | Public artifact memiliki tiga panel, caption, sumber rujukan, bahasa sederhana, dan penggunaan AI yang diperiksa. |
+| Response & Adaptation | 4 | Potensi kesalahpahaman diidentifikasi, disertai correction log dan strategi respons yang jelas. |
+| Agreement, Action & Relationship | 4 | Ajakan bertindak jelas, reputasi dijaga, risiko context-collapse diperiksa, dan hubungan dengan audiens dijaga melalui respons serta koreksi. |
+
+**Total: 20/20 — Lanjut.**

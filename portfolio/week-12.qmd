@@ -1,8 +1,8 @@
 ---
 title: "Community Communication Challenge"
 week: 12
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "20/20"
 assessor_score: "—"
 description: "Framing, deliberation, sufficient agreement, dan collective action."
 categories: [Community, Deliberation]
@@ -12,14 +12,227 @@ categories: [Community, Deliberation]
 
 Memfasilitasi community communication melintasi perbedaan dan power menuju action yang layak.
 
-## Evidence wajib
+## Community person map
 
-- Community person map dan fact/story/value/position.
-- Sedikitnya tiga frames dan lima options.
-- Deliberation evidence, safeguard, action, dan review plan.
+Topik: Usulan penerapan sistem pemilahan sampah di lingkungan kampus untuk mengurangi sampah tercampur dan meningkatkan tanggung jawab bersama dalam menjaga kebersihan.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 12](../examples/week-12.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+Permasalahan yang diangkat adalah belum optimalnya pemilahan sampah di lingkungan kampus. Sampah organik, anorganik, dan residu masih berpotensi tercampur karena kebiasaan pengguna, keterbatasan fasilitas, serta belum meratanya pemahaman mengenai pengelolaan sampah.
 
-{{< include ../includes/evidence-template.md >}}
+Tujuan deliberasi adalah merancang sistem pemilahan sampah yang mudah diterapkan, tidak membebani satu kelompok, dan memperoleh dukungan dari berbagai pihak di lingkungan kampus.
+
+| Kelompok/person | Fact | Story | Value | Position awal |
+|---|---|---|---|---|
+| Mahasiswa | Sampah dari aktivitas perkuliahan dihasilkan setiap hari | Tempat sampah yang tersedia belum tentu mudah dipahami penggunaannya | Kebersihan dan kemudahan | Menyediakan tempat sampah terpilah di setiap area |
+| Petugas kebersihan | Petugas menangani sampah dari berbagai area kampus | Sampah yang sudah dipilah dapat kembali tercampur jika proses pengangkutan tidak terpisah | Efisiensi dan keselamatan kerja | Sistem pemilahan harus disesuaikan dengan proses pengangkutan |
+| Pengelola kampus | Fasilitas kebersihan membutuhkan anggaran dan pemeliharaan | Program harus dapat dijalankan secara berkelanjutan | Efisiensi anggaran dan ketertiban | Program dilakukan bertahap |
+| Organisasi mahasiswa | Mahasiswa dapat dilibatkan dalam kegiatan edukasi | Perubahan kebiasaan membutuhkan partisipasi dan komunikasi | Kepedulian dan partisipasi | Mengadakan kampanye pemilahan sampah |
+| Pengelola kantin | Aktivitas kantin menghasilkan sampah makanan dan kemasan | Pemilahan harus praktis agar tidak menghambat pelayanan | Kebersihan dan kelancaran usaha | Menyediakan fasilitas pemilahan yang mudah digunakan |
+
+### Analisis Community Power
+
+Setiap kelompok memiliki tingkat kewenangan dan pengaruh berbeda.
+
+Pengelola kampus memiliki kewenangan dalam penyediaan fasilitas dan kebijakan. Petugas kebersihan memiliki pengetahuan langsung mengenai proses pengumpulan dan pengangkutan sampah. Mahasiswa dan organisasi mahasiswa memiliki pengaruh terhadap perubahan perilaku pengguna. Pengelola kantin memiliki peran dalam mengendalikan sampah dari aktivitas penjualan makanan.
+
+Karena itu, proses deliberasi tidak boleh hanya didominasi pengelola kampus. Pengalaman petugas kebersihan dan kebutuhan pengguna fasilitas juga harus menjadi pertimbangan dalam keputusan.
+
+## Tiga frames dan lima options
+
+### Frames
+
+Tiga framing yang digunakan untuk membuka perspektif komunitas adalah:
+
+1. **Kebersihan dan Ketertiban Kampus**
+
+   Permasalahan dipandang sebagai kebutuhan menjaga lingkungan kampus tetap bersih dan nyaman. Frame ini menekankan kedisiplinan serta tanggung jawab pengguna fasilitas.
+
+2. **Efisiensi Pengelolaan Sampah**
+
+   Permasalahan dipandang sebagai kebutuhan memperbaiki proses pemilahan, pengumpulan, dan pengangkutan sampah agar lebih efektif serta tidak menambah beban operasional petugas.
+
+3. **Tanggung Jawab dan Kepedulian Bersama**
+
+   Permasalahan dipandang sebagai tanggung jawab seluruh komunitas kampus. Setiap pihak memiliki peran dalam mengurangi sampah dan membangun kebiasaan pemilahan.
+
+**Frame yang dipilih:** Tanggung Jawab dan Kepedulian Bersama.
+
+Frame ini dipilih karena tidak menyalahkan mahasiswa, petugas kebersihan, ataupun pengelola kampus secara sepihak. Fokus diarahkan pada pembagian tanggung jawab dan kerja sama untuk menghasilkan perubahan yang berkelanjutan.
+
+### Options
+
+Lima alternatif yang dipertimbangkan:
+
+1. **Penambahan tempat sampah terpilah.**
+
+   Menyediakan tempat sampah organik, anorganik, dan residu di titik strategis. Keuntungannya mempermudah pemilahan, tetapi membutuhkan biaya fasilitas dan pemeliharaan.
+
+2. **Kampanye edukasi pemilahan sampah.**
+
+   Mengadakan sosialisasi dan pemasangan informasi mengenai kategori sampah. Keuntungannya meningkatkan pemahaman, tetapi perubahan perilaku membutuhkan waktu.
+
+3. **Program pengurangan sampah sekali pakai.**
+
+   Mendorong penggunaan tumbler, wadah makan, dan perlengkapan yang dapat digunakan kembali. Keuntungannya mengurangi sumber sampah, tetapi membutuhkan penyesuaian kebiasaan.
+
+4. **Sistem koordinasi pemilahan dengan petugas kebersihan.**
+
+   Menyesuaikan kategori pemilahan dengan proses pengumpulan dan pengangkutan. Keuntungannya mencegah sampah terpilah kembali tercampur, tetapi membutuhkan koordinasi operasional.
+
+5. **Pilot project pemilahan sampah di satu area kampus.**
+
+   Menerapkan program dalam skala terbatas untuk mengevaluasi efektivitas sebelum diperluas. Keuntungannya mengurangi risiko dan mempermudah evaluasi, tetapi dampaknya pada tahap awal masih terbatas.
+
+### Evaluasi Options dan Trade-offs
+
+Alternatif penambahan fasilitas saja tidak cukup jika pengguna belum memahami cara pemilahan dan petugas tidak memiliki sistem pengangkutan yang sesuai.
+
+Kampanye edukasi juga tidak akan optimal jika fasilitas pendukung belum tersedia.
+
+Oleh karena itu, dipilih kombinasi pilot project, edukasi pemilahan, dan koordinasi operasional dengan petugas kebersihan.
+
+Trade-off yang diterima adalah program tidak langsung diterapkan di seluruh kampus. Sebagai gantinya, kelompok dapat menguji efektivitas sistem dalam skala kecil, mengidentifikasi kendala, dan memperbaiki mekanisme sebelum diperluas.
+
+## Deliberation evidence
+
+Deliberasi dilakukan dengan memberikan kesempatan kepada setiap kelompok untuk menyampaikan pengalaman, kepentingan, dan keberatan.
+
+Berikut rekonstruksi dialog deliberasi:
+
+> **Mahasiswa:** "Menurut saya, tempat sampah harus dibedakan berdasarkan jenisnya supaya mahasiswa lebih mudah memilah sampah."
+>
+> **Petugas kebersihan:** "Saya setuju, tetapi pemilahan harus sesuai dengan proses pengangkutan. Jika semuanya akhirnya dicampur kembali, fasilitas tersebut tidak akan efektif."
+>
+> **Pengelola kampus:** "Kita juga harus mempertimbangkan anggaran dan kemampuan pemeliharaan. Tidak mungkin langsung menyediakan fasilitas di seluruh area."
+>
+> **Organisasi mahasiswa:** "Kami bisa membantu edukasi, tetapi informasi harus sederhana agar mahasiswa memahami kategori sampah yang benar."
+>
+> **Pengelola kantin:** "Kami membutuhkan sistem yang praktis karena aktivitas kantin cukup padat. Pemilahan jangan sampai menghambat pelayanan."
+>
+> **Fasilitator:** "Berarti kita tidak hanya membutuhkan tempat sampah terpilah, tetapi juga sistem yang dapat dijalankan dari pengguna sampai proses pengangkutan. Bagaimana jika kita memulai pilot di satu area dengan edukasi dan koordinasi petugas?"
+>
+> **Petugas kebersihan:** "Saya bisa mendukung jika kategori sampah dan jadwal pengangkutannya sudah jelas."
+>
+> **Pengelola kampus:** "Program percontohan lebih memungkinkan untuk dievaluasi sebelum anggaran diperluas."
+>
+> **Organisasi mahasiswa:** "Kami bersedia membantu sosialisasi dan mengumpulkan masukan mahasiswa."
+>
+> **Mahasiswa:** "Saya setuju selama fasilitasnya mudah ditemukan dan petunjuknya jelas."
+
+### Deliberation Analysis
+
+Fasilitator menggunakan beberapa pendekatan:
+
+- **Round-robin:** Memberikan kesempatan yang seimbang kepada setiap kelompok untuk menyampaikan pendapat.
+- **Active listening:** Mendengarkan kebutuhan setiap stakeholder sebelum menyusun kesimpulan.
+- **Reframing:** Mengubah fokus dari sekadar penambahan tempat sampah menjadi sistem pengelolaan sampah yang terintegrasi.
+- **Inclusive communication:** Memastikan pengalaman petugas kebersihan dan pengguna fasilitas ikut dipertimbangkan.
+- **Summarizing:** Merangkum kepentingan bersama dan perbedaan pendapat sebelum menentukan alternatif.
+
+Masukan petugas kebersihan mengubah rancangan awal yang hanya berfokus pada penambahan fasilitas menjadi sistem pemilahan yang juga mempertimbangkan pengangkutan.
+
+## Sufficient agreement dan dissent
+
+Dalam skenario deliberasi ini, hasil kesepakatan adalah:
+
+- 15 dari 18 peserta menerima pilot project pemilahan sampah.
+- 2 peserta memilih abstain karena belum yakin terhadap kesiapan operasional.
+- 1 peserta menolak karena khawatir fasilitas tambahan tidak akan dipelihara secara konsisten.
+
+**Sufficient agreement:** Mayoritas peserta menerima pelaksanaan pilot project dengan syarat terdapat pembagian tanggung jawab, fasilitas yang memadai, edukasi, dan evaluasi berkala.
+
+**Specific disagreement:** Salah satu peserta mempertanyakan keberlanjutan program setelah tahap awal. Keberatan tersebut tetap dicatat dan dijadikan salah satu aspek yang harus dievaluasi.
+
+Keputusan tidak mengharuskan semua pihak memiliki pendapat yang sama. Kesepakatan cukup untuk memulai tindakan terbatas selama keberatan dan risiko tetap diperhatikan.
+
+## Safeguards
+
+Untuk menjaga keadilan dan memastikan program tidak menimbulkan beban yang tidak proporsional, ditetapkan safeguards berikut:
+
+1. Petugas kebersihan dilibatkan dalam penyusunan sistem pemilahan.
+2. Kategori sampah dibuat sederhana dan disertai petunjuk visual.
+3. Tidak memberikan sanksi kepada pengguna selama tahap edukasi awal.
+4. Tidak memberikan tanggung jawab tambahan kepada petugas tanpa koordinasi dan penyesuaian operasional.
+5. Keluhan dan masukan dapat disampaikan melalui saluran yang mudah diakses.
+6. Pengelola kampus mengevaluasi kebutuhan fasilitas dan biaya pemeliharaan.
+7. Hasil pilot dilaporkan secara transparan kepada komunitas kampus.
+
+## Collective action dan review plan
+
+### Collective Action
+
+| Action | Responsible person | Target |
+|---|---|---|
+| Menentukan area pilot | Pengelola kampus dan perwakilan mahasiswa | Sebelum program dimulai |
+| Menyediakan tempat sampah terpilah | Pengelola kampus | Sebelum pelaksanaan |
+| Menyusun petunjuk kategori sampah | Organisasi mahasiswa dan pengelola kampus | Sebelum sosialisasi |
+| Melaksanakan kampanye edukasi | Organisasi mahasiswa | Minggu pertama |
+| Menyesuaikan proses pengangkutan | Petugas kebersihan dan koordinator | Selama pilot |
+| Mengumpulkan masukan pengguna | Perwakilan mahasiswa | Selama pilot |
+| Mengevaluasi hasil program | Seluruh stakeholder | Setelah pilot selesai |
+
+### Review Plan
+
+Evaluasi dilakukan setelah program berjalan selama periode uji coba yang telah disepakati.
+
+Indikator evaluasi meliputi:
+
+- Tingkat penggunaan fasilitas pemilahan.
+- Kesesuaian sampah dengan kategori tempat sampah.
+- Kemudahan pengguna memahami petunjuk.
+- Kesesuaian sistem dengan proses pengangkutan.
+- Beban operasional petugas kebersihan.
+- Jumlah masukan dan keluhan dari pengguna.
+- Kebutuhan biaya pemeliharaan fasilitas.
+
+Hasil evaluasi digunakan untuk menentukan apakah program dapat diperluas, perlu diperbaiki, atau membutuhkan perubahan mekanisme.
+
+Tidak hanya keberhasilan pemilahan yang diukur, tetapi juga keberlanjutan sistem dan dampaknya terhadap seluruh kelompok yang terlibat.
+
+## Relationship review dan penggunaan AI
+
+### Relationship Review
+
+Proses deliberasi menunjukkan bahwa masalah komunitas tidak dapat diselesaikan hanya dengan melihat satu perspektif.
+
+Mahasiswa membutuhkan fasilitas yang mudah digunakan, petugas kebersihan membutuhkan sistem pengangkutan yang jelas, pengelola kampus mempertimbangkan anggaran, dan organisasi mahasiswa berperan dalam membangun kesadaran.
+
+Hal yang berjalan baik:
+
+- Berbagai kelompok dengan kepentingan berbeda dilibatkan.
+- Tidak ada stakeholder yang langsung disalahkan.
+- Masukan petugas kebersihan memengaruhi rancangan solusi.
+- Keberatan dan dissent tetap dicatat.
+- Kesepakatan disertai pembagian tanggung jawab dan evaluasi.
+
+Hal yang perlu diperbaiki:
+
+- Edukasi perlu dilakukan secara konsisten.
+- Fasilitas harus mudah dijangkau.
+- Koordinasi antara pengguna dan petugas perlu diperkuat.
+- Evaluasi perlu melibatkan seluruh kelompok, termasuk pihak yang kurang mendukung program.
+
+### Penggunaan AI
+
+AI digunakan untuk membantu:
+
+1. Mengidentifikasi perspektif dan kepentingan stakeholder.
+2. Menghasilkan alternatif framing permasalahan.
+3. Menyusun pilihan solusi dan mengidentifikasi trade-offs.
+4. Memeriksa apakah ringkasan deliberasi mempertahankan dissent.
+5. Meninjau kelengkapan safeguards dan indikator evaluasi.
+
+AI tidak digunakan untuk menentukan keputusan atas nama komunitas atau menggantikan pengalaman langsung stakeholder.
+
+Keputusan akhir tetap ditentukan melalui deliberasi dengan mempertimbangkan kebutuhan, kewenangan, keterbatasan, dan kesepakatan pihak yang terlibat.
+
+## Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Community person map mencakup mahasiswa, petugas kebersihan, pengelola kampus, organisasi mahasiswa, dan pengelola kantin dengan perbedaan akses, kepentingan, dan power. |
+| Objective & State | 4 | Fact, story, value, dan position dipisahkan untuk memahami perbedaan perspektif dan kebutuhan komunitas. |
+| Repertoire, Language & AI | 4 | Tiga frames, lima options, round-robin, active listening, reframing, dan penggunaan AI secara bertanggung jawab diterapkan. |
+| Response & Adaptation | 4 | Masukan petugas kebersihan mengubah rancangan dari penambahan fasilitas menjadi sistem pemilahan terintegrasi dengan pengangkutan. |
+| Agreement, Action & Relationship | 4 | Sufficient agreement, dissent, safeguards, collective action, review plan, dan relationship review didokumentasikan. |
+
+**Total: 20/20 — Lanjut.**

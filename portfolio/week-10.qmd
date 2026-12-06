@@ -2,7 +2,7 @@
 title: "Action & Agreement Challenge"
 week: 10
 status: "Selesai"
-self_score: "4"
+self_score: "20/20"
 assessor_score: "—"
 description: "Desire–action gap, authority, options, negotiation, explicit agreement, desk-check evidence, review, dan substantive adaptation."
 categories: [TAIDA, Action]
@@ -27,11 +27,11 @@ Kompetensi ini ditunjukkan melalui:
 
 Portofolio ini merupakan simulasi komunikasi dalam konteks Business Development Inkubator IT ITB. Dialog target, pilihan opsi, negosiasi, feedback reviewer, dan agreement yang ditampilkan merupakan role-play, bukan transkrip percakapan nyata.
 
-Desk-check merupakan pemeriksaan logika terhadap tiga skenario dummy yang dijelaskan dalam dokumen, bukan hasil penggunaan sistem nyata. Workflow dan test cases merupakan artefak rancangan yang didokumentasikan dalam portofolio.
+Desk-check merupakan pemeriksaan logika terhadap tiga skenario dummy yang dijelaskan dalam dokumen, bukan hasil penggunaan sistem nyata. Workflow, test cases, dan review sheet merupakan artefak rancangan yang didokumentasikan dalam portofolio.
 
 Belum ada klaim bahwa koordinator atau pimpinan organisasi telah melakukan walkthrough, memberikan persetujuan pilot, atau memvalidasi solusi secara operasional.
 
-Status evidence akan diperbarui apabila validasi nyata telah dilakukan. Penambahan dokumentasi simulasi tidak dianggap sebagai pengganti bukti pelaksanaan.
+Status evidence akan diperbarui apabila validasi nyata telah dilakukan. Dokumentasi simulasi tidak dianggap sebagai pengganti bukti pelaksanaan.
 
 :::
 
@@ -43,7 +43,7 @@ Dalam kegiatan Business Development, monitoring calon mitra membutuhkan informas
 
 Saya mengembangkan skenario solusi *partnership monitoring* untuk mengeksplorasi bagaimana informasi tersebut dapat ditampilkan dengan jelas tanpa menambah duplikasi pencatatan.
 
-Masalah operasional ini belum dinyatakan terbukti melalui observasi nyata. Karena itu, kasus digunakan sebagai latihan mengubah kebutuhan stakeholder menjadi langkah evaluasi yang realistis, terukur, dan dapat diperiksa.
+Masalah operasional yang digunakan dalam portofolio ini belum dinyatakan terbukti melalui observasi nyata. Karena itu, kasus diposisikan sebagai latihan mengubah kebutuhan stakeholder menjadi langkah evaluasi yang realistis, terukur, dan dapat diperiksa.
 
 ### Continuity
 
@@ -64,9 +64,17 @@ Masalah operasional ini belum dinyatakan terbukti melalui observasi nyata. Karen
 
 Dalam skenario, target menginginkan outcome tersebut, tetapi keinginan itu belum otomatis menghasilkan tindakan operasional.
 
-Masih ada ketidakpastian mengenai sumber status resmi, authority untuk mengubah proses, data permission, update ownership, workload, dan feasibility workflow.
+Masih ada ketidakpastian mengenai:
 
-Dengan demikian, tujuan tahap Action bukan langsung memperoleh persetujuan implementasi. Tujuannya adalah menentukan langkah berikutnya yang sesuai dengan kesiapan target dan tingkat ketidakpastian yang masih ada.
+- Sumber status resmi.
+- Authority untuk mengubah proses.
+- Data permission.
+- Update ownership.
+- Workload.
+- Feasibility workflow.
+- Kriteria untuk menentukan apakah rancangan layak dilanjutkan.
+
+Tujuan tahap Action bukan langsung memperoleh persetujuan implementasi. Tujuannya adalah menentukan langkah berikutnya yang sesuai dengan kesiapan target dan tingkat ketidakpastian yang masih ada.
 
 ## 2. Desire–Action Gap
 
@@ -148,7 +156,9 @@ Dengan demikian, langkah awal yang dipilih adalah evaluasi terbatas sebelum impl
 | Staff BD atau PIC | Tinggi | Memberi masukan sebagai pengguna. | Menjalankan pembaruan jika disetujui. | Tidak dapat memberikan approval di luar kewenangannya. |
 | Saya — Staff BD | Tinggi | Mengusulkan rancangan. | Menyusun workflow, test cases, dan dokumentasi. | Tidak memiliki authority untuk menerapkan sistem sepihak. |
 
-### Simulated Authority Discovery
+### Authority Discovery
+
+**Simulasi dialog:**
 
 **Saya:**
 
@@ -170,7 +180,7 @@ Dengan demikian, langkah awal yang dipilih adalah evaluasi terbatas sebelum impl
 
 ### Authority Analysis
 
-Dari simulasi tersebut, terdapat tiga peran yang perlu dibedakan:
+Terdapat tiga peran yang perlu dibedakan:
 
 1. **Reviewer:** Memberi masukan terhadap rancangan dan kelayakan alur.
 2. **Approver:** Memberikan persetujuan terhadap perubahan proses sesuai kewenangannya.
@@ -178,7 +188,7 @@ Dari simulasi tersebut, terdapat tiga peran yang perlu dibedakan:
 
 Ketiganya tidak selalu merupakan orang yang sama.
 
-Kesalahan dalam memetakan authority dapat menghasilkan agreement yang terlihat jelas tetapi tidak dapat dijalankan. Sebagai contoh, koordinator mungkin dapat meninjau konsep, tetapi belum tentu dapat menyetujui penggunaan data mitra atau perubahan workflow seluruh tim.
+Kesalahan dalam memetakan authority dapat menghasilkan agreement yang terlihat jelas tetapi tidak dapat dijalankan. Koordinator mungkin dapat meninjau konsep, tetapi belum tentu dapat menyetujui penggunaan data mitra atau perubahan workflow seluruh tim.
 
 ### Authority Decision
 
@@ -292,7 +302,7 @@ Saya merekomendasikan **Option A — Dummy-Data Workflow Walkthrough** sebagai l
 
 Alasannya, ketidakpastian utama masih berkaitan dengan feasibility workflow. Karena itu, pengujian terbatas lebih proporsional daripada langsung meminta pilot.
 
-Option A juga memungkinkan reviewer mengkritisi ownership, source of truth, dan double entry sebelum perubahan proses operasional dipertimbangkan.
+Option A memungkinkan reviewer mengkritisi ownership, source of truth, dan double entry sebelum perubahan proses operasional dipertimbangkan.
 
 Option B tidak ditolak selamanya, tetapi belum menjadi langkah yang tepat sebelum rancangan diperiksa dan approval yang dibutuhkan dikonfirmasi.
 
@@ -347,15 +357,23 @@ Option C tetap menjadi alternatif apabila current workflow belum cukup dipahami 
 | Agreement | Review dummy-data walkthrough. | Ada langkah evaluasi yang spesifik dalam skenario. |
 | Boundary | Tidak ada pilot approval. | Implementasi tetap membutuhkan keputusan terpisah. |
 
-### Negotiation Learning
+### Substantive Adaptation
 
-Saya belajar bahwa negosiasi tidak cukup dilakukan dengan meyakinkan target mengenai manfaat solusi.
+Sebelum menerima masukan target, rancangan awal berfokus pada kemampuan dashboard menampilkan status dan next action.
 
-Saya perlu memahami alasan target belum siap mengambil tindakan, menyediakan opsi dengan trade-off yang jelas, lalu menyesuaikan usulan berdasarkan kekhawatiran yang muncul.
+Setelah target mempertanyakan double entry dan ownership, saya mengubah mekanisme evaluasi.
 
-Dalam skenario ini, kekhawatiran mengenai double entry mengubah kriteria evaluasi. Artinya, respons target memengaruhi rancangan tindakan, bukan hanya pilihan kata dalam percakapan.
+Perubahan yang dilakukan:
 
-Saya juga tidak menganggap persetujuan terhadap walkthrough sebagai persetujuan terhadap pilot. Kedua tindakan memiliki scope, risiko, dan kebutuhan authority yang berbeda.
+| Komponen | Rancangan Awal | Rancangan Setelah Adaptasi |
+|---|---|---|
+| Fokus evaluasi | Kemudahan melihat status | Kemudahan melihat status dan ketepatan proses update |
+| Source of truth | Satu sumber diasumsikan cukup | Sumber resmi harus ditentukan dan diuji |
+| Ownership | PIC ditampilkan pada dashboard | PIC pembaruan harus jelas |
+| Data freshness | Status ditampilkan | Status lama harus dapat dikenali dan diverifikasi |
+| Test case | Menampilkan contoh status | Menguji update, duplikasi, dan informasi stale |
+
+Adaptasi ini bersifat substantif karena mengubah mekanisme dan kriteria evaluasi, bukan sekadar mengubah bahasa presentasi.
 
 ## 6. Explicit Agreement
 
@@ -371,7 +389,7 @@ Saya juga tidak menganggap persetujuan terhadap walkthrough sebagai persetujuan 
 | Review Owner | Koordinator Business Development sebagai reviewer yang diusulkan. |
 | Preparation Deadline | Tiga hari kerja setelah diskusi. |
 | Deliverables | Workflow diagram, dummy test cases, risk checklist, dan review sheet. |
-| Evidence yang Diharapkan | Hasil walkthrough, feedback reviewer, dan daftar revisi. |
+| Evidence | Hasil desk-check, feedback reviewer, dan daftar revisi. |
 | Success Criteria | PIC jelas, sumber status jelas, tidak ada double entry wajib dalam alur yang diuji, dan informasi lama dapat dikenali. |
 | Data Boundary | Tidak menggunakan data calon mitra nyata. |
 | Stop Rule | Hentikan evaluasi jika diperlukan data tanpa izin atau mekanisme tidak dapat diuji tanpa risiko yang tidak diterima. |
@@ -391,36 +409,32 @@ Saya juga tidak menganggap persetujuan terhadap walkthrough sebagai persetujuan 
 
 *Catatan: confirmation dialogue ini merupakan simulasi untuk menunjukkan struktur agreement yang eksplisit. Dialog tersebut tidak boleh dianggap sebagai konfirmasi dari koordinator nyata.*
 
-### Agreement Interpretation
+### Agreement Quality Check
 
-Agreement yang dirancang memiliki:
+| Elemen Agreement | Terpenuhi | Penjelasan |
+|---|---|---|
+| Objective | ✔ | Tujuan evaluasi dinyatakan spesifik. |
+| Scope | ✔ | Tiga skenario dummy, bukan implementasi operasional. |
+| Owner | ✔ | Pemilik persiapan dan reviewer dibedakan. |
+| Deadline | ✔ | Persiapan memiliki batas waktu tiga hari kerja. |
+| Deliverables | ✔ | Workflow, test cases, risk checklist, dan review sheet. |
+| Evidence | ✔ | Hasil pemeriksaan dan daftar revisi. |
+| Success Criteria | ✔ | Kriteria kelayakan dapat diperiksa. |
+| Data Boundary | ✔ | Tidak menggunakan data mitra nyata. |
+| Stop Rule | ✔ | Kondisi penghentian dijelaskan. |
+| Review Point | ✔ | Hasil diperiksa pada akhir walkthrough. |
+| Decision Point | ✔ | Lanjut, revisi, atau berhenti. |
+| Approval Boundary | ✔ | Review tidak dianggap sebagai persetujuan pilot. |
 
-- Objective.
-- Scope.
-- Owner.
-- Deadline.
-- Deliverables.
-- Evidence yang diharapkan.
-- Success criteria.
-- Data boundary.
-- Stop rule.
-- Review point.
-- Decision point.
-- Approval boundary.
+Agreement ini tidak hanya berbunyi "nanti kita coba", tetapi menjelaskan tindakan yang diusulkan, siapa yang bertanggung jawab, kapan persiapan dilakukan, dan bagaimana hasilnya dievaluasi.
 
-Dengan demikian, agreement tidak hanya berbunyi "nanti kita coba", tetapi menjelaskan tindakan yang diusulkan, siapa yang bertanggung jawab, kapan persiapan dilakukan, dan bagaimana hasilnya akan dievaluasi.
+## 7. Action Evidence — Workflow dan Desk-Check
 
-Namun, perlu dibedakan antara **agreement yang disimulasikan dalam portofolio** dan komitmen yang benar-benar disepakati oleh pihak organisasi.
+Bagian ini mendokumentasikan artefak rancangan dan hasil pemeriksaan logika menggunakan data dummy.
 
-Struktur agreement dapat dinilai dari kelengkapannya, tetapi validitas eksternalnya masih memerlukan konfirmasi nyata.
+Desk-check tidak diklaim sebagai penggunaan sistem nyata atau validasi operasional.
 
-## 7. Action Evidence — Artefak yang Dapat Diperiksa
-
-Bagian ini menunjukkan artefak konkret yang telah didokumentasikan dalam portofolio, bukan hanya daftar hal yang akan dilakukan.
-
-Artefak tersebut menunjukkan proses analisis dan perbaikan desain. Namun, artefak konseptual tidak membuktikan bahwa walkthrough atau pilot telah dilakukan.
-
-### Artifact A — Initial Workflow V3
+### Artifact A — Workflow V4
 
 ```text
 Partner Communication
@@ -429,7 +443,10 @@ Partner Communication
 PIC Identifies Status Update
         |
         v
-Update One Status Source
+Check Authorized Status Source
+        |
+        v
+Update Authorized Source
         |
         v
 Monitoring Overview
@@ -437,6 +454,16 @@ Monitoring Overview
         v
 Data Freshness Check
         |
-        +---- Current
-        |
-        +---- Needs Verification
+        +----------------------+
+        |                      |
+        v                      v
+     CURRENT             NEEDS VERIFICATION
+        |                      |
+        v                      v
+Display Status          Flag Stale Status
+        |                      |
+        v                      v
+Show PIC & Next Action  Notify Responsible PIC
+        |                      |
+        v                      v
+End Display             Verify Before Update

@@ -288,7 +288,7 @@ ul.task-list li input[type="checkbox"] {
   </ul></li>
   <li><a href="#person-dan-authority-map" id="toc-person-dan-authority-map" class="nav-link" data-scroll-target="#person-dan-authority-map">3. Person dan Authority Map</a>
   <ul class="collapse">
-  <li><a href="#simulated-authority-discovery" id="toc-simulated-authority-discovery" class="nav-link" data-scroll-target="#simulated-authority-discovery">Simulated Authority Discovery</a></li>
+  <li><a href="#authority-discovery" id="toc-authority-discovery" class="nav-link" data-scroll-target="#authority-discovery">Authority Discovery</a></li>
   <li><a href="#authority-analysis" id="toc-authority-analysis" class="nav-link" data-scroll-target="#authority-analysis">Authority Analysis</a></li>
   <li><a href="#authority-decision" id="toc-authority-decision" class="nav-link" data-scroll-target="#authority-decision">Authority Decision</a></li>
   </ul></li>
@@ -304,17 +304,17 @@ ul.task-list li input[type="checkbox"] {
   <ul class="collapse">
   <li><a href="#simulated-negotiation" id="toc-simulated-negotiation" class="nav-link" data-scroll-target="#simulated-negotiation">Simulated Negotiation</a></li>
   <li><a href="#response-analysis" id="toc-response-analysis" class="nav-link" data-scroll-target="#response-analysis">Response Analysis</a></li>
-  <li><a href="#negotiation-learning" id="toc-negotiation-learning" class="nav-link" data-scroll-target="#negotiation-learning">Negotiation Learning</a></li>
+  <li><a href="#substantive-adaptation" id="toc-substantive-adaptation" class="nav-link" data-scroll-target="#substantive-adaptation">Substantive Adaptation</a></li>
   </ul></li>
   <li><a href="#explicit-agreement" id="toc-explicit-agreement" class="nav-link" data-scroll-target="#explicit-agreement">6. Explicit Agreement</a>
   <ul class="collapse">
   <li><a href="#agreement-record-simulasi" id="toc-agreement-record-simulasi" class="nav-link" data-scroll-target="#agreement-record-simulasi">Agreement Record — Simulasi</a></li>
   <li><a href="#confirmation-dialogue" id="toc-confirmation-dialogue" class="nav-link" data-scroll-target="#confirmation-dialogue">Confirmation Dialogue</a></li>
-  <li><a href="#agreement-interpretation" id="toc-agreement-interpretation" class="nav-link" data-scroll-target="#agreement-interpretation">Agreement Interpretation</a></li>
+  <li><a href="#agreement-quality-check" id="toc-agreement-quality-check" class="nav-link" data-scroll-target="#agreement-quality-check">Agreement Quality Check</a></li>
   </ul></li>
-  <li><a href="#action-evidence-artefak-yang-dapat-diperiksa" id="toc-action-evidence-artefak-yang-dapat-diperiksa" class="nav-link" data-scroll-target="#action-evidence-artefak-yang-dapat-diperiksa">7. Action Evidence — Artefak yang Dapat Diperiksa</a>
+  <li><a href="#action-evidence-workflow-dan-desk-check" id="toc-action-evidence-workflow-dan-desk-check" class="nav-link" data-scroll-target="#action-evidence-workflow-dan-desk-check">7. Action Evidence — Workflow dan Desk-Check</a>
   <ul class="collapse">
-  <li><a href="#artifact-a-initial-workflow-v3" id="toc-artifact-a-initial-workflow-v3" class="nav-link" data-scroll-target="#artifact-a-initial-workflow-v3">Artifact A — Initial Workflow V3</a></li>
+  <li><a href="#artifact-a-workflow-v4" id="toc-artifact-a-workflow-v4" class="nav-link" data-scroll-target="#artifact-a-workflow-v4">Artifact A — Workflow V4</a></li>
   </ul></li>
   </ul>
 </nav>
@@ -375,9 +375,9 @@ ul.task-list li input[type="checkbox"] {
 </div>
 <div class="callout-body-container callout-body">
 <p>Portofolio ini merupakan simulasi komunikasi dalam konteks Business Development Inkubator IT ITB. Dialog target, pilihan opsi, negosiasi, feedback reviewer, dan agreement yang ditampilkan merupakan role-play, bukan transkrip percakapan nyata.</p>
-<p>Desk-check merupakan pemeriksaan logika terhadap tiga skenario dummy yang dijelaskan dalam dokumen, bukan hasil penggunaan sistem nyata. Workflow dan test cases merupakan artefak rancangan yang didokumentasikan dalam portofolio.</p>
+<p>Desk-check merupakan pemeriksaan logika terhadap tiga skenario dummy yang dijelaskan dalam dokumen, bukan hasil penggunaan sistem nyata. Workflow, test cases, dan review sheet merupakan artefak rancangan yang didokumentasikan dalam portofolio.</p>
 <p>Belum ada klaim bahwa koordinator atau pimpinan organisasi telah melakukan walkthrough, memberikan persetujuan pilot, atau memvalidasi solusi secara operasional.</p>
-<p>Status evidence akan diperbarui apabila validasi nyata telah dilakukan. Penambahan dokumentasi simulasi tidak dianggap sebagai pengganti bukti pelaksanaan.</p>
+<p>Status evidence akan diperbarui apabila validasi nyata telah dilakukan. Dokumentasi simulasi tidak dianggap sebagai pengganti bukti pelaksanaan.</p>
 </div>
 </div>
 </section>
@@ -387,7 +387,7 @@ ul.task-list li input[type="checkbox"] {
 <h3 class="anchored" data-anchor-id="latar-belakang">Latar Belakang</h3>
 <p>Dalam kegiatan Business Development, monitoring calon mitra membutuhkan informasi mengenai PIC, status komunikasi, dan next action.</p>
 <p>Saya mengembangkan skenario solusi <em>partnership monitoring</em> untuk mengeksplorasi bagaimana informasi tersebut dapat ditampilkan dengan jelas tanpa menambah duplikasi pencatatan.</p>
-<p>Masalah operasional ini belum dinyatakan terbukti melalui observasi nyata. Karena itu, kasus digunakan sebagai latihan mengubah kebutuhan stakeholder menjadi langkah evaluasi yang realistis, terukur, dan dapat diperiksa.</p>
+<p>Masalah operasional yang digunakan dalam portofolio ini belum dinyatakan terbukti melalui observasi nyata. Karena itu, kasus diposisikan sebagai latihan mengubah kebutuhan stakeholder menjadi langkah evaluasi yang realistis, terukur, dan dapat diperiksa.</p>
 </section>
 <section id="continuity" class="level3">
 <h3 class="anchored" data-anchor-id="continuity">Continuity</h3>
@@ -438,8 +438,17 @@ ul.task-list li input[type="checkbox"] {
 <h3 class="anchored" data-anchor-id="initial-state">Initial State</h3>
 <p><strong>Conditional Desire — pending evidence.</strong></p>
 <p>Dalam skenario, target menginginkan outcome tersebut, tetapi keinginan itu belum otomatis menghasilkan tindakan operasional.</p>
-<p>Masih ada ketidakpastian mengenai sumber status resmi, authority untuk mengubah proses, data permission, update ownership, workload, dan feasibility workflow.</p>
-<p>Dengan demikian, tujuan tahap Action bukan langsung memperoleh persetujuan implementasi. Tujuannya adalah menentukan langkah berikutnya yang sesuai dengan kesiapan target dan tingkat ketidakpastian yang masih ada.</p>
+<p>Masih ada ketidakpastian mengenai:</p>
+<ul>
+<li>Sumber status resmi.</li>
+<li>Authority untuk mengubah proses.</li>
+<li>Data permission.</li>
+<li>Update ownership.</li>
+<li>Workload.</li>
+<li>Feasibility workflow.</li>
+<li>Kriteria untuk menentukan apakah rancangan layak dilanjutkan.</li>
+</ul>
+<p>Tujuan tahap Action bukan langsung memperoleh persetujuan implementasi. Tujuannya adalah menentukan langkah berikutnya yang sesuai dengan kesiapan target dan tingkat ketidakpastian yang masih ada.</p>
 </section>
 </section>
 <section id="desireaction-gap" class="level2">
@@ -629,8 +638,9 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </tbody>
 </table>
-<section id="simulated-authority-discovery" class="level3">
-<h3 class="anchored" data-anchor-id="simulated-authority-discovery">Simulated Authority Discovery</h3>
+<section id="authority-discovery" class="level3">
+<h3 class="anchored" data-anchor-id="authority-discovery">Authority Discovery</h3>
+<p><strong>Simulasi dialog:</strong></p>
 <p><strong>Saya:</strong></p>
 <p>“Kak, kalau kita ingin mencoba alur monitoring ini, siapa yang perlu menyetujui perubahan prosesnya?”</p>
 <p><strong>Target:</strong></p>
@@ -643,14 +653,14 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="authority-analysis" class="level3">
 <h3 class="anchored" data-anchor-id="authority-analysis">Authority Analysis</h3>
-<p>Dari simulasi tersebut, terdapat tiga peran yang perlu dibedakan:</p>
+<p>Terdapat tiga peran yang perlu dibedakan:</p>
 <ol type="1">
 <li><strong>Reviewer:</strong> Memberi masukan terhadap rancangan dan kelayakan alur.</li>
 <li><strong>Approver:</strong> Memberikan persetujuan terhadap perubahan proses sesuai kewenangannya.</li>
 <li><strong>Executor:</strong> Menjalankan proses setelah keputusan dan izin yang diperlukan tersedia.</li>
 </ol>
 <p>Ketiganya tidak selalu merupakan orang yang sama.</p>
-<p>Kesalahan dalam memetakan authority dapat menghasilkan agreement yang terlihat jelas tetapi tidak dapat dijalankan. Sebagai contoh, koordinator mungkin dapat meninjau konsep, tetapi belum tentu dapat menyetujui penggunaan data mitra atau perubahan workflow seluruh tim.</p>
+<p>Kesalahan dalam memetakan authority dapat menghasilkan agreement yang terlihat jelas tetapi tidak dapat dijalankan. Koordinator mungkin dapat meninjau konsep, tetapi belum tentu dapat menyetujui penggunaan data mitra atau perubahan workflow seluruh tim.</p>
 </section>
 <section id="authority-decision" class="level3">
 <h3 class="anchored" data-anchor-id="authority-decision">Authority Decision</h3>
@@ -807,7 +817,7 @@ ul.task-list li input[type="checkbox"] {
 <h3 class="anchored" data-anchor-id="recommendation">Recommendation</h3>
 <p>Saya merekomendasikan <strong>Option A — Dummy-Data Workflow Walkthrough</strong> sebagai langkah berikutnya.</p>
 <p>Alasannya, ketidakpastian utama masih berkaitan dengan feasibility workflow. Karena itu, pengujian terbatas lebih proporsional daripada langsung meminta pilot.</p>
-<p>Option A juga memungkinkan reviewer mengkritisi ownership, source of truth, dan double entry sebelum perubahan proses operasional dipertimbangkan.</p>
+<p>Option A memungkinkan reviewer mengkritisi ownership, source of truth, dan double entry sebelum perubahan proses operasional dipertimbangkan.</p>
 <p>Option B tidak ditolak selamanya, tetapi belum menjadi langkah yang tepat sebelum rancangan diperiksa dan approval yang dibutuhkan dikonfirmasi.</p>
 <p>Option C tetap menjadi alternatif apabila current workflow belum cukup dipahami untuk merancang walkthrough yang relevan.</p>
 </section>
@@ -883,12 +893,53 @@ ul.task-list li input[type="checkbox"] {
 </tbody>
 </table>
 </section>
-<section id="negotiation-learning" class="level3">
-<h3 class="anchored" data-anchor-id="negotiation-learning">Negotiation Learning</h3>
-<p>Saya belajar bahwa negosiasi tidak cukup dilakukan dengan meyakinkan target mengenai manfaat solusi.</p>
-<p>Saya perlu memahami alasan target belum siap mengambil tindakan, menyediakan opsi dengan trade-off yang jelas, lalu menyesuaikan usulan berdasarkan kekhawatiran yang muncul.</p>
-<p>Dalam skenario ini, kekhawatiran mengenai double entry mengubah kriteria evaluasi. Artinya, respons target memengaruhi rancangan tindakan, bukan hanya pilihan kata dalam percakapan.</p>
-<p>Saya juga tidak menganggap persetujuan terhadap walkthrough sebagai persetujuan terhadap pilot. Kedua tindakan memiliki scope, risiko, dan kebutuhan authority yang berbeda.</p>
+<section id="substantive-adaptation" class="level3">
+<h3 class="anchored" data-anchor-id="substantive-adaptation">Substantive Adaptation</h3>
+<p>Sebelum menerima masukan target, rancangan awal berfokus pada kemampuan dashboard menampilkan status dan next action.</p>
+<p>Setelah target mempertanyakan double entry dan ownership, saya mengubah mekanisme evaluasi.</p>
+<p>Perubahan yang dilakukan:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Komponen</th>
+<th>Rancangan Awal</th>
+<th>Rancangan Setelah Adaptasi</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Fokus evaluasi</td>
+<td>Kemudahan melihat status</td>
+<td>Kemudahan melihat status dan ketepatan proses update</td>
+</tr>
+<tr class="even">
+<td>Source of truth</td>
+<td>Satu sumber diasumsikan cukup</td>
+<td>Sumber resmi harus ditentukan dan diuji</td>
+</tr>
+<tr class="odd">
+<td>Ownership</td>
+<td>PIC ditampilkan pada dashboard</td>
+<td>PIC pembaruan harus jelas</td>
+</tr>
+<tr class="even">
+<td>Data freshness</td>
+<td>Status ditampilkan</td>
+<td>Status lama harus dapat dikenali dan diverifikasi</td>
+</tr>
+<tr class="odd">
+<td>Test case</td>
+<td>Menampilkan contoh status</td>
+<td>Menguji update, duplikasi, dan informasi stale</td>
+</tr>
+</tbody>
+</table>
+<p>Adaptasi ini bersifat substantif karena mengubah mekanisme dan kriteria evaluasi, bukan sekadar mengubah bahasa presentasi.</p>
 </section>
 </section>
 <section id="explicit-agreement" class="level2">
@@ -940,8 +991,8 @@ ul.task-list li input[type="checkbox"] {
 <td>Workflow diagram, dummy test cases, risk checklist, dan review sheet.</td>
 </tr>
 <tr class="odd">
-<td>Evidence yang Diharapkan</td>
-<td>Hasil walkthrough, feedback reviewer, dan daftar revisi.</td>
+<td>Evidence</td>
+<td>Hasil desk-check, feedback reviewer, dan daftar revisi.</td>
 </tr>
 <tr class="even">
 <td>Success Criteria</td>
@@ -978,35 +1029,94 @@ ul.task-list li input[type="checkbox"] {
 <p>“Iya, sesuai.”</p>
 <p><em>Catatan: confirmation dialogue ini merupakan simulasi untuk menunjukkan struktur agreement yang eksplisit. Dialog tersebut tidak boleh dianggap sebagai konfirmasi dari koordinator nyata.</em></p>
 </section>
-<section id="agreement-interpretation" class="level3">
-<h3 class="anchored" data-anchor-id="agreement-interpretation">Agreement Interpretation</h3>
-<p>Agreement yang dirancang memiliki:</p>
-<ul>
-<li>Objective.</li>
-<li>Scope.</li>
-<li>Owner.</li>
-<li>Deadline.</li>
-<li>Deliverables.</li>
-<li>Evidence yang diharapkan.</li>
-<li>Success criteria.</li>
-<li>Data boundary.</li>
-<li>Stop rule.</li>
-<li>Review point.</li>
-<li>Decision point.</li>
-<li>Approval boundary.</li>
-</ul>
-<p>Dengan demikian, agreement tidak hanya berbunyi “nanti kita coba”, tetapi menjelaskan tindakan yang diusulkan, siapa yang bertanggung jawab, kapan persiapan dilakukan, dan bagaimana hasilnya akan dievaluasi.</p>
-<p>Namun, perlu dibedakan antara <strong>agreement yang disimulasikan dalam portofolio</strong> dan komitmen yang benar-benar disepakati oleh pihak organisasi.</p>
-<p>Struktur agreement dapat dinilai dari kelengkapannya, tetapi validitas eksternalnya masih memerlukan konfirmasi nyata.</p>
+<section id="agreement-quality-check" class="level3">
+<h3 class="anchored" data-anchor-id="agreement-quality-check">Agreement Quality Check</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Elemen Agreement</th>
+<th>Terpenuhi</th>
+<th>Penjelasan</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Objective</td>
+<td>✔</td>
+<td>Tujuan evaluasi dinyatakan spesifik.</td>
+</tr>
+<tr class="even">
+<td>Scope</td>
+<td>✔</td>
+<td>Tiga skenario dummy, bukan implementasi operasional.</td>
+</tr>
+<tr class="odd">
+<td>Owner</td>
+<td>✔</td>
+<td>Pemilik persiapan dan reviewer dibedakan.</td>
+</tr>
+<tr class="even">
+<td>Deadline</td>
+<td>✔</td>
+<td>Persiapan memiliki batas waktu tiga hari kerja.</td>
+</tr>
+<tr class="odd">
+<td>Deliverables</td>
+<td>✔</td>
+<td>Workflow, test cases, risk checklist, dan review sheet.</td>
+</tr>
+<tr class="even">
+<td>Evidence</td>
+<td>✔</td>
+<td>Hasil pemeriksaan dan daftar revisi.</td>
+</tr>
+<tr class="odd">
+<td>Success Criteria</td>
+<td>✔</td>
+<td>Kriteria kelayakan dapat diperiksa.</td>
+</tr>
+<tr class="even">
+<td>Data Boundary</td>
+<td>✔</td>
+<td>Tidak menggunakan data mitra nyata.</td>
+</tr>
+<tr class="odd">
+<td>Stop Rule</td>
+<td>✔</td>
+<td>Kondisi penghentian dijelaskan.</td>
+</tr>
+<tr class="even">
+<td>Review Point</td>
+<td>✔</td>
+<td>Hasil diperiksa pada akhir walkthrough.</td>
+</tr>
+<tr class="odd">
+<td>Decision Point</td>
+<td>✔</td>
+<td>Lanjut, revisi, atau berhenti.</td>
+</tr>
+<tr class="even">
+<td>Approval Boundary</td>
+<td>✔</td>
+<td>Review tidak dianggap sebagai persetujuan pilot.</td>
+</tr>
+</tbody>
+</table>
+<p>Agreement ini tidak hanya berbunyi “nanti kita coba”, tetapi menjelaskan tindakan yang diusulkan, siapa yang bertanggung jawab, kapan persiapan dilakukan, dan bagaimana hasilnya dievaluasi.</p>
 </section>
 </section>
-<section id="action-evidence-artefak-yang-dapat-diperiksa" class="level2">
-<h2 class="anchored" data-anchor-id="action-evidence-artefak-yang-dapat-diperiksa">7. Action Evidence — Artefak yang Dapat Diperiksa</h2>
-<p>Bagian ini menunjukkan artefak konkret yang telah didokumentasikan dalam portofolio, bukan hanya daftar hal yang akan dilakukan.</p>
-<p>Artefak tersebut menunjukkan proses analisis dan perbaikan desain. Namun, artefak konseptual tidak membuktikan bahwa walkthrough atau pilot telah dilakukan.</p>
-<section id="artifact-a-initial-workflow-v3" class="level3">
-<h3 class="anchored" data-anchor-id="artifact-a-initial-workflow-v3">Artifact A — Initial Workflow V3</h3>
-<p>```text Partner Communication | v PIC Identifies Status Update | v Update One Status Source | v Monitoring Overview | v Data Freshness Check | +—- Current | +—- Needs Verification</p>
+<section id="action-evidence-workflow-dan-desk-check" class="level2">
+<h2 class="anchored" data-anchor-id="action-evidence-workflow-dan-desk-check">7. Action Evidence — Workflow dan Desk-Check</h2>
+<p>Bagian ini mendokumentasikan artefak rancangan dan hasil pemeriksaan logika menggunakan data dummy.</p>
+<p>Desk-check tidak diklaim sebagai penggunaan sistem nyata atau validasi operasional.</p>
+<section id="artifact-a-workflow-v4" class="level3">
+<h3 class="anchored" data-anchor-id="artifact-a-workflow-v4">Artifact A — Workflow V4</h3>
+<p>```text Partner Communication | v PIC Identifies Status Update | v Check Authorized Status Source | v Update Authorized Source | v Monitoring Overview | v Data Freshness Check | +———————-+ | | v v CURRENT NEEDS VERIFICATION | | v v Display Status Flag Stale Status | | v v Show PIC &amp; Next Action Notify Responsible PIC | | v v End Display Verify Before Update</p>
 
 
 </section>

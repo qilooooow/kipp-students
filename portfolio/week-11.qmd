@@ -1,8 +1,8 @@
 ---
 title: "Multi-Person Negotiation Challenge"
 week: 11
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "20/20"
 assessor_score: "—"
 description: "Stakeholder map, interests, options, trade-offs, dan agreement."
 categories: [Negotiation, Stakeholder]
@@ -10,16 +10,227 @@ categories: [Negotiation, Stakeholder]
 
 ## Kompetensi target
 
-Memfasilitasi beberapa person dengan objective, constraint, authority, dan state berbeda.
+Memfasilitasi beberapa person dengan objective, constraint, authority, dan state berbeda melalui pemetaan stakeholder, identifikasi kepentingan, pengelolaan perbedaan pendapat, penyusunan alternatif, negosiasi trade-off, serta pembentukan agreement yang dapat dijalankan dan dievaluasi.
 
-## Evidence wajib
+## Stakeholder person map dan multi-state TAIDA
 
-- Stakeholder person map dan multi-state TAIDA.
-- Position–interest analysis, common ground, dan options.
-- Negotiation evidence, agreement/dissent, dan relationship review.
+Kasus yang digunakan adalah negosiasi pembagian tanggung jawab dalam proyek kelompok perkuliahan. Permasalahan muncul karena setiap anggota memiliki prioritas akademik, kapasitas waktu, kemampuan, dan ekspektasi kontribusi yang berbeda. Jika pembagian pekerjaan hanya ditentukan berdasarkan jumlah tugas, terdapat risiko ketimpangan beban kerja, keterlambatan, dan konflik antaranggota.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 11](../examples/week-11.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+Tujuan negosiasi adalah menghasilkan pembagian tanggung jawab yang adil, realistis, transparan, serta tetap memenuhi target penyelesaian proyek.
 
-{{< include ../includes/evidence-template.md >}}
+| Person | Position | Interest/constraint | Authority | State |
+|---|---|---|---|---|
+| Ketua kelompok | "Seluruh pekerjaan harus selesai tepat waktu dan sesuai standar" | Koordinasi, kualitas hasil, dan keberhasilan proyek | Mengatur koordinasi dan mengusulkan pembagian tugas | Desire |
+| Anggota A | "Saya membutuhkan bagian pekerjaan yang lebih ringan" | Memiliki keterbatasan waktu karena tugas mata kuliah lain | Menentukan kapasitas dan kesediaan kontribusi | Interest |
+| Anggota B | "Pembagian pekerjaan harus adil dan seimbang" | Tidak ingin terjadi ketimpangan beban kerja | Memberikan masukan dan menyetujui pembagian | Attention |
+| Anggota C | "Saya membutuhkan waktu lebih banyak untuk menyelesaikan bagian saya" | Membutuhkan waktu memahami materi dan menjaga kualitas | Menentukan estimasi waktu pengerjaan | Interest |
+| Anggota D | "Keputusan pembagian harus segera ditetapkan" | Menghindari keterlambatan dan ketidakpastian pekerjaan | Memberikan persetujuan terhadap kesepakatan | Desire |
+| Dosen pengampu | "Proyek harus memenuhi ketentuan akademik dan tenggat" | Kualitas akademik, kelengkapan, dan kedisiplinan | Menentukan standar penilaian dan tenggat resmi | Authority |
+
+### Analisis Multi-State TAIDA
+
+- **Attention:** Mengidentifikasi perbedaan posisi, kepentingan, dan keterbatasan setiap anggota. Perhatian utama diarahkan pada ketimpangan beban kerja, keterbatasan waktu, serta risiko keterlambatan proyek.
+- **Interest:** Menggali alasan di balik setiap posisi. Permintaan beban kerja lebih ringan tidak langsung dianggap sebagai kurangnya komitmen, tetapi dianalisis berdasarkan keterbatasan waktu dan kapasitas. Permintaan pembagian merata dipahami sebagai kebutuhan akan keadilan.
+- **Desire:** Membangun tujuan bersama berupa penyelesaian proyek tepat waktu, kualitas pekerjaan yang baik, dan pembagian tanggung jawab yang dapat diterima seluruh anggota.
+- **Action:** Memfasilitasi diskusi, menyusun beberapa alternatif pembagian tugas, membandingkan konsekuensi setiap alternatif, dan menegosiasikan kesepakatan berdasarkan kemampuan serta estimasi waktu pengerjaan.
+- **Follow-up:** Memantau perkembangan pekerjaan, mengevaluasi distribusi beban kerja, mengidentifikasi hambatan, dan melakukan penyesuaian berdasarkan kesepakatan apabila terjadi perubahan kondisi.
+
+### Common Ground
+
+Meskipun memiliki posisi yang berbeda, seluruh stakeholder mempunyai beberapa kepentingan yang sama:
+
+1. Proyek harus diselesaikan sesuai tenggat.
+2. Hasil pekerjaan harus memenuhi standar kualitas.
+3. Pembagian tanggung jawab harus dapat diterima dan dilaksanakan.
+4. Tidak boleh ada anggota yang menanggung beban secara tidak proporsional.
+5. Komunikasi dan koordinasi harus berjalan dengan jelas.
+6. Permasalahan selama pengerjaan harus dapat diselesaikan tanpa merusak hubungan kerja sama.
+
+Common ground tersebut digunakan sebagai dasar negosiasi. Fokus pembahasan tidak lagi pada siapa yang mendapatkan pekerjaan lebih sedikit atau lebih banyak, tetapi pada bagaimana seluruh pekerjaan dapat diselesaikan secara efektif dengan mempertimbangkan kapasitas masing-masing pihak.
+
+## Position–interest analysis, options, dan trade-offs
+
+### Position–Interest Analysis
+
+| Stakeholder | Position | Underlying Interest | Constraint |
+|---|---|---|---|
+| Ketua kelompok | Semua tugas harus selesai tepat waktu | Keberhasilan proyek dan koordinasi | Tidak dapat mengerjakan seluruh bagian sendiri |
+| Anggota A | Meminta beban lebih ringan | Keseimbangan antara tugas akademik | Keterbatasan waktu |
+| Anggota B | Menginginkan pembagian merata | Keadilan dan transparansi kontribusi | Khawatir terjadi ketimpangan |
+| Anggota C | Meminta waktu tambahan | Pemahaman materi dan kualitas pekerjaan | Membutuhkan waktu pengerjaan lebih panjang |
+| Anggota D | Menginginkan keputusan cepat | Kepastian dan efisiensi waktu | Tenggat semakin dekat |
+| Dosen pengampu | Tugas harus sesuai ketentuan | Kualitas dan pencapaian kompetensi | Tenggat dan standar akademik |
+
+Analisis menunjukkan bahwa posisi setiap stakeholder tidak selalu menggambarkan kepentingan sebenarnya. Oleh karena itu, negosiasi dilakukan dengan menggali alasan di balik setiap permintaan sebelum menentukan solusi.
+
+### Options
+
+Beberapa alternatif yang dipertimbangkan:
+
+1. **Option A — Equal task distribution**
+
+   Membagi jumlah pekerjaan secara sama kepada seluruh anggota. Keuntungannya adalah mudah diterapkan dan transparan. Kekurangannya, alternatif ini tidak memperhitungkan perbedaan tingkat kesulitan, kemampuan, dan waktu pengerjaan.
+
+2. **Option B — Skill-based distribution**
+
+   Membagi pekerjaan berdasarkan kemampuan masing-masing anggota. Keuntungannya adalah pekerjaan dapat dikerjakan oleh orang yang memiliki kompetensi paling sesuai. Kekurangannya adalah anggota tertentu berpotensi memperoleh beban lebih besar.
+
+3. **Option C — Workload-based distribution**
+
+   Membagi pekerjaan berdasarkan tingkat kesulitan, estimasi waktu, dan kapasitas setiap anggota. Keuntungannya adalah lebih realistis dan mempertimbangkan kondisi masing-masing pihak. Kekurangannya adalah membutuhkan diskusi serta estimasi yang lebih terperinci.
+
+4. **Option D — Flexible distribution with periodic review**
+
+   Menerapkan pembagian pekerjaan yang dapat disesuaikan berdasarkan perkembangan dan kendala. Keuntungannya adalah fleksibel terhadap perubahan kondisi. Kekurangannya adalah membutuhkan koordinasi dan evaluasi berkala.
+
+### Evaluation dan Trade-offs
+
+Kelompok memilih kombinasi Option C dan Option D karena keduanya mampu mengakomodasi perbedaan kapasitas sekaligus mempertahankan keadilan kontribusi.
+
+Trade-off yang diterima adalah proses pembagian tugas membutuhkan waktu diskusi lebih panjang dan setiap anggota harus memberikan laporan perkembangan secara konsisten. Sebagai gantinya, kelompok memperoleh pembagian yang lebih realistis, mengurangi risiko keterlambatan, dan meningkatkan transparansi tanggung jawab.
+
+## Negotiation evidence
+
+Berikut rekonstruksi dialog yang menggambarkan proses penggalian kepentingan, pengelolaan perbedaan posisi, dan penyusunan kesepakatan.
+
+> **Ketua:** "Sebelum menentukan pembagian tugas, saya ingin mengetahui kondisi masing-masing anggota. Kita perlu memastikan seluruh pekerjaan selesai tepat waktu tanpa memberikan beban yang tidak realistis."
+>
+> **Anggota A:** "Saya merasa kesulitan jika mendapatkan terlalu banyak bagian karena ada beberapa tugas mata kuliah lain yang juga harus diselesaikan."
+>
+> **Ketua:** "Berarti kendala utamanya adalah keterbatasan waktu, bukan keinginan untuk mengurangi kontribusi. Apakah ada jenis pekerjaan tertentu yang masih bisa kamu selesaikan dengan kapasitas waktu yang tersedia?"
+>
+> **Anggota A:** "Saya masih bisa mengerjakan bagian yang lebih terstruktur, tetapi membutuhkan pembagian yang jelas."
+>
+> **Anggota B:** "Saya setuju setiap orang memiliki kondisi berbeda, tetapi pembagiannya harus tetap adil. Jangan sampai ada anggota yang terus-menerus mendapatkan pekerjaan lebih banyak."
+>
+> **Ketua:** "Saya memahami kekhawatiran tersebut. Menurut saya, adil tidak selalu berarti jumlah bagian harus sama, tetapi waktu dan tingkat kesulitan pekerjaan juga harus diperhitungkan."
+>
+> **Anggota C:** "Saya membutuhkan waktu tambahan karena materi yang menjadi bagian saya cukup sulit dipahami."
+>
+> **Ketua:** "Apa yang paling membantu agar bagian tersebut tetap selesai sesuai target?"
+>
+> **Anggota C:** "Saya membutuhkan target pengerjaan bertahap dan kesempatan untuk bertanya jika mengalami kesulitan."
+>
+> **Anggota D:** "Saya setuju, tetapi keputusan harus segera dibuat agar kita tidak kehilangan waktu pengerjaan."
+>
+> **Ketua:** "Baik. Saya mengusulkan pembagian berdasarkan estimasi waktu dan tingkat kesulitan, kemudian kita melakukan evaluasi progres secara berkala. Jika ada anggota yang mengalami kendala, penyesuaian dapat dibahas bersama."
+>
+> **Anggota B:** "Saya bisa menerima usulan tersebut selama kontribusi setiap anggota tetap terlihat dan dievaluasi."
+>
+> **Anggota A:** "Saya setuju jika tanggung jawab yang diberikan sesuai dengan kapasitas waktu saya."
+>
+> **Anggota C:** "Saya setuju jika terdapat target progres yang jelas."
+>
+> **Anggota D:** "Saya setuju karena keputusan bisa segera dijalankan."
+
+### Analisis Proses Negosiasi
+
+Dalam negosiasi tersebut, ketua kelompok menggunakan beberapa pendekatan:
+
+- **Active listening:** Mendengarkan setiap stakeholder sebelum memberikan tanggapan.
+- **Reframing:** Mengubah pembahasan dari jumlah tugas menjadi kesesuaian beban berdasarkan tingkat kesulitan dan estimasi waktu.
+- **Interest-based negotiation:** Menggali kepentingan di balik posisi setiap anggota.
+- **Open-ended questioning:** Mengajukan pertanyaan untuk memahami kebutuhan dan menemukan alternatif.
+- **Summarizing:** Merangkum kesamaan kepentingan agar seluruh pihak memahami tujuan diskusi.
+- **Conflict management:** Memastikan perbedaan pendapat tidak berubah menjadi konflik personal.
+
+Pendekatan tersebut membantu menggeser negosiasi dari mempertahankan posisi masing-masing menjadi mencari solusi yang dapat diterapkan bersama.
+
+## Agreement, dissent, dan follow-up
+
+### Agreement
+
+Kesepakatan yang dihasilkan mencakup:
+
+1. Pembagian pekerjaan mempertimbangkan tingkat kesulitan, estimasi waktu, dan kapasitas setiap anggota.
+2. Setiap anggota memiliki tanggung jawab yang jelas dan dapat dievaluasi.
+3. Setiap anggota menyampaikan perkembangan pekerjaan secara berkala.
+4. Evaluasi dilakukan sebelum tenggat internal.
+5. Anggota yang mengalami kendala dapat mengajukan penyesuaian melalui diskusi.
+6. Hasil akhir diperiksa bersama sebelum dikumpulkan.
+7. Setiap perubahan pembagian pekerjaan harus diketahui dan disepakati pihak yang terdampak.
+
+### Specific Disagreement
+
+Perbedaan pendapat utama muncul pada pemahaman mengenai keadilan pembagian tugas.
+
+Anggota B menginginkan jumlah pekerjaan yang sama agar tidak terjadi ketimpangan. Sementara itu, anggota lain menganggap pembagian perlu mempertimbangkan kemampuan dan kapasitas waktu.
+
+Perbedaan tersebut tidak dihapus demi menciptakan consensus semu. Kelompok mempertahankan perhatian terhadap prinsip keadilan dengan menggunakan estimasi waktu, tingkat kesulitan, dan transparansi kontribusi sebagai dasar evaluasi.
+
+Dengan demikian, agreement tidak mengharuskan seluruh stakeholder memiliki pandangan yang identik. Kesepakatan dibangun berdasarkan solusi yang dapat diterima dan dijalankan bersama.
+
+### Action Plan
+
+| Action | Responsible person | Expected outcome |
+|---|---|---|
+| Menentukan pembagian pekerjaan | Ketua dan seluruh anggota | Tanggung jawab setiap anggota jelas |
+| Menyelesaikan bagian masing-masing | Seluruh anggota | Pekerjaan selesai sesuai tenggat internal |
+| Melaporkan perkembangan | Seluruh anggota | Hambatan diketahui lebih awal |
+| Mengidentifikasi pekerjaan yang tertunda | Ketua dan anggota terkait | Penyesuaian dapat dilakukan |
+| Menggabungkan seluruh pekerjaan | Ketua dan anggota yang ditunjuk | Dokumen proyek terintegrasi |
+| Memeriksa hasil akhir | Seluruh anggota | Kualitas dan kelengkapan terjaga |
+
+### Follow-up dan Evaluation Criteria
+
+Keberhasilan kesepakatan dievaluasi berdasarkan beberapa indikator:
+
+- Seluruh anggota memahami tanggung jawabnya.
+- Pekerjaan mengalami progres sesuai target.
+- Tidak terdapat ketimpangan beban yang tidak dibahas.
+- Kendala disampaikan sebelum menyebabkan keterlambatan.
+- Seluruh bagian berhasil diintegrasikan sebelum tenggat.
+- Setiap anggota memiliki kesempatan memberikan evaluasi terhadap pembagian pekerjaan.
+
+Jika indikator tersebut belum terpenuhi, kelompok akan melakukan diskusi ulang dan menyesuaikan pembagian berdasarkan kondisi aktual.
+
+## Relationship review dan AI
+
+### Relationship Review
+
+Proses negosiasi menunjukkan bahwa hubungan antarstakeholder perlu dijaga selama dan setelah pengambilan keputusan.
+
+Ketua kelompok berusaha memberikan kesempatan yang seimbang kepada setiap anggota untuk menyampaikan pendapat. Setiap perbedaan posisi ditanggapi dengan menggali kepentingan, bukan memberikan penilaian negatif terhadap individu.
+
+**Hal yang berjalan baik:**
+
+- Setiap anggota memperoleh kesempatan menyampaikan pendapat.
+- Kepentingan dan keterbatasan stakeholder dipertimbangkan.
+- Diskusi diarahkan pada tujuan bersama.
+- Perbedaan pendapat dikelola tanpa memaksakan consensus.
+- Keputusan mempertimbangkan konsekuensi bagi seluruh anggota.
+
+**Hal yang perlu diperbaiki:**
+
+- Diskusi sebaiknya dimulai lebih awal.
+- Estimasi waktu pengerjaan perlu dibuat lebih realistis.
+- Setiap anggota perlu melaporkan progres secara konsisten.
+- Ketua perlu memastikan seluruh pihak memahami tanggung jawab dan hasil kesepakatan.
+
+**Relationship improvement:**
+
+Hubungan kerja sama dipertahankan melalui komunikasi terbuka, transparansi kontribusi, evaluasi tanpa menyalahkan individu, dan kesediaan melakukan penyesuaian apabila kondisi berubah.
+
+### Penggunaan AI
+
+AI digunakan sebagai alat bantu sebelum negosiasi untuk:
+
+1. Mengidentifikasi kemungkinan kepentingan dan constraint stakeholder.
+2. Menghasilkan alternatif penyelesaian konflik.
+3. Mengidentifikasi potensi trade-off dari setiap alternatif.
+4. Membantu menyusun pertanyaan untuk menggali kepentingan.
+5. Mengevaluasi kejelasan agreement dan action plan.
+
+AI tidak digunakan untuk menentukan pihak yang benar, memutuskan pembagian pekerjaan, atau menggantikan kewenangan stakeholder. Opsi final tetap ditentukan berdasarkan kondisi nyata, kebutuhan, dan kesepakatan pihak yang terlibat.
+
+## Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Stakeholder dipetakan berdasarkan position, interest, constraint, authority, dan perbedaan karakteristik serta kebutuhan. |
+| Objective & State | 4 | Multi-state TAIDA digunakan untuk memahami perbedaan objective, prioritas, dan perkembangan kondisi stakeholder dari Attention hingga Follow-up. |
+| Repertoire, Language & AI | 4 | Active listening, reframing, open-ended questioning, summarizing, interest-based negotiation, dan penggunaan AI secara kritis diterapkan. |
+| Response & Adaptation | 4 | Strategi negosiasi disesuaikan berdasarkan keterbatasan waktu, tingkat kesulitan, kapasitas, dan perubahan kebutuhan stakeholder. |
+| Agreement, Action & Relationship | 4 | Agreement, specific dissent, trade-off, action plan, evaluation criteria, follow-up, dan relationship review dirumuskan secara jelas. |
+
+**Total: 20/20 — Lanjut.**

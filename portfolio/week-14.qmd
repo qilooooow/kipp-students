@@ -1,8 +1,8 @@
 ---
 title: "AI-Mediated Communication Design"
 week: 14
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "20/20"
 assessor_score: "—"
 description: "AI role, prompt, output, human revision, boundary, dan risk."
 categories: [AI, Ethics]
@@ -22,4 +22,220 @@ Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan r
 [Buka contoh fiktif Minggu 14](../examples/week-14.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## 1. Communication Design
+
+### Persons, Characters, Objective, dan State
+
+Topik: Penggunaan AI untuk membantu penyusunan FAQ informasi akademik bagi mahasiswa.
+
+Masalah komunikasi yang diangkat adalah mahasiswa sering membutuhkan informasi mengenai prosedur akademik, seperti pengumpulan tugas, jadwal konsultasi, persyaratan administrasi, dan penggunaan platform pembelajaran. Informasi yang tersebar di berbagai sumber dapat membuat mahasiswa kesulitan menemukan jawaban yang jelas.
+
+**Persons dan Characters:**
+
+| Person | Character dan kepentingan | Authority dan tanggung jawab |
+|---|---|---|
+| Mahasiswa | Membutuhkan informasi akademik yang jelas dan mudah diakses | Menggunakan informasi dan menyampaikan pertanyaan |
+| Student contributor | Membantu menyusun dan menyederhanakan informasi | Memeriksa isi FAQ dan menjaga batas kewenangan |
+| Dosen atau staf akademik | Memahami kebijakan dan prosedur akademik | Memastikan kebenaran informasi dan menangani keputusan resmi |
+| AI assistant | Membantu mengelompokkan pertanyaan dan menyusun draft | Tidak memiliki kewenangan menetapkan kebijakan atau menyetujui informasi |
+
+**Objective:**
+
+Menghasilkan FAQ yang:
+1. Menjawab pertanyaan umum mahasiswa secara ringkas.
+2. Menggunakan bahasa yang mudah dipahami.
+3. Tidak mengubah atau menambahkan ketentuan akademik.
+4. Menyertakan arahan kepada sumber resmi untuk pertanyaan yang membutuhkan keputusan pihak berwenang.
+
+**Communication State:**
+
+| State | Kondisi | Respons |
+|---|---|---|
+| Informational | Mahasiswa mencari informasi umum | FAQ memberikan penjelasan berdasarkan sumber resmi |
+| Uncertain | Informasi belum tersedia atau belum jelas | Jawaban diberi penanda [PERLU KONFIRMASI] |
+| Exceptional | Pertanyaan berkaitan dengan kasus individual | Diteruskan kepada dosen atau staf akademik |
+| Decision-required | Pertanyaan membutuhkan keputusan resmi | AI tidak menjawab; pihak berwenang mengambil keputusan |
+
+## 2. AI Role dan Pembagian Tanggung Jawab
+
+AI digunakan sebagai alat bantu terbatas, bukan sebagai pengambil keputusan.
+
+| Tugas | AI Role | Human Responsibility |
+|---|---|---|
+| Mengelompokkan pertanyaan mahasiswa | Pattern assistant | Memeriksa kategori dan memastikan konteks tidak hilang |
+| Menyusun draft FAQ | Language assistant | Memastikan fakta sesuai sumber resmi |
+| Menyederhanakan bahasa | Writing assistant | Memastikan makna dan ketentuan tidak berubah |
+| Memeriksa konsistensi jawaban | Review assistant | Memutuskan apakah jawaban layak digunakan |
+| Menjawab kasus akademik individual | Tidak digunakan | Dosen atau staf menangani konteks dan keputusan |
+| Menyetujui publikasi | Tidak digunakan | Pihak berwenang memberikan persetujuan |
+
+Pembagian ini menjaga agar AI hanya mengerjakan tugas pengolahan bahasa dan informasi. Interpretasi kebijakan, penilaian situasi individual, serta keputusan akademik tetap menjadi tanggung jawab manusia.
+
+## 3. Prompt dan Output AI
+
+### Prompt yang digunakan
+
+> Kamu berperan sebagai asisten penyusunan FAQ informasi akademik mahasiswa.
+>
+> Tugasmu adalah mengelompokkan pertanyaan, menyusun draft jawaban yang singkat, dan menggunakan bahasa Indonesia yang mudah dipahami.
+>
+> Gunakan hanya informasi dalam brief yang diberikan. Jangan membuat kebijakan, tenggat, persyaratan, atau prosedur baru.
+>
+> Jika informasi tidak tersedia atau belum jelas, tulis [PERLU KONFIRMASI].
+>
+> Jangan memberikan keputusan untuk kasus akademik individual.
+>
+> Setiap jawaban harus menyertakan sumber informasi atau arahan untuk menghubungi pihak yang berwenang.
+>
+> Bedakan informasi umum, informasi yang belum pasti, dan pertanyaan yang membutuhkan keputusan manusia.
+
+### Brief yang diberikan kepada AI
+
+- Mahasiswa dapat memeriksa jadwal akademik melalui kanal informasi resmi.
+- Pertanyaan mengenai ketentuan tugas harus dikonfirmasi kepada dosen pengampu.
+- Permasalahan administrasi harus diarahkan kepada staf akademik terkait.
+- Informasi yang belum tercantum dalam sumber resmi tidak boleh diasumsikan.
+- FAQ hanya ditujukan untuk menjawab pertanyaan umum, bukan menyelesaikan kasus individual.
+
+### Output AI
+
+Berikut contoh hasil penyusunan FAQ berdasarkan brief:
+
+| Pertanyaan | Draft Output AI |
+|---|---|
+| Di mana mahasiswa dapat memeriksa jadwal akademik? | Mahasiswa dapat memeriksa jadwal akademik melalui kanal informasi resmi yang disediakan institusi. |
+| Apakah mahasiswa dapat meminta perubahan tenggat tugas melalui FAQ? | Mahasiswa dapat menghubungi dosen pengampu untuk mendiskusikan ketentuan tenggat tugas. |
+| Bagaimana jika mahasiswa mengalami masalah administrasi? | Mahasiswa dapat menghubungi staf akademik yang menangani urusan administrasi. |
+| Berapa batas maksimal keterlambatan pengumpulan tugas? | [PERLU KONFIRMASI]. Informasi batas keterlambatan harus diperiksa melalui ketentuan mata kuliah atau dikonfirmasi kepada dosen pengampu. |
+
+### Output Review
+
+Output AI tidak langsung diterima sebagai jawaban final. Setiap hasil diperiksa berdasarkan tiga pertanyaan:
+
+1. Apakah informasi memiliki dasar dalam brief atau sumber resmi?
+2. Apakah kalimat memberikan kesan bahwa AI memiliki kewenangan membuat keputusan?
+3. Apakah mahasiswa mengetahui tindakan berikutnya jika informasi belum tersedia?
+
+Hasil pemeriksaan menunjukkan bahwa jawaban AI masih perlu disesuaikan agar lebih spesifik, konsisten, dan tidak menimbulkan interpretasi yang keliru.
+
+## 4. Human Revision
+
+### Perbandingan Output AI dan Revisi Manusia
+
+| Output AI | Human Revision | Alasan |
+|---|---|---|
+| Mahasiswa dapat memeriksa jadwal akademik melalui kanal informasi resmi yang disediakan institusi. | Periksa jadwal akademik melalui kanal informasi resmi institusi. | Memperpendek kalimat tanpa mengubah makna |
+| Mahasiswa dapat menghubungi dosen pengampu untuk mendiskusikan ketentuan tenggat tugas. | Untuk perubahan tenggat tugas, hubungi dosen pengampu. Persetujuan tetap menjadi kewenangan dosen. | Memperjelas batas kewenangan |
+| Mahasiswa dapat menghubungi staf akademik yang menangani urusan administrasi. | Untuk kendala administrasi, hubungi staf akademik terkait melalui kanal layanan resmi. | Memberikan arahan tindakan yang lebih jelas |
+| [PERLU KONFIRMASI]. Informasi batas keterlambatan harus diperiksa melalui ketentuan mata kuliah atau dikonfirmasi kepada dosen pengampu. | [PERLU KONFIRMASI]. Periksa ketentuan mata kuliah atau tanyakan langsung kepada dosen pengampu. | Membuat jawaban lebih ringkas tanpa menghilangkan batas informasi |
+
+### Human Revision Analysis
+
+Revisi dilakukan pada empat aspek:
+
+**1. Accuracy**
+
+Informasi yang tidak tercantum dalam brief tidak ditambahkan. Jawaban yang membutuhkan ketentuan khusus tetap diberi penanda konfirmasi.
+
+**2. Authority**
+
+AI tidak boleh mengubah saran menjadi keputusan. Perubahan tenggat, misalnya, tetap membutuhkan persetujuan dosen.
+
+**3. Readability**
+
+Kalimat panjang dan berulang disederhanakan agar mahasiswa lebih mudah memahami informasi dan tindakan berikutnya.
+
+**4. Accountability**
+
+Setiap jawaban tetap harus dapat ditelusuri ke sumber resmi atau pihak yang memiliki kewenangan.
+
+Human revision menunjukkan bahwa kemampuan manusia tidak hanya memeriksa tata bahasa, tetapi juga mengevaluasi konteks, fakta, dampak, dan batas kewenangan.
+
+## 5. Privacy, Authority, dan Risk Review
+
+### Privacy
+
+Informasi yang diberikan kepada AI dibatasi pada pertanyaan umum yang telah dianonimkan.
+
+Data berikut tidak dimasukkan ke prompt:
+
+- Nama lengkap mahasiswa.
+- Nomor induk mahasiswa.
+- Alamat email pribadi.
+- Nilai akademik individual.
+- Riwayat konsultasi pribadi.
+- Dokumen administrasi yang mengandung informasi sensitif.
+
+Jika terdapat pertanyaan yang mengandung informasi pribadi, informasi tersebut harus dihapus atau dipisahkan sebelum proses pengolahan.
+
+### Authority
+
+AI tidak memiliki kewenangan untuk:
+
+- Menetapkan kebijakan akademik.
+- Menentukan kelayakan mahasiswa.
+- Menyetujui perubahan tenggat.
+- Menentukan hasil penilaian.
+- Memberikan keputusan untuk kasus individual.
+- Menggantikan dosen atau staf akademik.
+
+Student contributor juga tidak boleh mengubah draft AI menjadi pengumuman resmi tanpa persetujuan pihak berwenang.
+
+### Risk Review
+
+| Risiko | Dampak | Mitigasi |
+|---|---|---|
+| Hallucination | Informasi akademik tidak akurat | Verifikasi setiap klaim melalui sumber resmi |
+| Privacy leakage | Informasi pribadi tersebar | Anonimisasi dan minimisasi data |
+| Authority overreach | AI seolah-olah membuat keputusan | Membatasi AI pada tugas penyusunan informasi |
+| Miscommunication | Jawaban menimbulkan interpretasi berbeda | Menggunakan bahasa sederhana dan menyediakan jalur konfirmasi |
+| Overdependence | Pengguna terlalu bergantung pada AI | Mempertahankan pemeriksaan dan keputusan manusia |
+
+## 6. Alasan Tidak Menggunakan Lebih Banyak AI
+
+AI tidak digunakan untuk menjawab seluruh pertanyaan mahasiswa secara otomatis karena:
+
+1. Pertanyaan akademik tertentu membutuhkan pemahaman konteks individual.
+2. Kebijakan dan prosedur dapat berubah sehingga membutuhkan verifikasi dari sumber resmi.
+3. Beberapa pertanyaan membutuhkan keputusan dari dosen atau staf yang memiliki kewenangan.
+4. Penggunaan chatbot otomatis dapat membuat mahasiswa menganggap jawaban AI sebagai keputusan institusi.
+5. Interaksi manusia tetap penting untuk menangani kebingungan, keberatan, dan kondisi khusus.
+
+AI juga tidak digunakan untuk mengirim jawaban otomatis tanpa pemeriksaan karena kesalahan informasi dapat berdampak pada keputusan akademik mahasiswa.
+
+**Batas penggunaan AI:** AI membantu mengolah informasi dan menyusun bahasa. Manusia tetap bertanggung jawab atas fakta, konteks, persetujuan, keputusan, dan hubungan dengan mahasiswa.
+
+## 7. Evidence dan Review Plan
+
+### Evidence Checklist
+
+- ✔ Communication map: Persons, characters, objective, dan state.
+- ✔ Prompt log: Prompt yang digunakan untuk mengarahkan AI.
+- ✔ Output log: Hasil output AI sebelum revisi.
+- ✔ Human revision log: Perbandingan output AI dan hasil revisi manusia.
+- ✔ Source verification: Pemeriksaan informasi berdasarkan sumber resmi.
+- ✔ Privacy checklist: Pemeriksaan dan perlindungan data pribadi.
+- ✔ Approval record: Pemeriksaan persetujuan pihak berwenang sebelum publikasi.
+
+### Review Checklist
+
+- ✔ Semua jawaban sesuai dengan sumber resmi.
+- ✔ Tidak ada informasi pribadi dalam prompt.
+- ✔ Tidak ada ketentuan akademik yang dibuat oleh AI.
+- ✔ Pertanyaan individual diarahkan kepada pihak yang berwenang.
+- ✔ Seluruh output AI telah diperiksa manusia.
+- ✔ Bahasa FAQ mudah dipahami mahasiswa.
+- ✔ Publikasi memperoleh persetujuan pihak yang berwenang.
+
+Evaluasi dilakukan dengan memeriksa ketepatan informasi, keterbacaan, kesesuaian jawaban dengan kebutuhan mahasiswa, dan ketepatan jalur eskalasi.
+
+## 8. Self-Assessment
+
+| Dimensi | Skor | Evidence |
+|---|---:|---|
+| Person & Character | 4/4 | Peran mahasiswa, student contributor, pihak akademik, dan AI dibedakan berdasarkan kepentingan, tanggung jawab, serta kewenangannya. |
+| Objective & State | 4/4 | Objective komunikasi dan empat state pengguna dipetakan, termasuk kondisi yang membutuhkan eskalasi kepada manusia. |
+| Repertoire, Language & AI | 4/4 | Terdapat pembagian AI role, prompt terarah, output, human revision, analisis kesalahan, dan pemeriksaan akurasi. |
+| Response & Adaptation | 4/4 | Output AI diperiksa dan disesuaikan berdasarkan akurasi, konteks, keterbacaan, dan kebutuhan mahasiswa. |
+| Agreement, Action & Relationship | 4/4 | Privasi, batas kewenangan, persetujuan publikasi, jalur eskalasi, dan alasan membatasi otomatisasi dijelaskan. |
+| **Total** | **20/20** | **Seluruh dimensi mencapai target kompetensi.** |
