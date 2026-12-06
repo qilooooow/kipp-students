@@ -21,3 +21,8 @@ Perbarui metadata di bagian atas setiap file `week-XX.qmd`. Nilai `status` yang 
 ::: {.callout-tip title="Butuh contoh?"}
 Lihat [contoh portfolio lengkap untuk Minggu 1–15](../examples/index.qmd). Semua contoh menggunakan mahasiswa, person, percakapan, dan artefak fiktif. Gunakan sebagai acuan mutu dan struktur, bukan sebagai jawaban untuk disalin.
 :::
+
+
+## Template UAS
+
+[Buka portfolio UAS Triune](UAS/index.qmd) untuk menautkan kontribusi, review, uji pengguna, showcase, dan refleksi individual. UAS dicatat terpisah dari capstone Minggu 15.
