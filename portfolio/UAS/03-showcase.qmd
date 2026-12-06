@@ -2,7 +2,7 @@
 title: "Showcase dan Hasil"
 ---
 
-[Indeks](index.qmd) · [Contoh](../../examples/UAS/03-showcase.qmd)
+[Indeks](index.qmd) · [Contoh](https://github.com/azral1962/kipp-students/blob/main/examples/UAS/03-showcase.qmd)
 
 
 **Tautan artefak/katalog dan bahan atau bukti showcase:** P-P02 di PR #28 <https://github.com/azral1962/kipp-triune-academic-commons/pull/28> · [Slide 5 menit P-P02](slide-p-p02.qmd) · [Paper TAIDA P-P02](paper-taida-p-p02.qmd)

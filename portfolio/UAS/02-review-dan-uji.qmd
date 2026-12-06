@@ -2,7 +2,7 @@
 title: "Review, Uji Pengguna, dan Revisi"
 ---
 
-[Indeks](index.qmd) · [Contoh](../../examples/UAS/02-review-dan-uji.qmd)
+[Indeks](index.qmd) · [Contoh](https://github.com/azral1962/kipp-students/blob/main/examples/UAS/02-review-dan-uji.qmd)
 
 
 **ID artefak, PR, dan hasil validasi:** P-P02 (06.03.02), PR #28 <https://github.com/azral1962/kipp-triune-academic-commons/pull/28>. Quality Gate P-P02 dicek pada 6 Desember 2026: semua butir terpenuhi kecuali review tim lain. Review Tim 01 masuk dan sudah ditindaklanjuti di v0.3; menunggu approve.

@@ -2,7 +2,7 @@
 title: "Penugasan dan Kontribusi"
 ---
 
-[Indeks](index.qmd) · [Contoh](../../examples/UAS/01-penugasan-kontribusi.qmd)
+[Indeks](index.qmd) · [Contoh](https://github.com/azral1962/kipp-students/blob/main/examples/UAS/01-penugasan-kontribusi.qmd)
 
 
 **Tim, tema, periode dan tautan repo resmi:** Tim 12 (pasangan Tim 11), Tema 06 AI for Academic Problem Solving, Desember 2026. Repo resmi: <https://github.com/azral1962/kipp-triune-academic-commons>. Kerja tim dilakukan di fork ketua (branch `tim-12/06-decision-support`) dan diajukan lewat PR #28.

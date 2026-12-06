@@ -2,7 +2,7 @@
 title: "Refleksi Individual"
 ---
 
-[Indeks](index.qmd) · [Contoh](../../examples/UAS/04-refleksi-individual.qmd)
+[Indeks](index.qmd) · [Contoh](https://github.com/azral1962/kipp-students/blob/main/examples/UAS/04-refleksi-individual.qmd)
 
 
 ## Aqila Zahra Athaya — 18225077

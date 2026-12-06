@@ -25,4 +25,4 @@ Indeks ini menghubungkan bukti kontribusi saya di Tim 12 pada repositori Triune.
 - [x] Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.
 - [x] Ubah metadata status menjadi **Siap dinilai** dan kirim indeks melalui kanal kelas.
 
-[Panduan UAS](../../lk/lk-UAS/index.qmd) · [Penilaian](../../assessment/uas.qmd)
+[Panduan UAS](https://github.com/azral1962/kipp-students/blob/main/lk/lk-UAS/index.qmd) · [Penilaian](https://github.com/azral1962/kipp-students/blob/main/assessment/uas.qmd)
