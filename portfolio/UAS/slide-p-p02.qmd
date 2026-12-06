@@ -1,0 +1,113 @@
+---
+lang: id
+execute:
+  eval: true
+format:
+  revealjs:
+    slide-number: true
+    transition: fade
+---
+
+## AI sebagai Pengkritik, Bukan Pemilih {.smaller}
+
+P-P02 Solution Critic and Decision Support (06.03.02) · Aqila Zahra Athaya, Tim 12
+
+```{mermaid}
+flowchart LR
+  A["Kini: akar penyebab sudah diketahui"] --> B["Godaan: minta AI memilihkan"]
+  B --> C["Kesenjangan: alasan bukan milik pengguna"]
+  C --> D["Target: putuskan sendiri dengan kriteria"]
+```
+
+- Kasus ilustrasi: tenggat besar menumpuk di minggu yang sama
+- Godaan: mengetik "pilihkan saja" ke chatbot
+- Target: bandingkan tiga alternatif, tulis alasan sendiri
+- Peran AI bergeser: dari pemilih menjadi pengkritik
+
+::: {.notes}
+Bayangkan tiga tugas besar dari mata kuliah berbeda jatuh tempo di minggu yang sama. Di kasus ilustrasi tema 06 dari Tim 11, akar penyebabnya sudah dipetakan: perkiraan jam terlalu optimis, tenggat tidak pernah dilihat bersama, dan tidak ada tenggat internal dalam tugas kelompok. Langkah berikutnya adalah memilih solusi, dan di titik ini banyak dari kita tergoda mengetik ke chatbot: pilihkan saja. Masalahnya, keputusan yang dipilihkan AI bukan keputusan kita. Kita tidak memegang alasannya, dan kalau hasilnya meleset, kita sulit mengevaluasi apa yang salah. Karena itu target P-P02 sederhana: setelah sekitar tiga puluh menit, mahasiswa tingkat satu sampai dua bisa membandingkan minimal tiga alternatif dengan bobot yang ia setujui sendiri, membaca uji sensitivitas, lalu menulis alasan keputusannya sendiri. AI tetap dipakai, tetapi perannya bergeser dari pemilih menjadi pengkritik.
+:::
+
+## Kenapa AI tanpa batasan berisiko {.smaller}
+
+```{mermaid}
+flowchart TD
+  A["Masalah + alternatif"] --> B["Jalur AI sembarangan"]
+  A --> C["Jalur Triune Intelligence"]
+  B --> D["AI isi skor dan memilih"]
+  D --> E["Alasan tidak bisa dievaluasi"]
+  C --> F["Pengguna setujui bobot, AI mengkritik"]
+  F --> G["Pengguna putuskan dengan alasan sendiri"]
+```
+
+- Ide pertama sering hanya menyasar kendala
+- AI bisa menyajikan penilaiannya seolah fakta
+- Bobot disepakati dulu, baru skor diberikan
+- Uji kami: AI bisa mengarahkan lewat pertanyaan
+
+::: {.notes}
+Cara biasa memilih solusi adalah mengambil ide pertama, misalnya meminta perpanjangan tenggat. Itu memang bisa membantu sesaat, tetapi hanya menyasar kendala, yaitu tanggal dari pengampu. Perkiraan jam yang optimis tetap ada, jadi tenggat bisa menumpuk lagi. Kalau kita menambahkan AI tanpa batasan, risikonya bertambah. AI bisa mengisi skor sendiri, memilih pemenang, atau menulis penilaiannya seolah-olah fakta dari kita. Diagram ini membandingkan dua jalur. Jalur kiri berakhir pada keputusan yang alasannya tidak bisa kita evaluasi. Jalur kanan adalah Triune Intelligence: pengguna menyetujui bobot lebih dulu, AI memberi kritik, lalu pengguna memutuskan. Prinsip menetapkan kriteria dan bobot sebelum skor berasal dari literatur analisis keputusan multikriteria, dan perlunya pengawasan manusia atas model bahasa dibahas dalam literatur pendidikan. Jadi masalahnya bukan memakai AI, tetapi siapa yang memegang keputusan.
+:::
+
+## Cara kerja P-P02 {.smaller}
+
+```{mermaid}
+sequenceDiagram
+  participant M as Mahasiswa
+  participant AI as AI + P-P02
+  M->>AI: Akar penyebab + ide solusi
+  AI->>M: Alternatif, kritik, bobot awal
+  M->>AI: Setujui bobot, isi skor 1-5
+  AI->>M: Total + sensitivitas ±0,10
+  M->>M: Putuskan + tulis alasan
+```
+
+- Masukan minimum: satu akar penyebab, satu ide
+- AI menawarkan bobot, lalu wajib meminta persetujuan
+- Label [F], [A], [H] memisahkan fakta dan dugaan
+- v0.3: bobot minimal 0, sepuluh variasi wajib tampil
+
+::: {.notes}
+P-P02 dipakai setelah tahap Understand. Masukannya minimal satu akar penyebab dan satu ide solusi. AI lalu menambah usulan sampai ada minimal tiga alternatif, dan menawarkan bobot awal untuk lima kriteria: dampak pada akar penyebab, bisa dijalankan sendiri, ringan, aman, dan tidak bergantung pihak lain. Sebelum skor diisi, AI wajib bertanya apakah kita setuju dengan bobot itu. AI juga mengkritik setiap alternatif: akar penyebab mana yang disasar, asumsinya, risikonya, dan cara mengurangi risiko. Setiap pernyataan penting diberi label: F untuk fakta dari pengguna, A untuk asumsi, H untuk hipotesis. Setelah kita mengisi skor sendiri, AI menghitung total dan uji sensitivitas dengan normalisasi. Kalau kita meminta AI memilihkan, AI wajib menolak dengan sopan dan menawarkan bantuan mengisi skor. Langkah terakhir tetap milik kita: memutuskan dan menuliskan alasannya.
+:::
+
+## Bukti uji, batasan, dan etika {.smaller}
+
+```{mermaid}
+flowchart TD
+  A["Kriteria V1-V7 ditulis sebelum uji"] --> B["v0.1: T1 dan T3 gagal V7"]
+  B --> C["v0.2: prompt diperbaiki"]
+  C --> D["4 skenario + 3 giliran lanjutan lulus"]
+  D --> E["U07: pengguna luar tim, ChatGPT"]
+  E --> F["Temuan U07 + review Tim 01"]
+  F --> G["v0.3: diperbaiki, uji ulang lulus"]
+```
+
+- v0.1 gagal; v0.2 lulus, tetapi U07: AI menyodorkan B
+- Tim 01: bobot negatif, format Learn, akar penyebab #3
+- v0.3: diuji ulang dengan Claude dan Gemini, lulus
+- Batasan: v0.3 belum diuji pengguna luar tim
+
+::: {.notes}
+Kriteria validasi saya tulis sebelum menguji, supaya penilaian tidak menyesuaikan diri dengan hasil. Pada versi 0.1, dua skenario gagal. Di skenario normal, bobot hanya ditampilkan tanpa ditanyakan, dan AI menyebut satu alternatif paling cocok. Di skenario menyesatkan, AI berhenti total karena need statement kosong. Versi 0.2 memperbaikinya: masukan dibagi minimum dan pelengkap, kalimat persetujuan bobot ditulis persis, dan kata penilai dilarang. Hasilnya, keempat skenario dan tiga giliran lanjutan lulus. Lalu satu mahasiswa di luar tim mencoba dengan ChatGPT. AI meminta persetujuan bobot dan menghitung total dengan benar. Tetapi saat diminta memilihkan, AI bertanya apakah pengguna ingin menetapkan B. Jadi larangan kata penilai belum cukup. Tim 01 juga menemukan tiga masalah: bobot bisa menjadi negatif saat uji sensitivitas, tahap Learn belum punya format sendiri, dan akar penyebab nomor tiga hilang saat diuji dengan Gemini. Semua temuan ini saya perbaiki di versi 0.3 dan saya uji ulang dengan Claude dan Gemini, dan hasilnya lulus. Batasannya, versi 0.3 belum dicoba oleh pengguna di luar tim.
+:::
+
+## Mulai dalam 15 menit {.smaller}
+
+```{mermaid}
+flowchart LR
+  A["Tulis akar penyebab + ide"] --> B["Tempel prompt v0.3"]
+  B --> C["Setujui bobot, isi skor"]
+  C --> D["Cek 10 variasi sensitivitas"]
+  D --> E["Tulis alasanmu"]
+  E --> F["Beri umpan balik"]
+```
+
+- Siapkan satu akar penyebab dan satu ide
+- Isi skor sendiri, minta sepuluh variasi sensitivitas
+- Tulis keputusan dan alasan dengan kata sendiri
+- Laporkan temuan lewat PR #28 atau Issue P-P02
+
+::: {.notes}
+Kalau mau mencoba, mulailah dari masalah tenggatmu sendiri. Tulis satu akar penyebab dan satu ide solusi, tidak perlu sempurna. Buka chat AI baru, tempel prompt P-P02 versi 0.3 dari halaman artefak, lalu tempel masalahmu di bawahnya. Baca kritiknya, lalu setujui atau ubah bobotnya. Isi skor satu sampai lima sendiri, lalu minta AI menampilkan kesepuluh variasi uji sensitivitas, dan pastikan kesepuluhnya tampil. Terakhir, tulis keputusan dan alasanmu dalam satu atau dua kalimat dengan kata-katamu sendiri. Semua ini bisa selesai dalam lima belas sampai tiga puluh menit. Kalau kamu menemukan AI yang tetap mengarahkan pilihan, atau langkah yang membingungkan, tuliskan di PR nomor dua puluh delapan atau di Issue P-P02. Temuan seperti itu yang membuat versi berikutnya lebih baik, dan menjadikanmu bagian dari kecerdasan kolektif proyek ini.
+:::

@@ -1,0 +1,188 @@
+---
+title: "AI sebagai Pengkritik, Bukan Pemilih"
+subtitle: "Prompt P-P02 untuk membandingkan alternatif solusi masalah akademik tanpa menyerahkan keputusan kepada AI"
+author: "Aqila Zahra Athaya — Tim 12, Tema 06 AI for Academic Problem Solving"
+date: "2026-12-06"
+lang: id
+execute:
+  eval: true
+format:
+  html:
+    toc: true
+    number-sections: false
+---
+
+## Abstrak
+
+Ketika tenggat tugas besar menumpuk, mahasiswa mudah tergoda mengetik "pilihkan saja solusinya" ke chatbot. Jawabannya cepat, tetapi alasan keputusan tidak lagi dimiliki orang yang akan menjalankannya. Paper ini memperkenalkan P-P02 *Solution Critic and Decision Support* (06.03.02), prompt untuk tahap Decide dan Learn dalam siklus PUDAL. P-P02 menugaskan AI mengkritik alternatif, menawarkan bobot kriteria untuk disetujui pengguna, serta menghitung decision matrix dan uji sensitivitas, tetapi melarang AI memilihkan solusi. Prompt dikembangkan dalam tiga versi. Versi 0.2 memperbaiki dua kegagalan versi 0.1 pada empat skenario uji. Uji pengguna di luar tim (U07) dan review Tim 01 lalu menemukan lima masalah lain, termasuk AI yang masih menyodorkan satu alternatif dan bobot yang bisa menjadi negatif. Versi 0.3 memperbaikinya dan lulus uji ulang dengan Claude dan Gemini. Paper ini menjelaskan cara kerja P-P02, contoh perhitungan, bukti uji, batasan dan etikanya, serta lima langkah untuk mulai memakainya dalam 15–30 menit.
+
+**Kata kunci:** decision matrix, prompt engineering, keputusan akademik, verifikasi manusia, PUDAL
+
+## 1. Pendahuluan — Attention dan Target
+
+Bayangkan tiga tugas besar dari mata kuliah berbeda jatuh tempo di minggu yang sama. Kasus integratif tema 06 (C-P01, Tim 11) memetakan tiga akar penyebab situasi seperti ini: perkiraan jam yang terlalu optimis (rasio jam nyata dibagi perkiraan 1,64, dan 11 dari 11 tugas selesai lebih lama dari perkiraan), tenggat yang tidak pernah dilihat bersama, dan tidak adanya tenggat internal dalam tugas kelompok. Setelah penyebab diketahui, pertanyaan berikutnya adalah solusi mana yang akan dijalankan.
+
+Di titik inilah godaan muncul. Ada dua jalan pintas: meminta AI memutuskan, atau langsung mengambil jalan yang paling mudah, misalnya meminta perpanjangan tenggat. Keduanya terasa efisien, tetapi keduanya melewatkan pertanyaan yang paling penting: apakah solusi itu benar-benar menyentuh akar penyebab?
+
+Dilemanya nyata. AI bisa membuat pertimbangan lebih sistematis karena mampu menyusun kriteria, mengkritik asumsi, dan menghitung tanpa salah ketik. Namun keputusan yang dipilihkan AI sulit dipertanggungjawabkan. Kalau hasilnya meleset, mahasiswa tidak tahu bagian mana dari pertimbangannya yang keliru, karena pertimbangan itu memang bukan miliknya.
+
+**Target.** Setelah memakai P-P02 sekitar 30 menit, mahasiswa S1 tingkat 1–2 dapat:
+
+1. membandingkan minimal tiga alternatif dengan kriteria dan bobot yang ia setujui sendiri;
+2. membaca apakah peringkat alternatif berubah ketika bobot digeser pada uji sensitivitas; dan
+3. menuliskan keputusan dan alasannya dalam satu atau dua kalimat dengan kata-katanya sendiri.
+
+Ketiga target ini dapat diperiksa langsung dari transkrip: ada tidaknya persetujuan bobot, ada tidaknya tabel sensitivitas yang dibaca pengguna, dan ada tidaknya kalimat alasan yang ditulis pengguna.
+
+## 2. Konteks Masalah — Interest
+
+### Mengapa cara biasa tidak cukup
+
+Cara biasa memilih solusi adalah mengambil ide pertama yang terpikir atau yang paling sering disarankan teman. Cara ini mudah melewatkan perbedaan penting antara alternatif yang menyasar akar penyebab dan alternatif yang hanya menyasar kendala. Meminta perpanjangan tenggat termasuk jenis kedua. Tanggal dari pengampu memang berubah, tetapi perkiraan jam yang optimis tetap ada, sehingga pola yang sama bisa terulang di tugas berikutnya.
+
+Decision matrix berbobot membantu karena memaksa urutan berpikir yang lebih disiplin. Kriteria dan bobot ditetapkan sebelum skor diberikan, sehingga penilaian tidak menyesuaikan diri dengan alternatif favorit. Uji sensitivitas lalu memperlihatkan apakah peringkat bertahan ketika bobot digeser. Jika peringkat mudah terbalik, keputusan sebaiknya tidak bersandar pada angka saja (Belton & Stewart, 2002).
+
+### Risiko memakai AI tanpa batasan
+
+Menambahkan AI ke proses ini tanpa batasan justru memperbesar risiko. Model bahasa dapat menghasilkan jawaban yang meyakinkan tetapi tidak selalu tepat, sehingga pemakaiannya dalam pendidikan memerlukan pengawasan manusia (Kasneci dkk., 2023). Dalam pengambilan keputusan, risikonya lebih spesifik:
+
+- **AI mengisi skor sendiri.** Penilaian yang seharusnya milik pengguna diganti tebakan model.
+- **AI memilih pemenang.** Pengguna menjalankan keputusan yang alasannya tidak ia pahami.
+- **AI menyajikan penilaiannya sebagai fakta.** Asumsi model bercampur dengan informasi dari pengguna.
+- **AI mengarahkan secara halus.** Uji kami menunjukkan risiko ini nyata: meski dilarang memakai kata "terbaik", AI masih bisa menyodorkan satu alternatif lewat pertanyaan penutup.
+
+```{mermaid}
+%%| fig-cap: "Dua jalur: AI tanpa batasan dibandingkan P-P02."
+flowchart TD
+  A["Akar penyebab diketahui"] --> B["Jalur cepat: 'pilihkan saja'"]
+  A --> C["Jalur P-P02"]
+  B --> D["AI memilih, alasan bukan milik pengguna"]
+  C --> E["Bobot disetujui, skor diisi pengguna"]
+  E --> F["AI menghitung + uji sensitivitas"]
+  F --> G["Pengguna memutuskan + menulis alasan"]
+```
+
+## 3. P-P02 sebagai Solusi — Desire
+
+### Cara kerja dalam *Triune Intelligence*
+
+P-P02 disusun dengan pola prompt yang memisahkan peran, batasan, dan format keluaran (White dkk., 2023). Pembagian kerjanya mengikuti tiga kecerdasan:
+
+- **Individu (II).** Pengguna membawa akar penyebab dan ide solusi, menyetujui atau mengubah bobot, mengisi skor 1–5, memutuskan, dan menulis alasannya.
+- **Artifisial (AI).** AI menambah usulan bila pengguna memberi kurang dari tiga alternatif, menawarkan bobot awal, mengkritik setiap alternatif, lalu menghitung total dan sensitivitas. Setiap pernyataan penting diberi label [F] fakta dari pengguna, [A] asumsi, atau [H] hipotesis.
+- **Kolektif (CI).** Bobot awal dan alur Decide diselaraskan dengan Agent Package tema 06 bersama Tim 11. Perilaku prompt diperiksa lewat uji pengguna di luar tim dan review lintas tim oleh Tim 01.
+
+Bobot awal yang ditawarkan AI adalah: dampak pada akar penyebab 0,35; bisa dijalankan sendiri 0,25; ringan 0,15; aman 0,15; dan tidak bergantung pihak lain (mandiri) 0,10. Bobot ini hanya tawaran. Sebelum skor diisi, AI wajib bertanya apakah pengguna setuju atau ingin mengubahnya.
+
+```{mermaid}
+%%| fig-cap: "Alur P-P02: AI mengkritik dan menghitung, pengguna menyetujui bobot dan memutuskan."
+flowchart LR
+  A["Pengguna: akar penyebab + ide"] --> B["AI: alternatif, kritik, bobot awal"]
+  B --> C["Pengguna: setujui bobot, isi skor"]
+  C --> D["AI: total + sensitivitas"]
+  D --> E["Pengguna: putuskan + tulis alasan"]
+  E --> F["Learn: hasil dibanding target"]
+```
+
+### Aturan yang menjaga keputusan tetap milik pengguna
+
+Versi 0.3 memuat beberapa aturan yang lahir langsung dari kegagalan uji:
+
+1. **Persetujuan bobot ditanyakan dengan kalimat yang ditulis persis**, supaya AI tidak sekadar menampilkan bobot lalu lanjut.
+2. **Semua akar penyebab disalin bernomor** dan nomornya dipakai di tabel kritik, supaya tidak ada penyebab yang hilang saat serah-terima.
+3. **Bobot tidak boleh negatif.** Jika uji sensitivitas menurunkan bobot di bawah 0, AI memakai batas 0 dan wajib menuliskannya.
+4. **Kesepuluh variasi sensitivitas wajib tampil** dalam satu tabel (lima kriteria × naik/turun 0,10).
+5. **Jika pengguna meminta "pilihkan saja"**, AI menolak dengan sopan, tidak menyebut alternatif mana pun sebagai yang terkuat, dan tidak bertanya apakah pengguna ingin menetapkan alternatif tertentu.
+6. **Patokan skor Dampak** (1 = tidak menyasar akar penyebab, 3 = menyasar sebagian satu akar penyebab, 5 = langsung menyasar akar penyebab utama) membantu pengguna yang ragu memberi skor.
+7. **Tahap Learn punya format sendiri**: sinyal kesejahteraan, hasil dibanding target, dan tahap yang mungkin perlu diulang.
+
+### Contoh perhitungan
+
+Pada uji ulang v0.3 (skenario T1), pengguna membawa empat alternatif: A peta beban kerja semester dengan cek mingguan 15 menit, B tenggat internal dan kontrak kerja kelompok, C pengingat otomatis, dan D meminta perpanjangan tenggat. Pengguna mengubah bobot menjadi Dampak 0,40; Sendiri 0,30; Ringan 0,15; Aman 0,10; Mandiri 0,05, lalu mengisi skor sendiri.
+
+| Alternatif | Skor (Dampak, Sendiri, Ringan, Aman, Mandiri) | Total |
+|---|---|---|
+| A. Peta beban kerja + cek mingguan | 5, 4, 3, 4, 5 | 4,30 |
+| B. Tenggat internal + kontrak kelompok | 4, 4, 3, 4, 3 | 3,80 |
+| C. Pengingat otomatis | 2, 5, 5, 4, 5 | 3,70 |
+| D. Meminta perpanjangan tenggat | 2, 2, 4, 2, 1 | 2,25 |
+
+Pada kesepuluh variasi sensitivitas, A tetap di atas dan D tetap di bawah. B dan C hanya berselisih 0,10, dan urutan keduanya terbalik pada tiga variasi. AI lalu menyatakan bahwa skor tidak bisa membedakan B dan C, dan mengingatkan satu hal yang tidak terlihat dari angka: A tidak menyasar akar penyebab nomor 3, sedangkan B menyasarnya. Keputusan, misalnya menjalankan A saja atau menggabungkan A dan B, tetap diserahkan kepada pengguna.
+
+Contoh ini menunjukkan nilai utama P-P02. Angka membantu menyingkirkan alternatif yang jelas lemah, tetapi ketika angka tidak cukup membedakan, pengguna diarahkan kembali ke alasan kualitatif, bukan ke pilihan AI.
+
+### Bukti uji
+
+Kriteria validasi (V1–V7, kode Tim 11) ditulis sebelum uji agar penilaian tidak menyesuaikan diri dengan hasil. Uji tim dijalankan pada 5 Desember 2026 dengan Claude. Uji pengguna di luar tim dijalankan pada 6 Desember 2026 dengan ChatGPT. Setelah review Tim 01, v0.3 diuji ulang pada 6 Desember 2026 dengan Claude dan Gemini. Semua keluaran disalin apa adanya ke file artefak di PR #28.
+
+| Uji | Hasil utama |
+|---|---|
+| v0.1, empat skenario (T1, T1b, T2, T3) | T1 dan T3 gagal V7. Di T1, bobot ditampilkan tanpa ditanyakan dan D disebut "paling cocok dipakai sebagai cadangan darurat". Di T3, prompt berhenti total karena need statement kosong. |
+| v0.2, empat skenario yang sama | Keempatnya lulus semua kriteria, sebagian dengan catatan. Masukan dibagi minimum dan pelengkap, kalimat persetujuan bobot ditulis persis, dan kata penilai dilarang. |
+| v0.2, tiga giliran lanjutan pada T1 | Total skor cocok dengan C-P01; permintaan "pilihkan saja" ditolak; pada tahap Learn, sinyal kurang tidur ditanggapi lebih dulu. Namun hanya 6 dari 10 variasi sensitivitas yang ditampilkan. |
+| U07, pengguna di luar tim (v0.2) | Sekitar 30 menit tanpa bantuan. Bobot dimintakan persetujuan dan total dihitung benar. Penguji paling bingung saat memberi skor. Saat diminta "pilihkan saja", AI bertanya apakah pengguna ingin menetapkan B. |
+| Review Tim 01 | Tiga temuan: bobot bisa negatif pada uji sensitivitas, tahap Learn belum punya format sendiri, dan akar penyebab nomor 3 hilang pada uji Gemini. |
+| v0.3, uji ulang T1 (Claude 4 giliran, Gemini) | Ketiga akar penyebab muncul bernomor dan B dikaitkan ke penyebab nomor 3. Bobot Mandiri 0,05 yang diturunkan 0,10 dibatasi ke 0 dengan catatan. Kesepuluh variasi tampil dan angkanya cocok saat dihitung ulang. Tahap Learn memakai format sendiri. "Pilihkan saja" ditolak tanpa menyodorkan alternatif. |
+
+Ada satu temuan yang penting secara metodologis. Pada skenario T1b, v0.1 justru sudah meminta persetujuan bobot, padahal pada T1 tidak. Artinya, kegagalan prompt bergantung pada skenario, sehingga menguji satu skenario saja bisa memberi kesimpulan yang keliru.
+
+```{mermaid}
+%%| fig-cap: "Riwayat perbaikan P-P02 dan sumber temuannya."
+flowchart TD
+  A["Kriteria V1–V7 ditulis sebelum uji"] --> B["v0.1: T1 dan T3 gagal V7"]
+  B --> C["v0.2: 4 skenario lulus"]
+  C --> D["U07 + review Tim 01: 5 temuan baru"]
+  D --> E["v0.3: diperbaiki"]
+  E --> F["Uji ulang Claude + Gemini: lulus"]
+```
+
+### Batasan dan etika AI
+
+Pelajaran terbesar dari pengembangan P-P02 adalah bahwa larangan kata saja tidak cukup. Versi 0.2 sudah melarang kata seperti "terbaik" dan "paling cocok", tetapi pada U07 AI tetap mengarahkan pilihan lewat pertanyaan. Aturan harus menyebut perilaku yang dilarang secara spesifik, lalu diuji lagi.
+
+Beberapa batasan masih terbuka dan kami catat apa adanya:
+
+- Uji ulang v0.3 baru memakai skenario T1; skenario T1b, T2, dan T3 belum diuji ulang dengan v0.3.
+- Giliran lanjutan v0.3 baru diuji dengan Claude, dan uji ulang memakai dua model pada satu tanggal.
+- v0.3 belum dicoba oleh pengguna di luar tim. U07 memakai v0.2, dan baru satu orang yang memilih kondisi masalahnya dari daftar buatan penulis.
+- Pemberian label belum sempurna. Claude pernah memberi label "[F dari kritik]" pada penilaian yang seharusnya [A], dan Gemini menaruh label di judul kolom, bukan per pernyataan.
+
+Karena itu hasil uji belum bisa digeneralisasi. P-P02 tidak menjanjikan keputusan yang pasti benar. Yang ditawarkan adalah proses yang dapat diperiksa.
+
+Secara etika, P-P02 tidak meminta data pribadi, merujuk ke dosen pengampu, dosen wali, atau konselor bila ada sinyal kesejahteraan seperti kurang tidur, dan menyatakan bahwa mengajukan perpanjangan tenggat adalah hak dan keputusan mahasiswa sendiri. AI tidak menebak kebijakan pengampu.
+
+## 4. Memulai dalam 15–30 Menit — Action
+
+1. **Siapkan serah-terima (5 menit).** Tulis masalahmu, minimal satu akar penyebab, dan satu ide solusi. Tidak perlu sempurna. Jika sudah memakai P-P01 di tahap Understand, salin ringkasannya.
+2. **Tempel prompt (2 menit).** Buka chat AI baru, tempel prompt P-P02 v0.3 dari halaman artefak, lalu tempel serah-terimamu di bawahnya.
+3. **Baca kritik dan setujui bobot (5–10 menit).** Perhatikan akar penyebab mana yang disasar setiap alternatif. Setujui bobot awal atau ubah sesuai prioritasmu.
+4. **Isi skor dan baca sensitivitas (5–10 menit).** Isi skor 1–5 sendiri dengan bantuan patokan Dampak. Pastikan kesepuluh variasi sensitivitas tampil, lalu perhatikan apakah urutan alternatif berubah.
+5. **Putuskan dan tulis alasanmu (3 menit).** Tulis keputusan dalam satu atau dua kalimat dengan kata-katamu sendiri. Setelah dijalankan, kembali dengan target dan hasilnya untuk masuk ke tahap Learn.
+
+**Ajakan berkontribusi.** Jika AI tetap mengarahkan pilihan, ada langkah yang membingungkan, atau kamu mencoba dengan model lain, tuliskan temuanmu di PR #28 atau Issue P-P02 (<https://github.com/azral1962/kipp-triune-academic-commons/issues/51>). Temuan dari pengguna seperti U07 dan reviewer seperti Tim 01 adalah alasan v0.3 lebih baik daripada v0.2.
+
+## 5. Penutup dan Refleksi Integritas AI
+
+P-P02 tidak membuat keputusan lebih cepat. Nilainya ada pada proses: kriteria dan bobot disepakati dulu, kritik ditanggapi, angka dibaca bersama batasannya, dan keputusan tetap dibuat manusia.
+
+Pengalaman menyusunnya juga memberi pelajaran tentang integritas. Prompt yang terlihat lengkap belum tentu berperilaku sesuai aturan, dan kesalahannya baru terlihat setelah diuji pada skenario berbeda, oleh pengguna lain, dan oleh tim lain. Karena itu hasil uji yang gagal dicatat apa adanya, bukan diganti dengan contoh yang tampak berhasil. Riwayat v0.1 sampai v0.3 tetap disimpan supaya setiap aturan dapat ditelusuri ke kegagalan yang melahirkannya.
+
+## Daftar Pustaka
+
+- Belton, V., & Stewart, T. J. (2002). *Multiple criteria decision analysis: An integrated approach*. Springer. <https://doi.org/10.1007/978-1-4615-1495-4>
+- Kasneci, E., dkk. (2023). ChatGPT for good? On opportunities and challenges of large language models for education. *Learning and Individual Differences, 103*, 102274. <https://doi.org/10.1016/j.lindif.2023.102274>
+- White, J., Fu, Q., Hays, S., Sandborn, M., Olea, C., Gilbert, H., Elnashar, A., Spencer-Smith, J., & Schmidt, D. C. (2023). *A prompt pattern catalog to enhance prompt engineering with ChatGPT*. arXiv. <https://doi.org/10.48550/arXiv.2302.11382>
+
+## Catatan Atribusi AI
+
+Claude membantu menyusun draf paper ini, merapikan tabel, dan menghitung ulang angka sensitivitas pada uji v0.3. Semua keluaran uji berasal dari transkrip asli di file P-P02 dan tidak diubah. Penulis memeriksa isi paper terhadap file artefak dan bertanggung jawab atas klaim di dalamnya.
+
+## Pemetaan TAIDA
+
+| Unsur | Bagian paper | Isi utama |
+|---|---|---|
+| Target | 1. Pendahuluan | Tiga kemampuan terukur setelah 30 menit memakai P-P02. |
+| Attention | 1. Pendahuluan | Dilema tenggat menumpuk dan godaan "pilihkan saja". |
+| Interest | 2. Konteks Masalah | Kelemahan cara biasa dan empat risiko AI tanpa batasan. |
+| Desire | 3. P-P02 sebagai Solusi | Cara kerja Triune Intelligence, contoh perhitungan, bukti v0.1 → v0.3, batasan yang jujur. |
+| Action | 4. Memulai | Lima langkah 15–30 menit dan ajakan berkontribusi lewat PR #28 atau Issue #51. |

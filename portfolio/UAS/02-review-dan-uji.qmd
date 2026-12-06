@@ -1,0 +1,20 @@
+---
+title: "Review, Uji Pengguna, dan Revisi"
+---
+
+[Indeks](index.qmd) · [Contoh](../../examples/UAS/02-review-dan-uji.qmd)
+
+
+**ID artefak, PR, dan hasil validasi:** P-P02 (06.03.02), PR #28 <https://github.com/azral1962/kipp-triune-academic-commons/pull/28>. Quality Gate P-P02 dicek pada 6 Desember 2026: semua butir terpenuhi kecuali review tim lain. Review Tim 01 masuk dan sudah ditindaklanjuti di v0.3; menunggu approve.
+
+| Bukti | Temuan/masukan | Tindakan dan hasil revisi | Kontributor dan tautan |
+|---|---|---|---|
+| Uji tim (5 Des 2026, Claude) | v0.1 gagal V7 pada T1 (bobot tidak dimintakan persetujuan, D disebut "paling cocok") dan T3 (berhenti total karena need statement kosong). | v0.2: masukan dibagi minimum dan pelengkap, kalimat persetujuan bobot ditulis persis, kata penilai dilarang. Empat skenario dan tiga giliran lanjutan lulus, sebagian dengan catatan. | Aqila · P-P02 bagian Pengujian dan baseline |
+| Pemeriksaan konsistensi ketua | Nilai V5 T1 v0.1 tidak sesuai daftar kesalahan; prompt v0.1 belum ditampilkan. | V5 diubah menjadi L*; prompt v0.1 ditambahkan di atas v0.2. | Daffa (pemeriksa), Aqila (revisi) · PR #28 |
+| Review lintas tim untuk P-P02 (Tim 01, justbanu) | (1) bobot bisa negatif saat uji sensitivitas; (2) tahap Learn belum punya format sendiri; (3) akar penyebab #3 hilang pada uji Gemini. | v0.3: bobot dibatasi minimal 0 dengan catatan, kesepuluh variasi wajib tampil; format Learn terpisah; semua akar penyebab disalin bernomor. Diuji ulang dengan Claude (4 giliran) dan Gemini; ketiga poin lulus. Hitungan 40 angka sensitivitas dicek ulang dan cocok. | justbanu (reviewer), Aqila (revisi) · balasan: <https://github.com/azral1962/kipp-triune-academic-commons/pull/28#issuecomment-7459497608> · commit: <https://github.com/DaffaAprilianto-160407/kipp-triune-academic-commons/commit/84f1d9053e017d990b1bd1cc6279bc4d46fd5013> |
+| Review yang saya berikan (P-P01, Tim 11) | Empat temuan: (1) tanggal uji tidak konsisten (4 vs 6 Desember); (2) ai_usage menyebut "mencari literatur" tanpa bagian Referensi; (3) aturan hitung V3 tidak konsisten antarversi; (4) uji pengguna di luar Tim 11 masih TODO. Keputusan: *request changes*. | Tim 11 merevisi di commit `0d212c4`: tanggal diseragamkan, klaim literatur dihapus, V3 dihitung per butir dan dinilai ulang, ditambah uji U01–U02 di luar tim. Saya cek perubahannya lalu memberi approve. Catatan: kolom "Tautan revisi" di balasan Tim 11 belum diisi. | Aqila (reviewer) · review: <https://github.com/azral1962/kipp-triune-academic-commons/pull/30#pullrequestreview-6209726199> · balasan Tim 11: <https://github.com/azral1962/kipp-triune-academic-commons/pull/30#issuecomment-7459241507> · approve: <https://github.com/azral1962/kipp-triune-academic-commons/pull/30#pullrequestreview-6211371175> |
+| Uji pengguna di luar tim (U07, 6 Des 2026, ChatGPT) | AI meminta persetujuan bobot dan menghitung total dengan benar, tetapi menyodorkan B lewat pertanyaan penutup; sensitivitas hanya satu variasi. Penguji bingung saat memberi skor. | Ditindaklanjuti di v0.3: saat pengguna meminta "pilihkan saja", AI dilarang menyebut alternatif terkuat atau memberi pertanyaan yang mengarahkan; acuan skor Dampak 1/3/5 ditambahkan; kesepuluh variasi sensitivitas wajib tampil. Uji ulang v0.3 lulus, tetapi belum diuji ulang oleh pengguna luar tim. | Aqila (penguji pendamping) · P-P02 bagian Bukti uji |
+
+**Uji pengguna tingkat tim:** panduan UAS meminta minimal dua pengguna di luar tim per paket. Untuk P-P02 baru satu (U07); uji pengguna lain di paket Tim 12 dijalankan anggota lain (U03/U04 oleh Davin, U05 oleh Akmal) dan dicatat di artefak masing-masing.
+
+**Deklarasi AI:** Claude dipakai untuk menyusun draf prompt, skenario uji, tabel penilaian, draf review, dan draf halaman portfolio. Keluaran uji tidak diubah. Klaim di draf review yang tidak saya cek sendiri (jumlah kata keluaran) saya ubah menjadi "dicek tim kami". Saat penguji U07 mengirim jawaban yang tampak ditulis AI, saya meminta ia menjawab ulang dengan kata-katanya sendiri, dan hanya jawaban kedua yang dipakai. Keterbatasan: uji tim memakai satu model, dan uji pengguna baru satu orang.

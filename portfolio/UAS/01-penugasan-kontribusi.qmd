@@ -1,0 +1,24 @@
+---
+title: "Penugasan dan Kontribusi"
+---
+
+[Indeks](index.qmd) · [Contoh](../../examples/UAS/01-penugasan-kontribusi.qmd)
+
+
+**Tim, tema, periode dan tautan repo resmi:** Tim 12 (pasangan Tim 11), Tema 06 AI for Academic Problem Solving, Desember 2026. Repo resmi: <https://github.com/azral1962/kipp-triune-academic-commons>. Kerja tim dilakukan di fork ketua (branch `tim-12/06-decision-support`) dan diajukan lewat PR #28.
+
+| ID artefak / alur belajar | Kebutuhan pengguna dan bukti discovery | Penulis/peran tiap anggota | Issue dan PR | Status |
+|---|---|---|---|---|
+| P-P02 (06.03.02) Solution Critic and Decision Support | Mahasiswa yang tenggatnya menumpuk tergoda meminta AI "pilihkan saja" setelah akar penyebab ditemukan. Dasar masalah dari ringkasan R01–R03 di C-P01 (Tim 11). Tim 12 tidak menjalankan wawancara terpisah; kebutuhan ini dikonfirmasi lagi lewat uji pengguna U07 (penguji memilih kondisi yang sesuai dirinya dari daftar). | Aqila Zahra Athaya (P): penulis P-P02. Anggota lain: Akmal Nararya Hasan (K-P02), Owen Reyhan Martua Pasaribu (S-P02), Muhammad Daffa Aprilianto (ketua, integrasi), Davin Manuel Halim (C, uji U03/U04) | Issue P-P02: <https://github.com/azral1962/kipp-triune-academic-commons/issues/51> · PR #28: <https://github.com/azral1962/kipp-triune-academic-commons/pull/28> | PR terbuka, status YAML `draft`. Review Tim 01 sudah dibalas dengan v0.3, menunggu approve |
+| Review P-P01 (06.03.01) milik Tim 11 | Review lintas tim pada artefak sejenis | Aqila Zahra Athaya (reviewer) | PR #30: <https://github.com/azral1962/kipp-triune-academic-commons/pull/30> · review awal (*request changes*): <https://github.com/azral1962/kipp-triune-academic-commons/pull/30#pullrequestreview-6209726199> · approve: <https://github.com/azral1962/kipp-triune-academic-commons/pull/30#pullrequestreview-6211371175> | Approve setelah Tim 11 menindaklanjuti temuan |
+
+**Bagian yang saya kerjakan sendiri:** menulis kriteria validasi sebelum uji, menyusun prompt v0.1, v0.2, dan v0.3, menjalankan uji T1, T1b, T2, T3 di chat terpisah, menjalankan tiga giliran lanjutan, menilai hasil uji, menulis file P-P02, merevisi sesuai pemeriksaan konsistensi ketua dan review Tim 01 (v0.3, diuji ulang dengan Claude dan Gemini), mereview P-P01, menjalankan uji pengguna U07, memeriksa Quality Gate P-P02, dan memeriksa bagian usulan penyelarasan tahap D Agent Package yang mengutip P-P02.
+
+**Commit (branch `tim-12/06-decision-support`):**
+
+- v0.3 sesuai review Tim 01: <https://github.com/DaffaAprilianto-160407/kipp-triune-academic-commons/commit/84f1d9053e017d990b1bd1cc6279bc4d46fd5013>
+- update TODO dan kalimat R01–R03: `2a8510d`
+- tambah uji pengguna U07: `e69fa56`
+- selaraskan V5 dan tambahkan prompt v0.1: `a5c75b7`
+
+**Tahap D Agent Package (PR #7, diunggah oleh Daffa; saya ikut memeriksa draf tahap D):** <https://github.com/azral1962/kipp-triune-academic-commons/pull/7#pullrequestreview-6210105091> · <https://github.com/azral1962/kipp-triune-academic-commons/pull/7#issuecomment-7457599069>
