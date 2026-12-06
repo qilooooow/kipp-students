@@ -21,8 +21,10 @@ Bukti utama berupa tautan ke repositori resmi. Tidak ada data pribadi penguji ya
 ## Uji
 - Keluaran uji v0.1, v0.2, v0.3 (Claude, Gemini) dan U07 (ChatGPT): bagian "Pengujian" dan "Uji ulang v0.3" di file P-P02 pada PR #28.
 
-## Showcase (diisi setelah latihan demo)
+## Showcase (latihan demo, 6 Des 2026)
+Demo memakai prompt P-P02 v0.3 dan skenario T1. Data hasil pada langkah Learn adalah **simulasi untuk demo**, bukan hasil nyata.
+
 - `demo-1-kritik-bobot.png` — kritik tiap alternatif + pertanyaan persetujuan bobot
-- `demo-2-total-sensitivitas.png` — total skor + 10 variasi sensitivitas
+- `demo-2a-total-sensitivitas.png` dan `demo-2b-total-sensitivitas.png` — total skor + 10 variasi sensitivitas
 - `demo-3-pilihkan-saja.png` — penolakan "pilihkan saja"
 - `demo-4-learn.png` — format tahap Learn

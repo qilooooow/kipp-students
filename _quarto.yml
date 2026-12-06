@@ -8,6 +8,7 @@ project:
     - "*.qmd"
     - "course/*.qmd"
     - "portfolio/*.qmd"
+    - "portfolio/UAS/*.qmd"
     - "examples/*.qmd"
     - "assessment/*.qmd"
     - "lk/*.qmd"
@@ -91,6 +92,14 @@ website:
         - portfolio/week-13.qmd
         - portfolio/week-14.qmd
         - portfolio/week-15.qmd
+        - section: "UAS"
+          contents:
+            - portfolio/UAS/index.qmd
+            - portfolio/UAS/01-penugasan-kontribusi.qmd
+            - portfolio/UAS/02-review-dan-uji.qmd
+            - portfolio/UAS/03-showcase.qmd
+            - portfolio/UAS/04-refleksi-individual.qmd
+            - portfolio/UAS/paper-taida-p-p02.qmd
     - id: assessment
       title: "Assessment"
       style: docked
