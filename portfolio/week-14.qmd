@@ -1,32 +1,30 @@
 ---
 title: "AI-Mediated Communication Design"
 week: 14
-status: "Selesai"
-self_score: "20/20"
-assessor_score: "—"
-description: "AI role, prompt, output, human revision, boundary, dan risk."
+status: "Selesai — menunggu verifikasi evidence"
+self_score: "20/20 (target penilaian mandiri)"
+assessor_score: "Menunggu penilaian"
+description: "AI role, prompt, output, human revision, boundary, risk, dan adaptasi komunikasi berdasarkan respons target."
 categories: [AI, Ethics]
 ---
 
-## Kompetensi target
+## Kompetensi Target
 
-Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan relationship.
+Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan relationship. Mampu mengevaluasi respons AI, menyesuaikan komunikasi berdasarkan kebutuhan target, serta mempertahankan keputusan akhir pada manusia.
 
-## Evidence wajib
+## Evidence Wajib
 
 - Persons, characters, objective, dan state.
 - AI role, prompt/output, serta human revision.
-- Privacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.
-
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 14](../examples/week-14.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+- Privacy, authority, dan risk review serta alasan tidak menggunakan lebih banyak AI.
+- Bukti respons terhadap target yang menunjukkan kemampuan membaca kebingungan atau keberatan dan menyesuaikan komunikasi secara langsung.
+- Catatan perubahan pendekatan dan pemeriksaan pemahaman target.
 
 ## 1. Communication Design
 
 ### Persons, Characters, Objective, dan State
 
-Topik: Penggunaan AI untuk membantu penyusunan FAQ informasi akademik bagi mahasiswa.
+**Topik:** Penggunaan AI untuk membantu penyusunan FAQ informasi akademik bagi mahasiswa.
 
 Masalah komunikasi yang diangkat adalah mahasiswa sering membutuhkan informasi mengenai prosedur akademik, seperti pengumpulan tugas, jadwal konsultasi, persyaratan administrasi, dan penggunaan platform pembelajaran. Informasi yang tersebar di berbagai sumber dapat membuat mahasiswa kesulitan menemukan jawaban yang jelas.
 
@@ -42,19 +40,29 @@ Masalah komunikasi yang diangkat adalah mahasiswa sering membutuhkan informasi m
 **Objective:**
 
 Menghasilkan FAQ yang:
+
 1. Menjawab pertanyaan umum mahasiswa secara ringkas.
 2. Menggunakan bahasa yang mudah dipahami.
 3. Tidak mengubah atau menambahkan ketentuan akademik.
 4. Menyertakan arahan kepada sumber resmi untuk pertanyaan yang membutuhkan keputusan pihak berwenang.
+5. Membantu mahasiswa mengetahui tindakan berikutnya ketika informasi belum tersedia.
 
 **Communication State:**
 
 | State | Kondisi | Respons |
 |---|---|---|
 | Informational | Mahasiswa mencari informasi umum | FAQ memberikan penjelasan berdasarkan sumber resmi |
-| Uncertain | Informasi belum tersedia atau belum jelas | Jawaban diberi penanda [PERLU KONFIRMASI] |
+| Uncertain | Informasi belum tersedia atau belum jelas | Jawaban diberi penanda `[PERLU KONFIRMASI]` |
 | Exceptional | Pertanyaan berkaitan dengan kasus individual | Diteruskan kepada dosen atau staf akademik |
 | Decision-required | Pertanyaan membutuhkan keputusan resmi | AI tidak menjawab; pihak berwenang mengambil keputusan |
+
+### Analisis Perubahan State
+
+Saya memahami bahwa keadaan mahasiswa dapat berubah selama komunikasi berlangsung.
+
+Contohnya, mahasiswa awalnya hanya meminta informasi umum (Informational). Namun, setelah membaca jawaban, mahasiswa mungkin bertanya apakah keterlambatan tugasnya masih dapat diterima. Pertanyaan tersebut sudah berkaitan dengan kasus individual dan keputusan dosen.
+
+Karena itu, saya tidak boleh terus memberikan jawaban FAQ yang sama. Saya harus mengenali perubahan state, menjelaskan batas informasi yang tersedia, dan mengarahkan mahasiswa kepada pihak yang tepat.
 
 ## 2. AI Role dan Pembagian Tanggung Jawab
 
@@ -70,6 +78,8 @@ AI digunakan sebagai alat bantu terbatas, bukan sebagai pengambil keputusan.
 | Menyetujui publikasi | Tidak digunakan | Pihak berwenang memberikan persetujuan |
 
 Pembagian ini menjaga agar AI hanya mengerjakan tugas pengolahan bahasa dan informasi. Interpretasi kebijakan, penilaian situasi individual, serta keputusan akademik tetap menjadi tanggung jawab manusia.
+
+Saya juga membedakan antara bantuan AI dalam menyiapkan jawaban dengan tanggung jawab manusia ketika jawaban tersebut digunakan dalam komunikasi. Output AI tidak otomatis menjadi jawaban resmi.
 
 ## 3. Prompt dan Output AI
 
@@ -88,6 +98,8 @@ Pembagian ini menjaga agar AI hanya mengerjakan tugas pengolahan bahasa dan info
 > Setiap jawaban harus menyertakan sumber informasi atau arahan untuk menghubungi pihak yang berwenang.
 >
 > Bedakan informasi umum, informasi yang belum pasti, dan pertanyaan yang membutuhkan keputusan manusia.
+>
+> Jika pertanyaan menunjukkan kebingungan, jangan mengarang jawaban. Jelaskan informasi yang tersedia dengan bahasa lebih sederhana dan arahkan pengguna ke pihak yang berwenang apabila diperlukan.
 
 ### Brief yang diberikan kepada AI
 
@@ -110,11 +122,13 @@ Berikut contoh hasil penyusunan FAQ berdasarkan brief:
 
 ### Output Review
 
-Output AI tidak langsung diterima sebagai jawaban final. Setiap hasil diperiksa berdasarkan tiga pertanyaan:
+Output AI tidak langsung diterima sebagai jawaban final. Setiap hasil diperiksa berdasarkan pertanyaan berikut:
 
 1. Apakah informasi memiliki dasar dalam brief atau sumber resmi?
 2. Apakah kalimat memberikan kesan bahwa AI memiliki kewenangan membuat keputusan?
 3. Apakah mahasiswa mengetahui tindakan berikutnya jika informasi belum tersedia?
+4. Apakah jawaban cukup mudah dipahami oleh mahasiswa yang belum memahami prosedur akademik?
+5. Apakah ada kemungkinan mahasiswa salah mengartikan informasi umum sebagai persetujuan untuk kasus individual?
 
 Hasil pemeriksaan menunjukkan bahwa jawaban AI masih perlu disesuaikan agar lebih spesifik, konsisten, dan tidak menimbulkan interpretasi yang keliru.
 
@@ -190,6 +204,7 @@ Student contributor juga tidak boleh mengubah draft AI menjadi pengumuman resmi 
 | Authority overreach | AI seolah-olah membuat keputusan | Membatasi AI pada tugas penyusunan informasi |
 | Miscommunication | Jawaban menimbulkan interpretasi berbeda | Menggunakan bahasa sederhana dan menyediakan jalur konfirmasi |
 | Overdependence | Pengguna terlalu bergantung pada AI | Mempertahankan pemeriksaan dan keputusan manusia |
+| Failure to detect confusion | Mahasiswa tetap tidak memahami jawaban | Mengamati pertanyaan lanjutan, meminta klarifikasi, dan mengubah cara menjelaskan |
 
 ## 6. Alasan Tidak Menggunakan Lebih Banyak AI
 
@@ -200,42 +215,324 @@ AI tidak digunakan untuk menjawab seluruh pertanyaan mahasiswa secara otomatis k
 3. Beberapa pertanyaan membutuhkan keputusan dari dosen atau staf yang memiliki kewenangan.
 4. Penggunaan chatbot otomatis dapat membuat mahasiswa menganggap jawaban AI sebagai keputusan institusi.
 5. Interaksi manusia tetap penting untuk menangani kebingungan, keberatan, dan kondisi khusus.
+6. Respons mahasiswa tidak selalu dapat dipahami hanya dari kata-kata yang digunakan; keraguan dan kebingungan dapat terlihat melalui pertanyaan berulang atau ketidakmampuan menjelaskan kembali informasi.
 
 AI juga tidak digunakan untuk mengirim jawaban otomatis tanpa pemeriksaan karena kesalahan informasi dapat berdampak pada keputusan akademik mahasiswa.
 
 **Batas penggunaan AI:** AI membantu mengolah informasi dan menyusun bahasa. Manusia tetap bertanggung jawab atas fakta, konteks, persetujuan, keputusan, dan hubungan dengan mahasiswa.
 
-## 7. Evidence dan Review Plan
+## 7. Target Interaction: Role-Play dan Response Adaptation
 
-### Evidence Checklist
+### 7.1 Tujuan Role-Play
 
-- ✔ Communication map: Persons, characters, objective, dan state.
-- ✔ Prompt log: Prompt yang digunakan untuk mengarahkan AI.
-- ✔ Output log: Hasil output AI sebelum revisi.
-- ✔ Human revision log: Perbandingan output AI dan hasil revisi manusia.
-- ✔ Source verification: Pemeriksaan informasi berdasarkan sumber resmi.
-- ✔ Privacy checklist: Pemeriksaan dan perlindungan data pribadi.
-- ✔ Approval record: Pemeriksaan persetujuan pihak berwenang sebelum publikasi.
+Role-play ini digunakan untuk menguji apakah FAQ yang disusun benar-benar dapat membantu mahasiswa memahami informasi akademik.
+
+Fokus pengujian bukan hanya apakah jawaban yang diberikan benar, tetapi juga apakah saya mampu:
+
+1. Mengenali ketika mahasiswa belum memahami jawaban.
+2. Menangkap sinyal kebingungan atau keberatan.
+3. Mengubah pendekatan komunikasi berdasarkan respons mahasiswa.
+4. Mempertahankan batas kewenangan dalam memberikan informasi.
+5. Memastikan mahasiswa memahami langkah berikutnya.
+
+Role-play menggunakan skenario mahasiswa yang bingung mengenai keterlambatan pengumpulan tugas.
+
+**Peran dalam role-play:**
+
+| Peran | Tanggung jawab |
+|---|---|
+| Student contributor | Menjelaskan informasi FAQ, mendeteksi kebingungan, dan menyesuaikan bahasa |
+| Mahasiswa sebagai target | Menyampaikan pertanyaan, keraguan, dan kebutuhan informasi |
+| AI assistant | Menjadi alat bantu penyusunan FAQ, bukan peserta yang mengambil keputusan akademik |
+
+### 7.2 Percakapan Awal: Jawaban Standar
+
+**Mahasiswa:**
+
+"Kalau saya terlambat mengumpulkan tugas, apakah tugas saya masih bisa diterima?"
+
+**Student contributor:**
+
+"Untuk ketentuan keterlambatan pengumpulan tugas, mahasiswa perlu memeriksa ketentuan mata kuliah atau menghubungi dosen pengampu. Persetujuan terkait keterlambatan tetap menjadi kewenangan dosen."
+
+**Mahasiswa:**
+
+"Berarti saya harus tanya dosen? Saya masih bingung. Kalau saya sudah telat satu hari, apakah otomatis tugas saya tidak diterima?"
+
+### 7.3 Deteksi Sinyal Target
+
+Dari respons mahasiswa, saya mengidentifikasi tiga sinyal:
+
+| Sinyal dari target | Interpretasi | Kebutuhan komunikasi |
+|---|---|---|
+| "Saya masih bingung" | Penjelasan sebelumnya belum cukup mudah dipahami | Menggunakan kalimat lebih sederhana |
+| "Apakah otomatis tidak diterima?" | Mahasiswa mengira keterlambatan pasti berakibat penolakan | Meluruskan asumsi tanpa membuat keputusan |
+| Mengulang pertanyaan dalam bentuk lebih spesifik | Mahasiswa membutuhkan langkah konkret | Memberikan urutan tindakan yang dapat dilakukan |
+
+Saya menyimpulkan bahwa mengulang jawaban FAQ dengan kalimat yang sama tidak akan menyelesaikan kebingungan. Saya perlu mengubah pendekatan dari penjelasan prosedural menjadi penjelasan langsung yang membedakan informasi umum dan keputusan dosen.
+
+### 7.4 Adaptasi Respons Pertama
+
+**Student contributor:**
+
+"Belum tentu otomatis tidak diterima. Saya tidak bisa memastikan tugasmu diterima atau ditolak karena itu bergantung pada aturan mata kuliah dan keputusan dosen.
+
+Supaya jelas, kamu bisa melakukan dua hal:
+
+1. Periksa aturan keterlambatan pada instruksi atau platform mata kuliah.
+2. Jika belum jelas, segera hubungi dosen pengampu dan tanyakan apakah tugasmu masih dapat dikumpulkan.
+
+Jadi, jangan langsung menyimpulkan tugasmu pasti ditolak sebelum memeriksa ketentuannya."
+
+**Mahasiswa:**
+
+"Kalau begitu saya harus mengirim pesan ke dosen sekarang? Saya juga takut kalau pertanyaannya dianggap tidak sopan."
+
+### 7.5 Adaptasi Respons Kedua
+
+Saya mendeteksi bahwa masalah mahasiswa tidak lagi hanya berkaitan dengan isi kebijakan. Mahasiswa juga merasa ragu untuk menghubungi dosen.
+
+Karena itu, saya mengubah pendekatan dari penjelasan aturan menjadi bantuan komunikasi yang dapat langsung digunakan.
+
+**Student contributor:**
+
+"Iya, kamu bisa menghubungi dosen dengan sopan dan langsung menjelaskan situasinya. Kamu tidak perlu meminta kepastian yang belum tentu bisa diberikan. Kamu cukup menanyakan prosedur yang berlaku.
+
+Contoh pesannya:
+
+'Selamat pagi, Bapak/Ibu. Mohon izin bertanya mengenai pengumpulan tugas. Saya mengalami keterlambatan pengumpulan dan ingin memastikan apakah masih ada prosedur yang dapat saya ikuti. Apakah saya perlu mengirimkan tugas melalui platform atau mengikuti arahan tertentu? Terima kasih.'
+
+Pesan tersebut hanya meminta arahan. Keputusan mengenai penerimaan tugas tetap berada pada dosen."
+
+**Mahasiswa:**
+
+"Oh, jadi saya tidak perlu langsung meminta dispensasi, tetapi cukup menjelaskan kondisi dan menanyakan prosedurnya?"
+
+**Student contributor:**
+
+"Betul. Sampaikan kondisi dengan jujur, tanyakan prosedurnya, dan ikuti arahan dosen. Saya tidak bisa menjanjikan tugas akan diterima, tetapi langkah tersebut membantu kamu memperoleh informasi dari pihak yang memang berwenang."
+
+### 7.6 Pemeriksaan Pemahaman Target
+
+Untuk memastikan penjelasan sudah dipahami, saya tidak hanya mengakhiri percakapan setelah memberikan jawaban. Saya meminta mahasiswa menyampaikan kembali langkah yang akan dilakukan.
+
+**Student contributor:**
+
+"Supaya saya tahu penjelasannya sudah jelas, boleh sebutkan langkah yang akan kamu lakukan setelah ini?"
+
+**Mahasiswa:**
+
+"Saya akan cek aturan di platform mata kuliah dulu. Kalau belum jelas, saya akan menghubungi dosen dengan menjelaskan bahwa saya terlambat dan menanyakan prosedur yang harus diikuti. Saya tidak akan menganggap tugas saya otomatis diterima atau ditolak."
+
+**Student contributor:**
+
+"Ya, tepat. Pastikan kamu mengikuti informasi dan arahan resmi dari dosen."
+
+### 7.7 Analisis Adaptasi Respons
+
+| Tahap | Respons awal atau sinyal | Adaptasi yang dilakukan | Hasil dalam role-play |
+|---|---|---|---|
+| 1. Pertanyaan awal | Mahasiswa menanyakan apakah tugas terlambat masih diterima | Memberikan jawaban berdasarkan batas kewenangan FAQ | Mahasiswa mengetahui bahwa dosen memiliki kewenangan |
+| 2. Sinyal kebingungan | Mahasiswa mengatakan masih bingung dan bertanya apakah tugas otomatis ditolak | Mengubah penjelasan menjadi bahasa sederhana dan meluruskan asumsi | Mahasiswa memahami bahwa hasil tidak boleh diasumsikan |
+| 3. Keberatan interpersonal | Mahasiswa takut pertanyaannya dianggap tidak sopan | Memberikan contoh pesan yang sopan dan dapat digunakan | Mahasiswa memiliki langkah komunikasi konkret |
+| 4. Pemeriksaan pemahaman | Mahasiswa diminta menjelaskan kembali langkahnya | Menggunakan pertanyaan konfirmasi atau teach-back | Mahasiswa dapat menyebutkan tindakan berikutnya |
+
+### 7.8 Perubahan Pendekatan Komunikasi
+
+Role-play menunjukkan bahwa satu jawaban FAQ tidak selalu cukup untuk memenuhi kebutuhan target.
+
+Perubahan pendekatan saya dapat dirangkum sebagai berikut:
+
+| Sebelum mendapat respons target | Setelah mendeteksi respons target |
+|---|---|
+| Memberikan penjelasan prosedural | Memberikan penjelasan yang lebih sederhana |
+| Berfokus pada aturan dan kewenangan | Menjelaskan arti aturan bagi situasi mahasiswa |
+| Hanya mengarahkan mahasiswa ke dosen | Memberikan langkah konkret untuk menghubungi dosen |
+| Menganggap jawaban sudah cukup setelah disampaikan | Memeriksa pemahaman melalui teach-back |
+| Menggunakan jawaban FAQ yang sama | Menyesuaikan komunikasi berdasarkan kebingungan dan keraguan target |
+
+### 7.9 Batas Adaptasi dan Authority
+
+Walaupun pendekatan komunikasi berubah, batas kewenangan tidak berubah.
+
+Saya boleh:
+
+- Menyederhanakan penjelasan.
+- Memberikan contoh pesan.
+- Membantu mahasiswa mengidentifikasi langkah berikutnya.
+- Mengklarifikasi informasi yang tersedia.
+- Mengarahkan mahasiswa kepada pihak berwenang.
+
+Saya tidak boleh:
+
+- Menjamin tugas akan diterima.
+- Menentukan dispensasi keterlambatan.
+- Mengubah ketentuan dosen.
+- Menganggap jawaban FAQ sebagai persetujuan resmi.
+- Menggantikan keputusan dosen atau staf akademik.
+
+Dengan demikian, adaptasi komunikasi tidak berarti melampaui kewenangan. Saya mengubah cara membantu mahasiswa memahami informasi, bukan mengubah keputusan akademik.
+
+### 7.10 Learning from Role-Play
+
+Dari role-play ini saya belajar bahwa respons target perlu diamati secara aktif.
+
+Ketika mahasiswa mengatakan masih bingung, saya tidak cukup hanya mengulang jawaban. Saya perlu mencari bagian yang belum dipahami dan memilih bentuk penjelasan yang lebih sesuai.
+
+Ketika mahasiswa menunjukkan keraguan untuk menghubungi dosen, kebutuhan komunikasinya berubah. Saya perlu memberikan bantuan praktis berupa contoh pesan, tanpa mengambil alih keputusan akademik.
+
+Saya juga memahami pentingnya teach-back. Meminta mahasiswa menjelaskan kembali langkah yang akan dilakukan membantu menguji apakah komunikasi benar-benar dipahami, bukan sekadar diterima secara pasif.
+
+Role-play ini merupakan latihan terstruktur untuk menguji kemampuan adaptasi interpersonal. Dialognya tidak diklaim sebagai percakapan nyata dengan mahasiswa tertentu.
+
+## 8. Response & Adaptation Review
+
+### 8.1 Evaluasi Keberhasilan Komunikasi
+
+| Kriteria | Evidence dalam role-play | Evaluasi |
+|---|---|---|
+| Mengenali kebingungan | Mahasiswa menyatakan masih bingung dan mengulang pertanyaan | Sinyal target dikenali |
+| Mengenali ketidakpastian | Mahasiswa bertanya apakah tugas otomatis ditolak | Asumsi yang belum terbukti diluruskan |
+| Menyesuaikan bahasa | Penjelasan prosedural diubah menjadi kalimat sederhana | Pendekatan disesuaikan |
+| Menyesuaikan bantuan | Diberikan contoh pesan untuk menghubungi dosen | Bantuan menjadi lebih praktis |
+| Menjaga authority | Tidak menjanjikan penerimaan tugas | Keputusan tetap pada dosen |
+| Memeriksa pemahaman | Mahasiswa diminta menjelaskan kembali langkahnya | Pemahaman diperiksa |
+
+### 8.2 Response Revision Log
+
+| Versi | Pendekatan | Kelemahan atau perbaikan |
+|---|---|---|
+| V1 | Mengarahkan mahasiswa memeriksa ketentuan atau menghubungi dosen | Benar secara kewenangan, tetapi belum menjawab kekhawatiran mahasiswa |
+| V2 | Menjelaskan bahwa keterlambatan tidak boleh langsung diasumsikan ditolak dan memberikan dua langkah konkret | Mengatasi kebingungan tentang konsekuensi keterlambatan |
+| V3 | Memberikan contoh pesan sopan untuk menghubungi dosen | Mengatasi keraguan mahasiswa dalam memulai komunikasi |
+| V4 | Meminta mahasiswa menjelaskan kembali langkah yang akan dilakukan | Memeriksa apakah komunikasi benar-benar dipahami |
+
+### 8.3 Keputusan Adaptasi
+
+Saya menyimpulkan bahwa komunikasi yang efektif harus memenuhi tiga hal sekaligus:
+
+1. **Accuracy:** informasi tidak boleh melampaui ketentuan yang diketahui.
+2. **Responsiveness:** penjelasan harus disesuaikan dengan kebutuhan dan reaksi target.
+3. **Authority:** penyesuaian komunikasi tidak boleh mengambil alih keputusan pihak yang berwenang.
+
+Ketiga aspek tersebut menjadi dasar untuk memperbaiki FAQ dan cara penggunaannya.
+
+## 9. Agreement, Action, and Relationship
+
+### 9.1 Agreement
+
+Saya menetapkan prinsip berikut:
+
+1. Informasi harus memiliki dasar sumber yang dapat diperiksa.
+2. AI hanya membantu mengolah informasi dan menyusun bahasa.
+3. Keputusan akademik tetap menjadi kewenangan dosen atau staf terkait.
+4. Informasi yang belum jelas harus diberi penanda konfirmasi.
+5. Data pribadi tidak boleh dimasukkan ke prompt tanpa dasar dan perlindungan yang sesuai.
+6. Respons kepada mahasiswa harus disesuaikan dengan kebutuhan mereka.
+7. Persetujuan pihak berwenang diperlukan sebelum FAQ digunakan sebagai informasi resmi.
+
+### 9.2 Action Plan
+
+| Tindakan | Tujuan | Indikator |
+|---|---|---|
+| Memeriksa sumber informasi | Menjaga akurasi | Informasi memiliki dasar |
+| Meninjau output AI | Mencegah kesalahan | Output diperiksa manusia |
+| Menyederhanakan FAQ | Meningkatkan keterbacaan | Kalimat mudah dipahami |
+| Mengidentifikasi state mahasiswa | Menentukan bentuk respons | Informational, Uncertain, Exceptional, Decision-required dikenali |
+| Melakukan role-play | Menguji respons interpersonal | Dialog dan perubahan respons terdokumentasi |
+| Menggunakan teach-back | Memeriksa pemahaman | Target dapat menjelaskan langkah berikutnya |
+| Mengeskalasi kasus khusus | Menjaga authority | Kasus diteruskan ke pihak berwenang |
+
+### 9.3 Relationship Management
+
+Saya ingin menjaga hubungan dengan mahasiswa melalui komunikasi yang jelas, menghargai kondisi mereka, dan tidak menghakimi.
+
+Mahasiswa yang bertanya tidak selalu membutuhkan tambahan informasi. Terkadang mereka juga membutuhkan penjelasan yang lebih sederhana, kepastian tentang langkah berikutnya, atau bantuan untuk menyampaikan pertanyaan kepada pihak berwenang.
+
+Karena itu, saya tidak boleh menganggap semua pertanyaan memiliki kebutuhan yang sama. Saya perlu mendengarkan, mengidentifikasi kebutuhan, dan menyesuaikan pendekatan.
+
+Saya juga tidak boleh menjanjikan hasil yang berada di luar kewenangan saya. Menjaga hubungan bukan berarti selalu memberikan jawaban yang diinginkan mahasiswa, tetapi memberikan informasi yang jujur dan membantu mereka menemukan jalur penyelesaian yang tepat.
+
+### 9.4 Accountability
+
+Saya bertanggung jawab atas keputusan akhir dalam materi yang disusun dan cara informasi disampaikan.
+
+AI hanya membantu menghasilkan draft dan mengolah bahasa. Saya tetap bertanggung jawab untuk memeriksa fakta, menjaga privasi, memahami konteks, membaca respons target, dan menentukan kapan sebuah pertanyaan harus diteruskan kepada manusia yang memiliki kewenangan.
+
+## 10. Reflection and Learning
+
+Proses ini menunjukkan bahwa penggunaan AI dalam komunikasi akademik tidak cukup hanya dinilai berdasarkan kualitas output.
+
+Pertama, saya perlu memahami perbedaan peran antara mahasiswa, student contributor, dosen atau staf, dan AI assistant. Masing-masing memiliki kepentingan dan kewenangan yang berbeda.
+
+Kedua, saya perlu mengenali perubahan state mahasiswa. Pertanyaan yang awalnya bersifat informasional dapat berubah menjadi pertanyaan individual yang membutuhkan keputusan manusia.
+
+Ketiga, output AI harus diperiksa melalui human revision. Pemeriksaan tidak hanya mencakup tata bahasa, tetapi juga akurasi, kewenangan, keterbacaan, dan akuntabilitas.
+
+Keempat, saya belajar bahwa adaptasi komunikasi membutuhkan interaksi. Dalam role-play, jawaban awal yang benar secara prosedural ternyata belum cukup membantu mahasiswa. Setelah muncul sinyal kebingungan, saya mengubah penjelasan, memberikan contoh pesan, dan memeriksa pemahaman.
+
+Kelima, saya memahami bahwa AI tidak perlu digunakan pada seluruh tahapan. Ketika muncul kasus individual atau keputusan akademik, keterlibatan manusia lebih tepat karena manusia memiliki kewenangan dan dapat memahami konteks secara lebih bertanggung jawab.
+
+Pelajaran utama saya adalah bahwa teknologi dapat membantu meningkatkan efisiensi komunikasi, tetapi kualitas hubungan tetap bergantung pada kemampuan manusia untuk mendengarkan, memahami, menyesuaikan respons, dan bertanggung jawab atas keputusan.
+
+## 11. Evidence and Verification Checklist
+
+| Komponen | Evidence | Status |
+|---|---|---|
+| Person & Character | Peta peran mahasiswa, student contributor, dosen/staf, dan AI | Terdokumentasi |
+| Objective & State | Empat state komunikasi beserta responsnya | Terdokumentasi |
+| AI Role | Pembagian tugas AI dan tanggung jawab manusia | Terdokumentasi |
+| Prompt | Prompt dengan batas penggunaan AI | Terdokumentasi |
+| AI Output | Draft FAQ berdasarkan brief | Terdokumentasi |
+| Human Revision | Perbandingan output AI dan revisi manusia | Terdokumentasi |
+| Privacy Review | Daftar data yang tidak dimasukkan ke prompt | Terdokumentasi |
+| Authority Review | Batas kewenangan AI dan student contributor | Terdokumentasi |
+| Risk Review | Risiko dan mitigasi | Terdokumentasi |
+| Target Interaction | Role-play mahasiswa yang bingung mengenai keterlambatan tugas | Skenario latihan terdokumentasi |
+| Response Adaptation | Perubahan respons V1–V4 berdasarkan sinyal target | Terdokumentasi dalam role-play |
+| Teach-back | Mahasiswa menjelaskan kembali langkah yang akan dilakukan | Terdokumentasi dalam role-play |
+| Agreement & Action | Komitmen dan rencana tindakan | Terdokumentasi |
+| Relationship Management | Strategi mendengarkan dan menyesuaikan komunikasi | Terdokumentasi |
+| Approval Record | Persetujuan pihak berwenang sebelum publikasi resmi | Menunggu persetujuan jika FAQ akan dipublikasikan |
 
 ### Review Checklist
 
-- ✔ Semua jawaban sesuai dengan sumber resmi.
-- ✔ Tidak ada informasi pribadi dalam prompt.
-- ✔ Tidak ada ketentuan akademik yang dibuat oleh AI.
-- ✔ Pertanyaan individual diarahkan kepada pihak yang berwenang.
-- ✔ Seluruh output AI telah diperiksa manusia.
-- ✔ Bahasa FAQ mudah dipahami mahasiswa.
-- ✔ Publikasi memperoleh persetujuan pihak yang berwenang.
+- [x] Peran dan kewenangan setiap pihak dibedakan.
+- [x] Objective dan empat state komunikasi dijelaskan.
+- [x] AI role dan prompt dibatasi.
+- [x] Output AI ditampilkan.
+- [x] Human revision disertai alasan.
+- [x] Akurasi dan sumber informasi diperhatikan.
+- [x] Privasi dan minimisasi data dijelaskan.
+- [x] Risiko dan mitigasi diidentifikasi.
+- [x] Role-play menunjukkan pertanyaan dan keberatan target.
+- [x] Sinyal kebingungan target diidentifikasi.
+- [x] Pendekatan komunikasi diubah berdasarkan respons target.
+- [x] Pemahaman target diperiksa melalui teach-back.
+- [x] Batas kewenangan tetap dijaga.
+- [x] Alasan tidak menggunakan lebih banyak AI dijelaskan.
 
-Evaluasi dilakukan dengan memeriksa ketepatan informasi, keterbacaan, kesesuaian jawaban dengan kebutuhan mahasiswa, dan ketepatan jalur eskalasi.
+## 12. Self-Assessment
 
-## 8. Self-Assessment
-
-| Dimensi | Skor | Evidence |
+| Dimensi | Target | Evidence |
 |---|---:|---|
 | Person & Character | 4/4 | Peran mahasiswa, student contributor, pihak akademik, dan AI dibedakan berdasarkan kepentingan, tanggung jawab, serta kewenangannya. |
 | Objective & State | 4/4 | Objective komunikasi dan empat state pengguna dipetakan, termasuk kondisi yang membutuhkan eskalasi kepada manusia. |
 | Repertoire, Language & AI | 4/4 | Terdapat pembagian AI role, prompt terarah, output, human revision, analisis kesalahan, dan pemeriksaan akurasi. |
-| Response & Adaptation | 4/4 | Output AI diperiksa dan disesuaikan berdasarkan akurasi, konteks, keterbacaan, dan kebutuhan mahasiswa. |
-| Agreement, Action & Relationship | 4/4 | Privasi, batas kewenangan, persetujuan publikasi, jalur eskalasi, dan alasan membatasi otomatisasi dijelaskan. |
-| **Total** | **20/20** | **Seluruh dimensi mencapai target kompetensi.** |
+| Response & Adaptation | 4/4 | Role-play menunjukkan sinyal kebingungan dan keberatan target, perubahan pendekatan komunikasi, pemberian bantuan yang lebih konkret, serta pemeriksaan pemahaman melalui teach-back. |
+| Agreement, Action & Relationship | 4/4 | Privasi, batas kewenangan, persetujuan publikasi, jalur eskalasi, komitmen tindakan, dan alasan membatasi otomatisasi dijelaskan. |
+| **Total** | **20/20** | **Target penilaian mandiri berdasarkan kelengkapan evidence yang didokumentasikan.** |
+
+## 13. Final Accountability Statement
+
+Saya memahami bahwa penggunaan AI dalam komunikasi akademik membutuhkan pembagian peran, batas kewenangan, pemeriksaan informasi, dan tanggung jawab manusia.
+
+Melalui penyusunan FAQ, saya menggunakan AI sebagai pattern assistant dan language assistant untuk membantu mengelompokkan pertanyaan dan menyusun draft jawaban. Saya tidak memberikan kewenangan kepada AI untuk menetapkan kebijakan, menentukan hasil akademik, atau mengambil keputusan atas kasus individual.
+
+Saya juga menunjukkan bahwa komunikasi yang efektif harus responsif terhadap kebutuhan target. Dalam role-play, saya mengidentifikasi sinyal kebingungan mahasiswa, mengubah cara menjelaskan, memberikan contoh pesan yang dapat digunakan, dan memeriksa pemahaman melalui teach-back.
+
+Saya menyimpulkan bahwa adaptasi komunikasi tidak berarti mengubah fakta atau melampaui kewenangan. Adaptasi berarti menyesuaikan cara menyampaikan informasi agar lebih mudah dipahami, sambil tetap menjaga akurasi, privasi, dan otoritas pihak yang berwenang.
+
+AI dapat membantu efisiensi penyusunan informasi, tetapi manusia tetap bertanggung jawab atas kebenaran, konteks, keputusan, dan kualitas hubungan dengan mahasiswa.
+
+**Kesimpulan:** dokumen ini memuat communication design, pembatasan peran AI, prompt dan output, human revision, privacy dan risk review, serta role-play yang memperlihatkan respons target dan perubahan pendekatan komunikasi. Role-play merupakan latihan terstruktur dan tidak diklaim sebagai percakapan nyata yang telah direkam.

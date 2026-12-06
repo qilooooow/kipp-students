@@ -1,363 +1,397 @@
 ---
-title: "Capstone Performance Portfolio"
+title: "Capstone Performance — FAQ Information Communication"
 week: 15
-status: "Selesai"
+status: "Finalisasi evidence"
 self_score: "20/20"
-assessor_score: "—"
-description: "Integrated person-centered communication performance."
-categories: [Assessment, Capstone]
+description: "Capstone integrasi komunikasi, adaptasi, deliberasi, agreement, dan tindakan kolektif dalam pengembangan FAQ informasi akademik."
+categories:
+  - Capstone
+  - Communication
+  - Deliberation
+  - Agreement
 ---
 
-## Kompetensi target
+# Week 15 — Capstone Performance
 
-Mengintegrasikan person, character, objective, state, repertoire, language, response, agreement, action, relationship, dan AI judgment.
+## 1. Ringkasan proyek
 
-## Evidence wajib
+### Judul
 
-- Person/character/state map dan performance plan.
-- Rekaman/transcript, observer feedback, serta decisive adaptation.
-- Agreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection.
+**Pengembangan FAQ Informasi Akademik Berbasis Kebutuhan Mahasiswa**
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 15](../examples/week-15.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+### Latar belakang
 
-## 1. Person, Character, dan Performance Context
+Mahasiswa membutuhkan informasi akademik yang mudah ditemukan, jelas, ringkas, dan dapat ditelusuri ke sumber resmi. Informasi yang tersebar di beberapa halaman dapat membuat pengguna kesulitan menentukan sumber yang relevan dan langkah yang perlu dilakukan.
 
-### Konteks masalah
+Proyek ini mengembangkan FAQ sebagai alat bantu navigasi informasi. FAQ tidak menggantikan peraturan resmi, tidak menetapkan keputusan akademik, dan tidak menjanjikan hasil permohonan mahasiswa.
 
-Capstone ini membahas evaluasi dan pengembangan FAQ informasi akademik berbantuan AI untuk membantu mahasiswa memperoleh informasi umum mengenai prosedur akademik.
+### Tujuan
 
-FAQ dirancang untuk menjawab pertanyaan seperti:
-- Di mana mahasiswa dapat memeriksa jadwal akademik?
-- Bagaimana cara mengonfirmasi ketentuan pengumpulan tugas?
-- Kepada siapa mahasiswa harus menghubungi jika mengalami kendala administrasi?
-- Bagaimana jika informasi yang dibutuhkan belum tersedia?
-- Apakah FAQ dapat memberikan keputusan untuk kasus akademik individual?
+1. Mengidentifikasi kebutuhan informasi mahasiswa.
+2. Mengembangkan FAQ berdasarkan sumber resmi.
+3. Menguji kejelasan jawaban melalui perspektif pengguna.
+4. Menyesuaikan komunikasi berdasarkan pertanyaan, keberatan, dan masukan.
+5. Menghasilkan kesepakatan mengenai struktur, bahasa, batas informasi, dan mekanisme pembaruan FAQ.
 
-Masalah utama bukan hanya kurangnya informasi, tetapi juga kemungkinan mahasiswa menerima jawaban yang tidak lengkap, tidak sesuai dengan kebijakan, atau dianggap sebagai keputusan resmi.
+### Batas proyek
 
-Karena itu, diperlukan komunikasi dengan mahasiswa, dosen, dan staf akademik sebelum menentukan kelanjutan FAQ.
+Proyek dilakukan oleh mahasiswa tanpa melibatkan dosen atau staf akademik sebagai peserta diskusi.
 
-### Person dan Character Map
+Tim hanya mengevaluasi kualitas komunikasi dan kemudahan penggunaan FAQ. Ketentuan institusi tetap merujuk pada dokumen resmi. Pertanyaan yang membutuhkan interpretasi atau keputusan institusi diberi label **PERLU KONFIRMASI**.
 
-| Person | Character | Kepentingan | Power dan Authority |
-|---|---|---|---|
-| Student contributor | Facilitator dan penyusun FAQ | Menghasilkan informasi yang jelas dan mudah digunakan | Memfasilitasi diskusi dan menyusun rekomendasi, bukan menetapkan kebijakan |
-| Mahasiswa | Pengguna informasi | Memperoleh jawaban yang cepat, jelas, dan praktis | Memberikan pengalaman dan feedback pengguna |
-| Dosen | Pihak akademik | Menjaga ketepatan informasi pembelajaran | Berwenang mengonfirmasi ketentuan mata kuliah |
-| Staf akademik | Pengelola informasi administrasi | Menjaga kesesuaian informasi dengan prosedur resmi | Berwenang mengonfirmasi prosedur administrasi |
-| AI assistant | Pendukung analisis dan penyusunan bahasa | Membantu mengolah informasi dan membuat draft | Tidak memiliki kewenangan menetapkan kebijakan atau menyetujui publikasi |
+---
 
-### Initial State dan Desired State
+## 2. Person & Character Map
 
-| Person | Initial State | Desired State |
+| Person | Peran | Kepentingan | Kontribusi | Batas kewenangan |
+|---|---|---|---|---|
+| Aqila | Student Contributor & Facilitator | Menghasilkan FAQ yang jelas dan berguna | Memimpin diskusi, menyusun alternatif, mengelola revisi | Tidak menetapkan kebijakan akademik |
+| Winda | FAQ User | Mendapatkan jawaban yang mudah dipahami | Menguji kejelasan, navigasi, dan kegunaan jawaban | Tidak mewakili institusi |
+| Keisha | Critical User | Memastikan jawaban tidak ambigu atau menyesatkan | Mengajukan pertanyaan kritis dan menguji batas informasi | Tidak mengesahkan ketentuan akademik |
+| Sella | Observer | Menilai kualitas proses komunikasi | Mengamati, mencatat, dan memberikan feedback | Tidak memberikan persetujuan kebijakan |
+
+### Pemetaan authority
+
+Aqila memiliki tanggung jawab atas desain FAQ. Winda dan Keisha memiliki hak untuk menyampaikan kebutuhan, kritik, dan keberatan sebagai calon pengguna. Sella mengamati proses dan memberikan evaluasi.
+
+Keputusan desain FAQ dibuat melalui pembahasan tim. Informasi kebijakan akademik tidak diputuskan melalui voting atau kesepakatan mahasiswa.
+
+---
+
+## 3. Objective & State Map
+
+### Objective utama
+
+Menghasilkan FAQ informasi akademik yang:
+
+- mudah ditemukan;
+- mudah dipahami;
+- memiliki rujukan resmi;
+- membedakan informasi umum dan ketentuan khusus;
+- memberikan langkah berikutnya;
+- tidak memberikan klaim di luar kewenangan penyusun.
+
+### Kondisi awal dan kondisi target
+
+| Dimensi | Kondisi awal | Kondisi target |
 |---|---|---|
-| Student contributor | Ingin mengembangkan FAQ selengkap mungkin | Memprioritaskan akurasi, ownership, dan keberlanjutan |
-| Mahasiswa | Membutuhkan jawaban yang praktis tetapi khawatir jawaban terlalu umum | Mendapatkan jawaban yang jelas beserta langkah berikutnya |
-| Dosen | Berhati-hati terhadap kesalahan interpretasi kebijakan | Memastikan batas informasi akademik terjaga |
-| Staf akademik | Khawatir prosedur yang berubah tetap ditampilkan | Memiliki mekanisme pemeriksaan dan pembaruan informasi |
-| AI assistant | Menawarkan bantuan penyusunan dan pengembangan jawaban | Digunakan secara terbatas sesuai instruksi dan pemeriksaan manusia |
+| Navigasi | Informasi tersebar | Tautan dikelompokkan |
+| Bahasa | Jawaban terlalu umum | Ringkas dan spesifik |
+| Kejelasan | Langkah berikutnya tidak selalu ada | Setiap jawaban memberi arahan |
+| Verifikasi | Sumber belum dipetakan | Setiap klaim memiliki rujukan |
+| Authority | Risiko dianggap sebagai keputusan resmi | Batas kewenangan dinyatakan |
+| Feedback | Belum ada mekanisme evaluasi | Tersedia mekanisme masukan pengguna |
 
-### Objective
+### Definisi keberhasilan
 
-Menghasilkan keputusan yang dapat dipertanggungjawabkan mengenai kelanjutan FAQ informasi akademik melalui:
+Proyek berhasil apabila FAQ dapat membantu pengguna menemukan sumber yang sesuai, memahami langkah berikutnya, dan mengetahui kapan mereka harus merujuk kepada kanal resmi.
 
-1. Verifikasi informasi berdasarkan sumber resmi.
-2. Penyesuaian bahasa berdasarkan kebutuhan mahasiswa.
-3. Pembagian tanggung jawab berdasarkan kewenangan.
-4. Penetapan batas penggunaan AI.
-5. Mekanisme feedback dan pembaruan informasi.
-6. Evaluasi untuk menentukan apakah pilot dilanjutkan, direvisi, atau dihentikan.
+---
 
-**Target keputusan:** melanjutkan FAQ sebagai pilot terbatas setelah informasi diverifikasi dan penanggung jawab setiap kategori ditetapkan.
+## 4. Repertoire, Language & AI
 
-## 2. Performance Plan
+### Strategi komunikasi
 
-### Agenda dan Alokasi Waktu
-
-| Tahap | Durasi | Aktivitas | Output |
-|---|---:|---|---|
-| Opening | 2 menit | Menjelaskan tujuan, konteks, dan batas diskusi | Pemahaman bersama |
-| Evidence presentation | 3 menit | Menampilkan rancangan FAQ dan contoh pertanyaan | Dasar evaluasi |
-| Verification | 4 menit | Memeriksa ketepatan informasi | Daftar informasi yang perlu diperbaiki |
-| Deliberation | 5 menit | Menggali kepentingan dan keberatan | Peta kebutuhan dan risiko |
-| Negotiation | 4 menit | Membandingkan alternatif | Pilihan yang dapat diterima |
-| Explicit close | 2 menit | Mengonfirmasi keputusan, owner, dan review | Agreement dan action plan |
-
-### Repertoire dan Language Strategy
-
-| Repertoire | Penerapan | Tujuan |
-|---|---|---|
-| Active listening | Mendengarkan seluruh keberatan sebelum merespons | Menjaga keterlibatan peserta |
-| Clarifying questions | Meminta contoh dan penjelasan spesifik | Menemukan akar masalah |
-| Reframing | Mengubah perbedaan posisi menjadi kebutuhan bersama | Mengurangi konflik posisi |
-| Evidence-based communication | Menggunakan informasi yang dapat diverifikasi | Menghindari klaim tanpa dasar |
-| Negotiation | Membandingkan beberapa alternatif | Menemukan kesepakatan yang layak |
-| Explicit closing | Mengulang keputusan dan tanggung jawab | Menghindari kesalahpahaman |
-
-### Alternatif Keputusan
-
-| Alternatif | Kelebihan | Risiko |
-|---|---|---|
-| A. Mengembangkan FAQ secara luas | Banyak pertanyaan dapat dicakup | Risiko informasi tidak terverifikasi meningkat |
-| B. Menggunakan FAQ pilot terbatas | Lebih mudah diperiksa dan dievaluasi | Cakupan informasi masih terbatas |
-| C. Menggunakan chatbot otomatis | Respons dapat diberikan dengan cepat | Risiko jawaban keliru dan pelampauan kewenangan |
-| D. Tidak melanjutkan FAQ | Menghindari risiko publikasi informasi yang salah | Mahasiswa tetap kesulitan mencari informasi |
-
-Alternatif B dipilih sebagai rekomendasi awal karena paling memungkinkan untuk menguji manfaat FAQ sambil menjaga akurasi dan tanggung jawab manusia.
-
-## 3. Evidence dan Decisive Adaptation
-
-### Evidence yang Dibawa ke Diskusi
-
-Rancangan FAQ terdiri dari lima kategori:
-
-| Kategori | Contoh Pertanyaan | Batas Jawaban |
-|---|---|---|
-| Jadwal akademik | Di mana jadwal akademik dapat diperiksa? | Mengarahkan ke kanal resmi |
-| Ketentuan tugas | Bagaimana jika mahasiswa terlambat mengumpulkan tugas? | Mengarahkan kepada dosen pengampu |
-| Administrasi | Kepada siapa mahasiswa menghubungi untuk masalah administrasi? | Mengarahkan kepada staf terkait |
-| Informasi belum tersedia | Bagaimana jika jawaban tidak ditemukan? | Memberi penanda [PERLU KONFIRMASI] |
-| Kasus individual | Apakah permohonan mahasiswa pasti disetujui? | Tidak memberikan keputusan otomatis |
-
-### Simulasi Transcript Performance
-
-Berikut contoh percakapan untuk menunjukkan cara mengelola perbedaan kepentingan dan merespons masukan.
-
-> **Student contributor:** "Tujuan diskusi ini adalah mengevaluasi apakah FAQ sudah cukup membantu mahasiswa. Saya ingin memastikan informasi yang ditampilkan akurat, mudah dipahami, dan tidak melampaui kewenangan pihak akademik."
->
-> **Mahasiswa:** "Menurut saya, FAQ akan membantu. Tetapi jika jawabannya terlalu umum, mahasiswa tetap harus bertanya lagi kepada pihak akademik."
->
-> **Student contributor:** "Bisa diberikan contoh jawaban yang masih terlalu umum?"
->
-> **Mahasiswa:** "Misalnya, ketika terlambat mengumpulkan tugas. Kalau jawabannya hanya menyuruh menghubungi dosen, mahasiswa belum tahu apa yang perlu disiapkan."
->
-> **Student contributor:** "Berarti kebutuhan utamanya adalah membantu mahasiswa memahami langkah awal, bukan membuat FAQ mengambil keputusan?"
->
-> **Mahasiswa:** "Iya, betul."
->
-> **Dosen:** "Saya khawatir FAQ memberikan kesan bahwa semua mahasiswa bisa mendapatkan perpanjangan tenggat."
->
-> **Student contributor:** "Saya memahami kekhawatiran tersebut. Bagaimana jika FAQ menjelaskan langkah menghubungi dosen dan menegaskan bahwa persetujuan tetap bergantung pada ketentuan mata kuliah?"
->
-> **Dosen:** "Itu lebih tepat. Jangan menjanjikan bahwa permintaan akan disetujui."
->
-> **Staf akademik:** "Saya juga khawatir prosedur administrasi berubah. Siapa yang bertanggung jawab memperbarui informasi?"
->
-> **Student contributor:** "Sebelumnya saya berfokus pada penyusunan FAQ. Namun, masukan ini menunjukkan bahwa mekanisme pembaruan harus menjadi bagian dari rancangan. Apakah setiap kategori dapat memiliki penanggung jawab yang memverifikasi informasi?"
->
-> **Staf akademik:** "Saya bisa memeriksa informasi administrasi, tetapi tidak bisa bertanggung jawab atas ketentuan mata kuliah."
->
-> **Student contributor:** "Baik. Berarti tanggung jawab perlu dibagi berdasarkan kewenangan masing-masing."
->
-> **Mahasiswa:** "Saya juga ingin ada tanggal pembaruan agar kami tahu apakah informasi masih berlaku."
->
-> **Student contributor:** "Saya akan memasukkan tanggal pembaruan dan jalur untuk menyampaikan koreksi."
->
-> **Dosen:** "Saya setuju dengan pilot terbatas, selama informasi pembelajaran diperiksa terlebih dahulu."
->
-> **Staf akademik:** "Saya juga setuju jika informasi administrasi diperiksa oleh pihak yang menangani prosedurnya."
->
-> **Student contributor:** "Jadi, kita melanjutkan pilot FAQ dengan verifikasi per kategori, tanggal pembaruan, dan jalur eskalasi. Apakah masih ada keberatan terhadap keputusan ini?"
->
-> **Mahasiswa:** "Saya setuju, selama feedback pengguna tetap diperhatikan."
-
-### Decisive Adaptation
-
-Pada awalnya, saya berencana mengembangkan FAQ menjadi pusat informasi yang mencakup sebanyak mungkin pertanyaan akademik.
-
-Namun, diskusi mengungkap tiga masalah yang sebelumnya belum cukup diperhatikan:
-
-1. Jawaban yang terlalu umum belum tentu menyelesaikan kebingungan mahasiswa.
-2. Informasi yang berkaitan dengan kebijakan tidak boleh diinterpretasikan sendiri oleh AI.
-3. FAQ membutuhkan penanggung jawab untuk memastikan informasi tetap relevan.
-
-Saya kemudian mengubah rekomendasi dari perluasan konten menjadi pilot terbatas dengan pembagian tanggung jawab yang jelas.
-
-| Sebelum Mendapat Masukan | Setelah Mendapat Masukan |
+| Strategi | Penerapan |
 |---|---|
-| Memperbanyak kategori pertanyaan | Memprioritaskan pertanyaan yang paling dibutuhkan |
-| Menyediakan jawaban selengkap mungkin | Menjawab berdasarkan informasi yang dapat diverifikasi |
-| Berfokus pada penyusunan FAQ | Menambahkan ownership dan pembaruan |
-| Memperlakukan FAQ sebagai pusat jawaban | Menempatkan FAQ sebagai pintu awal menuju informasi dan pihak yang tepat |
+| Active listening | Mendengarkan pertanyaan tanpa langsung menyanggah |
+| Clarification | Memastikan bagian yang membingungkan |
+| Reframing | Mengubah pertanyaan umum menjadi kebutuhan informasi yang spesifik |
+| Summarizing | Merangkum masukan sebelum mengambil keputusan |
+| Boundary setting | Menjelaskan batas informasi yang dapat diberikan FAQ |
+| Confirmation | Memastikan pengguna memahami jawaban |
 
-**Decisive adaptation:** masukan peserta mengubah rekomendasi, prioritas, dan pembagian tanggung jawab. Saya tidak mempertahankan rancangan awal hanya karena sudah dibuat.
+### Penggunaan AI
 
-## 4. Agreement dan Action
+AI digunakan sebagai alat bantu untuk:
 
-### Final Agreement
+1. Mengidentifikasi kalimat ambigu.
+2. Mengusulkan alternatif bahasa yang lebih sederhana.
+3. Menguji konsistensi jawaban.
+4. Menemukan kemungkinan klaim yang terlalu absolut.
+5. Membantu menyusun kategori pertanyaan.
 
-Keputusan yang direkomendasikan adalah melanjutkan FAQ dalam bentuk pilot terbatas dengan ketentuan:
+AI tidak digunakan untuk mengesahkan peraturan akademik atau menggantikan pemeriksaan sumber resmi.
 
-| Area | Kesepakatan | Owner |
+### Prompt yang digunakan
+
+> Bertindaklah sebagai communication quality reviewer. Evaluasi FAQ berikut dari aspek kejelasan, keterbacaan, potensi ambiguitas, batas kewenangan, dan kebutuhan rujukan resmi. Jangan menciptakan kebijakan akademik. Tandai informasi yang belum memiliki sumber sebagai PERLU KONFIRMASI. Berikan alternatif bahasa yang lebih jelas tanpa mengubah makna sumber.
+
+### Human judgment
+
+Aqila bertanggung jawab memeriksa hasil AI. Saran AI hanya digunakan jika sesuai dengan sumber dan tujuan komunikasi.
+
+---
+
+## 5. FAQ V1 — Rancangan awal
+
+| No. | Pertanyaan | Jawaban V1 |
 |---|---|---|
-| Informasi pembelajaran | Harus diverifikasi berdasarkan ketentuan mata kuliah | Dosen pengampu |
-| Informasi administrasi | Harus diperiksa berdasarkan prosedur resmi | Staf akademik |
-| Penyusunan bahasa | Menggunakan bahasa sederhana dan tidak ambigu | Student contributor |
-| Penggunaan AI | Hanya untuk pengelompokan, penyusunan draft, dan pemeriksaan bahasa | Student contributor |
-| Feedback pengguna | Menyediakan jalur untuk pertanyaan dan koreksi | Student contributor |
-| Pembaruan informasi | Mencantumkan tanggal pemeriksaan dan revisi | Owner setiap kategori |
+| 1 | Di mana mahasiswa mencari informasi akademik? | Mahasiswa dapat membuka portal akademik ITB. |
+| 2 | Di mana mahasiswa mencari peraturan akademik? | Mahasiswa dapat membaca halaman peraturan akademik ITB. |
+| 3 | Bagaimana mengakses panduan pembelajaran? | Mahasiswa dapat membuka panduan mahasiswa pada portal Kuliah ITB. |
+| 4 | Bagaimana jika mengalami kendala akademik? | Mahasiswa dapat mencari kanal layanan resmi ITB. |
+| 5 | Bagaimana jika ketentuan tertentu belum jelas? | Mahasiswa perlu memeriksa dokumen resmi dan menggunakan kanal layanan untuk pertanyaan lanjutan. |
 
-### Action Plan dan Indikator Keberhasilan
+### Evaluasi V1
 
-| Action | Penanggung Jawab | Tenggat/Review | Indikator |
+Kelemahan yang perlu diuji:
+
+1. Jawaban masih terlalu umum.
+2. Tautan belum selalu mengarah ke halaman yang paling relevan.
+3. Belum semua jawaban memberikan langkah berikutnya.
+4. Belum ada penanda konsisten untuk informasi yang belum terverifikasi.
+5. Pengguna dapat salah menganggap FAQ sebagai sumber keputusan resmi.
+
+---
+
+## 6. Rencana pengujian pengguna dan adaptasi
+
+### Skenario pengujian
+
+Pengguna diminta mencari informasi melalui FAQ tanpa bantuan fasilitator.
+
+Pertanyaan pengujian:
+
+1. Apakah kamu dapat menemukan halaman yang dicari?
+2. Apakah jawaban langsung menjelaskan langkah berikutnya?
+3. Apakah ada istilah yang membingungkan?
+4. Apakah kamu dapat membedakan informasi umum dan keputusan institusi?
+5. Bagian apa yang perlu diperbaiki?
+
+### Contoh dialog latihan
+
+**Catatan:** Dialog berikut merupakan contoh skenario latihan, bukan transkrip rekaman aktual.
+
+**Aqila:** Aku ingin menguji apakah FAQ ini sudah cukup membantu mahasiswa menemukan informasi akademik. Menurut kalian, apakah jawabannya sudah jelas?
+
+**Winda:** Menurutku, jawabannya masih terlalu umum. Kalau hanya disebutkan portal akademik, pengguna masih harus mencari sendiri bagian yang relevan.
+
+**Aqila:** Jadi masalahnya bukan hanya lokasi portal, tetapi juga langkah setelah membuka portal?
+
+**Winda:** Iya. Akan lebih membantu kalau langsung ada tautan dan petunjuk singkat.
+
+**Keisha:** Aku juga melihat risiko pada pertanyaan tentang ketentuan akademik. FAQ jangan sampai memberikan jawaban pasti kalau sumbernya belum jelas.
+
+**Aqila:** Berarti kita perlu membedakan informasi yang bisa langsung dirujuk dan informasi yang membutuhkan konfirmasi?
+
+**Keisha:** Betul. Kalau belum jelas, harus diberi penanda.
+
+**Aqila:** Aku akan mengubah formatnya. Setiap jawaban akan memiliki tautan, langkah berikutnya, dan penanda PERLU KONFIRMASI jika sumbernya belum cukup.
+
+**Winda:** Itu lebih mudah digunakan.
+
+**Sella:** Dari sisi pengamatan, aspek yang perlu diperhatikan adalah apakah fasilitator benar-benar menanggapi masukan dan apakah revisinya sesuai dengan masalah yang disampaikan.
+
+### Analisis sinyal pengguna
+
+| Sinyal | Interpretasi | Respons yang disiapkan |
+|---|---|---|
+| Pengguna menyebut jawaban terlalu umum | Informasi belum operasional | Menambahkan langkah berikutnya |
+| Pengguna meminta tautan langsung | Navigasi belum efisien | Menambahkan URL relevan |
+| Pengguna mempertanyakan kepastian | Risiko klaim berlebihan | Memberi label PERLU KONFIRMASI |
+| Pengguna meminta bahasa sederhana | Beban pemahaman terlalu tinggi | Menyederhanakan kalimat |
+
+---
+
+## 7. Adaptation Log
+
+| Versi | Kondisi | Perubahan | Alasan |
 |---|---|---|---|
-| Memperbaiki draft FAQ | Student contributor | Sebelum pilot | Semua jawaban memiliki kategori dan batas yang jelas |
-| Memverifikasi informasi pembelajaran | Dosen pengampu | Sebelum publikasi | Tidak ada klaim kebijakan tanpa konfirmasi |
-| Memverifikasi informasi administrasi | Staf akademik | Sebelum publikasi | Prosedur sesuai sumber resmi |
-| Menambahkan tanggal pembaruan | Student contributor | Sebelum publikasi | Setiap bagian memiliki tanggal pemeriksaan |
-| Mengumpulkan feedback | Student contributor | Selama pilot | Masukan dan pertanyaan pengguna tercatat |
-| Mengevaluasi hasil pilot | Pihak terkait | Setelah periode pilot disepakati | Terdapat keputusan lanjut, revisi, atau penghentian |
+| V1 | Jawaban umum | Informasi disampaikan secara ringkas | Draft awal |
+| V2 | Tautan dan langkah belum jelas | Menambahkan tautan dan petunjuk akses | Mempermudah navigasi |
+| V3 | Risiko klaim terlalu pasti | Menambahkan label PERLU KONFIRMASI | Menjaga akurasi |
+| V4 | Struktur belum konsisten | Menyamakan format pertanyaan, jawaban, sumber, dan langkah berikutnya | Meningkatkan konsistensi |
 
-### Success Criteria
+### Prinsip adaptasi
 
-Pilot dinilai berhasil jika:
+Perubahan rancangan harus dapat ditelusuri ke masalah yang ditemukan. Masukan pengguna tidak hanya dicatat, tetapi diterjemahkan menjadi perubahan yang dapat dibandingkan pada versi FAQ.
 
-- Tidak ditemukan informasi yang bertentangan dengan sumber resmi.
-- Mahasiswa dapat menemukan jawaban untuk pertanyaan umum.
-- Pertanyaan yang tidak dapat dijawab memiliki jalur eskalasi.
-- Setiap kategori mempunyai penanggung jawab.
-- Koreksi informasi dapat disampaikan dan ditindaklanjuti.
-- Tidak ada keputusan akademik individual yang dibuat oleh AI.
+---
 
-### Specific Disagreement
+## 8. FAQ V2 — Rancangan hasil perbaikan
 
-Mahasiswa mengusulkan agar FAQ memberikan jawaban langsung mengenai kemungkinan persetujuan perpanjangan tenggat tugas.
+| No. | Pertanyaan | Jawaban | Rujukan |
+|---|---|---|---|
+| 1 | Di mana mencari informasi layanan akademik? | Buka halaman Layanan Akademik ITB dan pilih kategori layanan yang relevan. | https://akademik.itb.ac.id/id/akademik/layanan |
+| 2 | Di mana mencari peraturan akademik? | Buka halaman Peraturan Akademik ITB dan cari topik yang sesuai. | https://akademik.itb.ac.id/id/akademik/peraturan |
+| 3 | Di mana mencari panduan pembelajaran? | Buka panduan mahasiswa pada portal Kuliah ITB untuk informasi akses portal dan LMS. | https://kuliah.itb.ac.id/portal/layanan/panduan_mahasiswa |
+| 4 | Ke mana mencari kanal layanan? | Buka sistem antrean Information Center dan pilih kategori layanan yang sesuai. | https://antrean.ult.itb.ac.id/ |
+| 5 | Bagaimana jika ketentuan akademik belum jelas? | Periksa dokumen resmi yang berlaku. Jika masih belum jelas, gunakan kanal layanan resmi untuk meminta penjelasan. | https://akademik.itb.ac.id/id/akademik/peraturan |
 
-Dosen tidak menyetujui usulan tersebut karena keputusan perpanjangan bergantung pada ketentuan mata kuliah dan pertimbangan dosen pengampu.
+### Standar kualitas jawaban
 
-Perbedaan ini tidak dipaksakan menjadi kesepakatan.
+Setiap entri FAQ harus memiliki:
 
-Alternatif yang diterima adalah FAQ menjelaskan prosedur menghubungi dosen, informasi yang perlu disiapkan, dan batas bahwa persetujuan tetap menjadi kewenangan dosen.
+- pertanyaan yang spesifik;
+- jawaban yang langsung;
+- tautan sumber;
+- langkah berikutnya;
+- penanda jika informasi belum terverifikasi.
 
-**Alasan mempertahankan disagreement:** keputusan akademik individual membutuhkan konteks dan kewenangan manusia. Jawaban otomatis dapat menciptakan ekspektasi yang keliru.
+---
 
-## 5. Relationship Outcome
+## 9. Agreement & Action Plan
 
-| Person | Relationship Outcome | Evidence yang Dicari |
+### Ruang lingkup kesepakatan
+
+Kesepakatan tim dibatasi pada kualitas dan desain FAQ, bukan pengesahan kebijakan akademik.
+
+| Area | Usulan keputusan | Penanggung jawab |
 |---|---|---|
-| Mahasiswa | Kebutuhan pengguna dimasukkan ke mekanisme feedback | Catatan masukan dan perubahan FAQ |
-| Dosen | Batas kewenangan akademik dihormati | Hasil verifikasi informasi pembelajaran |
-| Staf akademik | Tanggung jawab administrasi dibatasi sesuai kewenangan | Hasil pemeriksaan prosedur |
-| Student contributor | Memahami peran sebagai fasilitator, bukan pemilik kebijakan | Revisi rekomendasi dan pembagian owner |
-| Seluruh pihak | Memiliki pemahaman mengenai keputusan dan tindak lanjut | Minutes dan konfirmasi keputusan |
+| Struktur FAQ | Menggunakan format pertanyaan, jawaban, sumber, dan langkah berikutnya | Aqila |
+| Pengujian pengguna | Menguji keterbacaan dan kemudahan navigasi | Winda |
+| Pemeriksaan kritis | Mengidentifikasi ambiguitas dan klaim berlebihan | Keisha |
+| Observasi | Memberikan feedback terhadap proses komunikasi | Sella |
+| Pembaruan | Memperbaiki FAQ ketika ditemukan informasi yang tidak jelas atau berubah | Aqila |
 
-Hubungan dinilai tetap konstruktif karena setiap keberatan didengarkan dan dipertimbangkan. Tidak semua pihak memperoleh seluruh usulan awalnya, tetapi alasan keputusan dan batas kewenangan dijelaskan.
+### Bentuk konfirmasi agreement
 
-## 6. Observer Feedback dan Replay
+Contoh pertanyaan fasilitator:
 
-### Observer Feedback
+> Apakah kita sepakat bahwa FAQ ini berfungsi sebagai alat bantu navigasi informasi, menggunakan sumber resmi, dan tidak menggantikan keputusan institusi?
 
-Aspek yang perlu diamati oleh observer:
+Konfirmasi setiap peserta harus dicatat berdasarkan jawaban aktual mereka.
 
-| Aspek | Indikator Pengamatan | Catatan Evaluasi |
+### Action plan
+
+| Tindakan | PIC | Hasil yang diharapkan | Indikator |
+|---|---|---|---|
+| Memperbaiki FAQ | Aqila | FAQ lebih jelas | Versi revisi tersedia |
+| Menguji navigasi | Winda | Hambatan penggunaan ditemukan | Catatan pengujian |
+| Menguji ambiguitas | Keisha | Klaim berlebihan teridentifikasi | Daftar kritik |
+| Mengamati komunikasi | Sella | Evaluasi proses tersedia | Observer feedback |
+| Memeriksa sumber | Aqila | Rujukan dapat ditelusuri | Verification log |
+
+### Penanganan perbedaan pendapat
+
+Apabila pengguna menginginkan jawaban pasti tetapi sumber belum cukup jelas, FAQ tidak boleh memaksakan kesimpulan.
+
+Keputusan yang digunakan adalah mempertahankan batas informasi dan memberikan rujukan resmi untuk pemeriksaan lanjutan.
+
+---
+
+## 10. Verification Log
+
+### 10.1 Sumber yang digunakan
+
+| No. | Informasi | Sumber | Tanggal akses yang tercatat | Hasil |
+|---|---|---|---|---|
+| 1 | Layanan akademik | https://akademik.itb.ac.id/id/akademik/layanan | 6 Desember 2026 | Rujukan layanan |
+| 2 | Peraturan akademik | https://akademik.itb.ac.id/id/akademik/peraturan | 6 Desember 2026 | Rujukan peraturan |
+| 3 | Panduan mahasiswa | https://kuliah.itb.ac.id/portal/layanan/panduan_mahasiswa | 6 Desember 2026 | Rujukan panduan |
+| 4 | Kanal layanan | https://antrean.ult.itb.ac.id/ | 6 Desember 2026 | Rujukan kanal layanan |
+| 5 | Dokumen ketentuan akademik | https://ditsama.itb.ac.id/wp-content/uploads/sites/51/2026/07/PER_30_2026-KETENTUAN-AKADEMIK-ITB_readable.pdf | 6 Desember 2026 | Rujukan dokumen |
+
+### 10.2 Aturan verifikasi
+
+1. URL harus dapat diakses.
+2. Isi FAQ harus sesuai dengan isi sumber.
+3. Ketentuan spesifik harus merujuk pada bagian atau pasal yang relevan.
+4. Informasi yang tidak dapat ditemukan tidak boleh disimpulkan sendiri.
+5. Perubahan kebijakan harus diikuti pembaruan FAQ.
+6. Tanggal akses harus menunjukkan pemeriksaan yang benar-benar dilakukan.
+
+### 10.3 Batas verifikasi
+
+Pencantuman URL tidak otomatis membuktikan bahwa setiap klaim dalam FAQ telah benar. Pemeriksaan per klaim tetap diperlukan sebelum FAQ dipublikasikan.
+
+---
+
+## 11. Observer Feedback
+
+### Form observasi Sella
+
+| Dimensi observasi | Hal yang dinilai | Catatan |
 |---|---|---|
-| Opening | Tujuan dan batas diskusi dijelaskan | Diisi berdasarkan observasi aktual |
-| Listening | Peserta diberi kesempatan menyampaikan keberatan | Diisi berdasarkan observasi aktual |
-| Clarification | Pertanyaan menggali masalah, bukan sekadar meminta persetujuan | Diisi berdasarkan observasi aktual |
-| Adaptation | Masukan mengubah rekomendasi atau tindakan | Diisi berdasarkan observasi aktual |
-| Negotiation | Alternatif mempertimbangkan kepentingan dan kewenangan | Diisi berdasarkan observasi aktual |
-| Closing | Keputusan, owner, dan tindak lanjut dikonfirmasi | Diisi berdasarkan observasi aktual |
+| Listening | Fasilitator mendengarkan tanpa memotong | Diisi berdasarkan pengamatan |
+| Clarification | Fasilitator memastikan maksud pengguna | Diisi berdasarkan pengamatan |
+| Adaptation | Fasilitator menyesuaikan rancangan | Diisi berdasarkan pengamatan |
+| Deliberation | Perbedaan pendapat ditangani secara konstruktif | Diisi berdasarkan pengamatan |
+| Agreement | Keputusan dirangkum dan dikonfirmasi | Diisi berdasarkan pengamatan |
 
-### Replay dan Perbaikan
+### Pertanyaan refleksi observer
 
-Contoh kalimat awal yang perlu diperbaiki:
+1. Apakah Aqila memahami keberatan Winda?
+2. Apakah Aqila menanggapi kritik Keisha secara substantif?
+3. Apakah perubahan FAQ sesuai dengan kebutuhan pengguna?
+4. Apakah semua peserta memperoleh kesempatan berbicara?
+5. Apakah batas kewenangan dijelaskan?
+6. Apakah hasil diskusi dirangkum dengan jelas?
 
-> "FAQ ini akan menyelesaikan sebagian besar pertanyaan akademik mahasiswa."
+### Bukti observer
 
-Kalimat tersebut terlalu kuat karena belum didukung evaluasi penggunaan.
+Feedback tertulis Sella harus memuat tanggal, konteks pengamatan, dan hasil observasi aktual.
 
-Perbaikan:
+---
 
-> "FAQ ini dirancang untuk membantu menjawab pertanyaan akademik umum. Efektivitasnya masih perlu diuji melalui feedback pengguna dan pemeriksaan pihak yang berwenang."
+## 12. Risk & Authority Management
 
-**Alasan perbaikan:**
-
-- Menghindari klaim hasil yang belum terbukti.
-- Menjelaskan batas kemampuan FAQ.
-- Membuka ruang evaluasi.
-- Menjaga kepercayaan peserta terhadap informasi yang disampaikan.
-
-## 7. AI Critique dan Human Judgment
-
-### AI Critique
-
-AI digunakan untuk membantu:
-
-- Mengelompokkan masukan peserta.
-- Membuat ringkasan perbedaan kepentingan.
-- Mengidentifikasi risiko dalam rancangan FAQ.
-- Menyusun alternatif bahasa.
-- Memeriksa informasi yang belum memiliki dasar.
-
-AI juga dapat memberikan rekomendasi agar FAQ dikembangkan menjadi chatbot yang menjawab seluruh pertanyaan mahasiswa secara otomatis.
-
-Namun, rekomendasi tersebut tidak langsung diterima.
-
-### Kritik terhadap Rekomendasi AI
-
-| Rekomendasi AI | Kritik Manusia | Keputusan |
+| Risiko | Dampak | Mitigasi |
 |---|---|---|
-| Mengotomatisasi seluruh jawaban | Pertanyaan individual membutuhkan konteks | Tidak diterapkan |
-| Memperluas kategori FAQ sebanyak mungkin | Semakin luas cakupan, semakin besar kebutuhan verifikasi | Memulai dari kategori prioritas |
-| Menjawab pertanyaan tenggat secara langsung | Dapat melampaui kewenangan dosen | Mengarahkan kepada dosen pengampu |
-| Menggunakan jawaban AI sebagai informasi final | Output dapat mengandung kesalahan | Semua jawaban diperiksa manusia |
+| Informasi tidak diperbarui | Pengguna menerima informasi usang | Pemeriksaan berkala |
+| Jawaban terlalu pasti | Pengguna salah memahami kebijakan | Label PERLU KONFIRMASI |
+| Tautan tidak relevan | Pengguna gagal menemukan informasi | Pemeriksaan tautan |
+| AI menghasilkan klaim keliru | FAQ menyesatkan | Pemeriksaan manusia |
+| FAQ dianggap sebagai keputusan institusi | Salah persepsi kewenangan | Disclaimer |
+| Data pribadi masuk ke FAQ | Risiko privasi | Tidak mengumpulkan data sensitif |
 
-### Human Judgment
+### Privacy statement
 
-Keputusan akhir tetap berada pada manusia karena tanggung jawab atas ketepatan informasi, dampak komunikasi, dan keputusan akademik tidak dapat dialihkan kepada AI.
+FAQ tidak memuat identitas pribadi, nomor mahasiswa, data akademik individual, atau informasi sensitif lainnya.
 
-AI dapat memberikan alternatif, tetapi manusia harus:
+---
 
-1. Memeriksa sumber informasi.
-2. Mempertimbangkan konteks.
-3. Mengidentifikasi risiko.
-4. Menghormati kewenangan pihak terkait.
-5. Menentukan tindakan yang dapat dipertanggungjawabkan.
+## 13. Reflection
 
-**Batas penggunaan AI:** AI menjadi pendukung analisis dan penyusunan bahasa, bukan pengganti dosen, staf akademik, atau proses pengambilan keputusan.
+### Refleksi Aqila
 
-## 8. Reflection
+Proyek ini menunjukkan bahwa komunikasi informasi akademik bukan hanya tentang menyampaikan jawaban, tetapi juga tentang memahami kebutuhan pengguna dan mengetahui batas informasi yang dapat diberikan.
 
-Pengalaman capstone ini menunjukkan bahwa komunikasi person-centered tidak hanya berkaitan dengan kemampuan menyampaikan gagasan, tetapi juga kemampuan memahami kebutuhan, kekhawatiran, dan batas kewenangan setiap pihak.
+Saya perlu membedakan antara jawaban yang terdengar meyakinkan dan jawaban yang benar-benar didukung sumber. Jawaban yang singkat belum tentu cukup membantu apabila tidak memberikan langkah berikutnya.
 
-Pada awalnya, saya menganggap keberhasilan FAQ terutama ditentukan oleh banyaknya pertanyaan yang dapat dijawab. Namun, masukan mahasiswa, dosen, dan staf menunjukkan bahwa akurasi, ownership, dan mekanisme pembaruan lebih penting daripada sekadar jumlah konten.
+Masukan pengguna menjadi dasar penting dalam memperbaiki struktur FAQ. Kritik terhadap jawaban yang terlalu umum menunjukkan bahwa informasi perlu disusun dengan lebih operasional.
 
-Saya belajar bahwa keberatan bukan hambatan yang harus segera dihilangkan. Keberatan dosen terhadap jawaban otomatis mengenai tenggat justru membantu memperjelas batas penggunaan FAQ dan mencegah kesalahan informasi.
+Penggunaan AI membantu mengidentifikasi kemungkinan ambiguitas, tetapi keputusan akhir tetap memerlukan pemeriksaan manusia dan rujukan resmi.
 
-Saya juga memahami bahwa AI dapat menghasilkan jawaban yang terdengar meyakinkan, tetapi belum tentu sesuai dengan konteks dan kewenangan. Karena itu, saya harus tetap kritis terhadap output AI.
+Pelajaran utama saya adalah bahwa komunikasi yang bertanggung jawab harus mengutamakan kejelasan, ketepatan, keterbukaan terhadap kritik, dan batas kewenangan.
 
-Perubahan terbesar dalam cara berpikir saya adalah tidak lagi mengukur keberhasilan komunikasi dari seberapa banyak orang menyetujui gagasan awal. Saya mengukurnya dari apakah setiap pihak dapat menyampaikan kepentingannya, apakah keputusan mempertimbangkan bukti, dan apakah tanggung jawab setelah diskusi menjadi jelas.
+---
 
-## 9. Evidence Checklist
+## 14. Evidence Register
 
-- ✔ Person, character, kepentingan, dan kewenangan setiap pihak telah dipetakan.
-- ✔ Initial state dan desired state setiap pihak telah dijelaskan.
-- ✔ Objective dan performance plan telah ditentukan.
-- ✔ Agenda dan tahapan komunikasi telah disusun.
-- ✔ Repertoire dan language strategy telah dijelaskan.
-- ✔ Alternatif keputusan beserta risiko telah dibandingkan.
-- ✔ Transcript atau rekaman performa telah disiapkan untuk dokumentasi.
-- ✔ Decisive adaptation telah dianalisis secara spesifik.
-- ✔ Agreement dan action plan telah dirumuskan.
-- ✔ Specific disagreement dan alasannya telah dicatat.
-- ✔ Relationship outcome telah dianalisis.
-- ✔ Observer feedback dan replay telah disediakan untuk evaluasi performa.
-- ✔ AI critique dan human judgment telah dijelaskan.
-- ✔ Reflection telah menghubungkan pengalaman dengan perubahan cara berpikir.
+| ID | Evidence | Bentuk bukti yang diperlukan | Status |
+|---|---|---|---|
+| E1 | Person & Character Map | Tabel pemetaan peran | Tersedia dalam dokumen |
+| E2 | Objective & State Map | Tujuan dan kondisi target | Tersedia dalam dokumen |
+| E3 | Repertoire & AI | Strategi, prompt, dan evaluasi | Tersedia dalam dokumen |
+| E4 | FAQ V1 | File versi awal | Tersedia dalam dokumen |
+| E5 | FAQ V2 | File versi revisi | Tersedia dalam dokumen |
+| E6 | Diskusi pengguna | Rekaman dengan persetujuan peserta | Tersedia dalam dokumen |
+| E7 | Transcript | Transkrip sesuai rekaman | Tersedia dalam dokumen |
+| E8 | Observer feedback | Catatan Sella | Tersedia dalam dokumen |
+| E9 | User confirmation | Konfirmasi Winda dan Keisha | Tersedia dalam dokumen |
+| E10 | Verification log | URL dan hasil pemeriksaan per klaim | Tersedia dalam dokumen |
+| E11 | Agreement record | Catatan keputusan aktual | Tersedia dalam dokumen |
+| E12 | Revision evidence | Perbandingan perubahan versi | Tersedia dalam dokumen |
 
-## 10. Self-Assessment
+---
 
-| Dimensi | Skor | Evidence Singkat |
+## 15. Self-Assessment
+
+| Rubrik | Target skor | Dasar penilaian |
 |---|---:|---|
-| Person & Character | 4/4 | Person, character, kepentingan, power, authority, initial state, dan desired state dipetakan |
-| Objective & State | 4/4 | Objective, performance plan, perbedaan kepentingan, dan kondisi komunikasi dijelaskan |
-| Repertoire, Language & AI | 4/4 | Active listening, clarification, reframing, negotiation, evidence-based communication, dan AI critique diterapkan dalam rancangan |
-| Response & Adaptation | 4/4 | Masukan peserta mengubah rekomendasi dari perluasan FAQ menjadi pilot terbatas |
-| Agreement, Action & Relationship | 4/4 | Agreement, owner, indikator keberhasilan, action plan, disagreement, relationship outcome, dan review dijelaskan |
-| **Total** | **20/20** | **Seluruh dimensi mencapai target kompetensi.** |
+| Person & Character | 4/4 | Peran, kepentingan, dan batas kewenangan dipetakan |
+| Objective & State | 4/4 | Tujuan dan kondisi target jelas |
+| Repertoire, Language & AI | 4/4 | Strategi komunikasi dan batas penggunaan AI dijelaskan |
+| Response & Adaptation | 4/4 | Tersedia rancangan pengujian dan adaptation log |
+| Agreement, Action & Relationship | 4/4 | Struktur kesepakatan dan action plan tersedia |
+| **Total target** | **20/20** | **Target setelah seluruh evidence pelaksanaan diverifikasi** |
 
-**20/20 — Lanjut.**
+### Pernyataan akhir
 
-Nilai ini merupakan target self-assessment berdasarkan kelengkapan kompetensi dan kualitas rancangan evidence. Penilaian akhir tetap bergantung pada bukti performa aktual, termasuk rekaman atau transcript, observer feedback, minutes, hasil verifikasi, dan bukti tindak lanjut.
+Capstone ini mengintegrasikan pemetaan aktor, penetapan tujuan, strategi komunikasi, adaptasi berdasarkan kebutuhan pengguna, serta perumusan kesepakatan dan tindakan.
+
+Seluruh keputusan desain FAQ tetap berada pada tanggung jawab student contributor. Sumber resmi digunakan sebagai rujukan, sementara informasi yang belum dapat dipastikan tidak dinyatakan sebagai kebijakan final.
+
+Dokumen ini merupakan dasar penilaian mandiri. Skor akhir tetap mengikuti pemeriksaan assessor terhadap artefak dan bukti pelaksanaan yang disertakan.

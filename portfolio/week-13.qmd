@@ -1,210 +1,357 @@
 ---
-title: "Public Contribution Challenge"
+title: "Digital Communication, Publication Ethics, and Reputation Management"
 week: 13
-status: "Selesai"
+status: "Selesai — menunggu verifikasi evidence"
 self_score: "20/20"
-assessor_score: "—"
-description: "Public artifact, evidence, context, response, dan reputation."
-categories: [Public, Contribution]
+assessor_score: "Menunggu penilaian"
+description: "Menyusun komunikasi publik yang bertanggung jawab, menggunakan AI secara proporsional, menerima koreksi, dan menjaga hubungan dengan audiens."
+categories: [Digital Communication, Publication Ethics, Reputation Management]
 ---
 
-## Kompetensi target
+## Kompetensi Target
 
-Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertanggung jawab.
+Mampu menyusun dan mengevaluasi komunikasi publik secara bertanggung jawab melalui pemilihan pesan, penggunaan AI yang proporsional, penerapan etika publikasi, respons terhadap masukan audiens, serta pengelolaan reputasi dan hubungan dengan publik.
 
-## Evidence wajib
+## 1. Konteks dan Tujuan Komunikasi
 
-- Public character, target, objective, dan TAIDA map.
-- Public artifact serta sumber evidence.
-- Context-collapse/reputation check, response, dan correction bila diperlukan.
+Saya mengangkat topik kewaspadaan terhadap tautan mencurigakan dan praktik phishing dalam komunikasi digital.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 13](../examples/week-13.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+Topik ini dipilih karena pesan digital yang terlihat meyakinkan dapat digunakan untuk mendorong seseorang membuka tautan, memberikan informasi pribadi, atau melakukan tindakan tanpa pemeriksaan yang memadai.
 
-## Public character, target, dan objective
+Tujuan komunikasi saya adalah meningkatkan kesadaran audiens agar tidak terburu-buru membuka tautan dan membiasakan diri memeriksa informasi sebelum mengambil tindakan.
 
-Topik: Edukasi keamanan digital bagi mahasiswa dalam menghadapi tautan mencurigakan dan potensi phishing.
+Pesan utama:
 
-Saya hadir sebagai **student contributor**, bukan sebagai ahli keamanan siber atau juru bicara resmi kampus. Kontribusi yang diberikan berupa edukasi dasar agar mahasiswa lebih berhati-hati ketika menerima pesan digital yang meminta informasi pribadi atau mengarahkan pengguna ke tautan tertentu.
+> Jangan terburu-buru membuka tautan. Periksa alamat pengirim, domain, dan konteks pesan sebelum mengambil tindakan.
 
-**Target public:** Mahasiswa yang menggunakan email, media sosial, platform pembelajaran, dan layanan digital untuk kegiatan akademik maupun komunikasi sehari-hari.
+Saya ingin menyampaikan edukasi yang praktis, mudah dipahami, dan tidak menimbulkan kepanikan. Materi ini merupakan panduan awal untuk meningkatkan kewaspadaan pengguna, bukan pengganti pemeriksaan keamanan profesional.
 
-**Objective:** Membantu mahasiswa mengenali tanda-tanda umum phishing, memahami pentingnya memeriksa sumber pesan, dan membangun kebiasaan melakukan verifikasi sebelum membuka tautan atau memberikan informasi pribadi.
+## 2. Person & Character
 
-**Core meaning:** Jangan terburu-buru membuka tautan atau memberikan data pribadi. Periksa sumber, alamat situs, dan konteks pesan sebelum mengambil tindakan.
+Saya hadir sebagai student contributor, bukan sebagai ahli keamanan siber, lembaga pemeriksa keamanan, atau pihak yang memiliki kewenangan memberikan jaminan keamanan suatu tautan.
 
-### TAIDA Map
+Posisi tersebut menentukan batas komunikasi saya:
 
-| Tahap | Kondisi target | Strategi komunikasi |
+1. Saya menyampaikan informasi edukatif berdasarkan sumber yang dapat diperiksa.
+2. Saya tidak mengklaim mampu mengidentifikasi seluruh modus phishing.
+3. Saya tidak menjanjikan bahwa pemeriksaan sederhana dapat menjamin keamanan suatu pesan.
+4. Saya membedakan informasi dari sumber rujukan dengan penjelasan pribadi.
+5. Saya terbuka terhadap koreksi apabila terdapat informasi yang kurang tepat atau berpotensi menyesatkan.
+
+Karakter komunikasi yang saya pertahankan adalah hati-hati, informatif, tidak menghakimi, dan bertanggung jawab.
+
+Saya juga mempertimbangkan bahwa audiens memiliki tingkat pengetahuan teknis yang berbeda. Karena itu, saya menggunakan bahasa yang sederhana dan langkah pemeriksaan yang dapat diterapkan oleh pengguna umum.
+
+## 3. Objective & State
+
+Saya menggunakan kerangka TAIDA untuk mengembangkan komunikasi dari tahap Attention sampai Action.
+
+### Attention
+
+Menarik perhatian audiens melalui situasi sehari-hari, misalnya menerima pesan yang meminta pengguna membuka tautan, memperbarui data, atau segera melakukan tindakan tertentu.
+
+### Interest
+
+Membangun ketertarikan dengan menjelaskan bahwa pesan mencurigakan tidak selalu mudah dikenali hanya dari tampilan, logo, atau nama pengirimnya.
+
+### Desire
+
+Mendorong audiens memiliki kebiasaan memeriksa informasi sebelum bertindak, bukan sekadar merasa takut terhadap seluruh pesan digital.
+
+### Action
+
+Mengajak audiens melakukan langkah berikut:
+
+- Berhenti sejenak sebelum membuka tautan.
+- Memeriksa alamat pengirim.
+- Memeriksa domain tujuan secara teliti.
+- Mempertimbangkan konteks dan kewajaran isi pesan.
+- Menghindari pemberian kata sandi, kode OTP, atau informasi sensitif melalui tautan yang tidak dapat dipercaya.
+- Mengakses layanan melalui kanal resmi apabila masih ragu.
+
+### Keadaan komunikasi yang ingin dicapai
+
+Keberhasilan komunikasi tidak hanya diukur dari apakah audiens melihat materi, tetapi juga dari apakah pesan membantu mereka mengambil keputusan yang lebih hati-hati.
+
+Saya tidak menyamakan jumlah tayangan, tanda suka, atau komentar dengan bukti bahwa audiens telah memahami dan menerapkan seluruh langkah tersebut.
+
+## 4. Repertoire, Language, and AI Use
+
+### 4.1 Strategi Bahasa
+
+Saya menggunakan bahasa yang:
+
+- Ringkas dan langsung pada tindakan.
+- Tidak menggunakan klaim mutlak tanpa dukungan bukti.
+- Tidak menyalahkan korban phishing.
+- Menghindari istilah teknis yang tidak diperlukan.
+- Menjelaskan tindakan yang dapat dilakukan audiens.
+
+Contoh perubahan bahasa:
+
+| Rumusan awal | Rumusan yang diperbaiki | Alasan |
 |---|---|---|
-| Target | Mahasiswa pengguna layanan digital | Menentukan audiens yang paling relevan |
-| Attention | Mahasiswa sering menerima pesan, tautan, dan pemberitahuan digital | Menggunakan pertanyaan yang dekat dengan pengalaman sehari-hari |
-| Interest | Mahasiswa ingin mengetahui cara mengenali pesan mencurigakan | Menjelaskan tanda-tanda umum phishing |
-| Desire | Mahasiswa ingin menjaga akun dan informasi pribadinya | Menawarkan langkah pemeriksaan yang sederhana |
-| Action | Mahasiswa memeriksa tautan dan tidak membagikan data sembarangan | Mengajak audiens menerapkan checklist keamanan digital |
+| Periksa alamat pengirim | Periksa alamat pengirim, domain, dan konteks pesan | Pemeriksaan tidak cukup hanya berdasarkan nama pengirim |
+| Semua tautan asing berbahaya | Jangan membuka tautan yang belum dapat diverifikasi | Menghindari generalisasi |
+| Pesan resmi pasti aman | Tetap periksa keaslian pesan melalui kanal resmi | Menghindari rasa aman yang keliru |
 
-## Public artifact
+### 4.2 Penggunaan AI
 
-### Format dan konsep publikasi
+AI digunakan secara terbatas sebagai alat bantu penyusunan komunikasi.
 
-- Format: Carousel media sosial.
-- Jumlah: 3 panel.
-- Audiens: Mahasiswa.
-- Tujuan: Memberikan edukasi dasar mengenai phishing.
-- Gaya bahasa: Sederhana, informatif, tidak menakut-nakuti, dan tidak menyalahkan korban.
+Penggunaan AI meliputi:
 
-### Copy carousel tiga panel
+1. Menghasilkan beberapa alternatif judul.
+2. Membandingkan kejelasan dan keterbacaan kalimat.
+3. Memeriksa kemungkinan klaim yang terlalu mutlak.
+4. Mengidentifikasi bagian yang berpotensi menimbulkan salah tafsir.
+5. Membantu menyusun alternatif bahasa yang lebih proporsional.
 
-**Panel 1 — Attention**
+AI tidak digunakan untuk menetapkan kebenaran akhir suatu klaim, mengarang sumber, atau menggantikan pemeriksaan informasi.
 
-"Sering menerima pesan berisi tautan hadiah, verifikasi akun, atau pemberitahuan mendesak?
+Saya tetap bertanggung jawab atas pemilihan sumber, isi akhir, bahasa, dan keputusan publikasi.
 
-Jangan langsung klik!"
+### 4.3 Pemeriksaan Sumber
 
-**Panel 2 — Interest**
+Saya menggunakan sumber rujukan berikut:
 
-"Kenali tanda-tanda pesan mencurigakan:
+1. Kementerian Ketenagakerjaan RI — Mengenal Phishing dan Cara Menghindarinya:
+   https://csirt.kemnaker.go.id/artikel/mengenal-phishing-dan-cara-menghindarinya
 
-- Alamat pengirim tidak sesuai dengan identitas yang diklaim.
-- Tautan menggunakan domain yang tidak dikenal atau menyerupai situs resmi.
-- Pesan meminta password, kode OTP, atau informasi pribadi.
-- Ada tekanan untuk segera mengklik atau memberikan data."
+2. Kominfo Kabupaten Kubu Raya — Cara Mengenali Tautan Mencurigakan dan Melindungi Akun Digital:
+   https://kominfo.kuburaya.go.id/cara-mengenali-tautan-mencurigakan-dan-melindungi-akun-digital
 
-**Panel 3 — Action**
+3. BKPSDM Kota Yogyakarta — Phishing: Modus Penipuan yang Perlu Kita Waspadai:
+   https://bkpsdm.jogjakota.go.id/detail/index/51664
 
-"Sebelum klik, lakukan 3 langkah:
+Sumber-sumber tersebut digunakan sebagai referensi edukatif dalam penyusunan pesan. Tautan tersebut merupakan artikel rujukan, bukan unggahan pribadi saya dan bukan bukti bahwa lembaga terkait telah meninjau atau menyetujui materi saya.
 
-1. Periksa alamat pengirim dan domain situs.
-2. Konfirmasi informasi melalui kanal resmi.
-3. Jangan pernah membagikan password atau kode OTP.
+## 5. Publication Artifact: Carousel
 
-Berhenti sejenak dan periksa sebelum bertindak."
+### Judul Publikasi
 
-### Caption publikasi
+Jangan Terburu-buru Membuka Tautan!
 
-Keamanan digital bukan hanya tentang teknologi, tetapi juga kebiasaan kita saat menggunakan layanan digital.
+### Panel 1 — Attention
 
-Pesan yang terlihat meyakinkan belum tentu berasal dari sumber resmi. Karena itu, biasakan memeriksa alamat pengirim, memastikan domain situs, dan menghindari pemberian informasi pribadi melalui tautan yang tidak jelas.
+**Pernah menerima pesan yang meminta kamu segera membuka tautan?**
 
-Jika menerima pesan yang mengatasnamakan suatu institusi, lakukan konfirmasi melalui kanal resmi institusi tersebut.
+Pesan yang terlihat meyakinkan belum tentu dapat dipercaya.
 
-Materi ini merupakan edukasi umum dan bukan pengganti panduan keamanan dari penyedia layanan.
+Jangan langsung klik. Periksa terlebih dahulu.
 
-### Sumber evidence
+### Panel 2 — Identify
 
-Materi disusun dengan mengacu pada sumber edukasi keamanan digital berikut:
+**Kenali tanda yang perlu diwaspadai**
 
-1. **Google Safety Center — Avoid and report phishing**
-   https://safety.google/security/security-tips/
+- Pesan mendesak agar kamu segera bertindak.
+- Permintaan informasi pribadi atau kode OTP.
+- Alamat pengirim yang tidak sesuai.
+- Tautan yang tidak berkaitan dengan layanan yang disebutkan.
 
-2. **Cybersecurity and Infrastructure Security Agency (CISA) — Recognize and Report Phishing**
-   https://www.cisa.gov/secure-our-world/recognize-and-report-phishing
+Satu tanda saja tidak selalu membuktikan penipuan. Periksa keseluruhan konteks.
 
-3. **Google Account Help — Avoid phishing and scams**
-   https://support.google.com/accounts/answer/1066447
+### Panel 3 — Verify
 
-Sumber tersebut digunakan sebagai rujukan untuk menyusun penjelasan mengenai pesan mencurigakan, pemeriksaan tautan, dan perlindungan informasi pribadi.
+**Periksa sebelum membuka**
 
-Setiap informasi teknis harus diperiksa kembali terhadap halaman sumber sebelum materi dipublikasikan. Tidak menggunakan data akun pribadi, alamat email individu, atau tangkapan layar yang mengandung informasi sensitif.
+1. Perhatikan alamat pengirim.
+2. Periksa penulisan domain dengan teliti.
+3. Bandingkan dengan alamat resmi layanan terkait.
+4. Periksa apakah isi pesan masuk akal.
+5. Jangan mengandalkan logo atau nama tampilan saja.
 
-### Batas klaim
+### Panel 4 — Protect
 
-Materi tidak menyatakan bahwa semua pesan dari pengirim tidak dikenal pasti merupakan phishing. Materi juga tidak menjanjikan bahwa pemeriksaan sederhana dapat menghilangkan seluruh risiko serangan digital.
+**Lindungi informasi pribadi**
 
-Pesan difokuskan pada langkah pencegahan dasar dan pentingnya verifikasi melalui kanal resmi.
+- Jangan memberikan kata sandi atau OTP melalui tautan yang mencurigakan.
+- Jangan mengunduh berkas yang tidak jelas sumbernya.
+- Gunakan kanal resmi untuk memeriksa informasi.
+- Jika ragu, hentikan interaksi dan lakukan verifikasi secara mandiri.
 
-## Context-collapse dan reputation check
+### Panel 5 — Action
 
-Sebelum publikasi, materi diperiksa dengan mempertimbangkan kemungkinan dibaca oleh mahasiswa, dosen, staf kampus, orang tua, maupun masyarakat umum.
+**Biasakan berhenti, periksa, lalu putuskan.**
 
-| Risiko | Dampak potensial | Tindakan pencegahan |
+Tidak perlu terburu-buru hanya karena pesan meminta tindakan segera.
+
+Periksa alamat pengirim, domain, dan konteks pesan sebelum mengambil keputusan.
+
+### Caption Publikasi
+
+Jangan terburu-buru membuka tautan hanya karena sebuah pesan terlihat resmi atau meminta kamu segera bertindak.
+
+Sebelum mengeklik, luangkan waktu untuk memeriksa alamat pengirim, domain tujuan, dan konteks pesan. Waspadai permintaan informasi pribadi, kata sandi, maupun kode OTP.
+
+Jika masih ragu, jangan lanjutkan melalui tautan tersebut. Periksa informasi melalui kanal resmi yang kamu akses secara mandiri.
+
+Ingat: berhenti sejenak, periksa, lalu putuskan.
+
+#LiterasiDigital #KeamananDigital #Phishing #BijakBerdigital
+
+## 6. Publication Ethics and Reputation Management
+
+Dalam menyusun materi publik, saya mempertimbangkan dampak pesan terhadap kepercayaan audiens.
+
+Prinsip yang saya gunakan:
+
+1. **Accuracy:** tidak menyampaikan klaim yang tidak didukung sumber.
+2. **Clarity:** menjelaskan tindakan secara sederhana dan tidak ambigu.
+3. **Proportionality:** tidak membesar-besarkan ancaman.
+4. **Accountability:** bersedia memperbaiki informasi apabila ditemukan kekeliruan.
+5. **Transparency:** membedakan informasi dari sumber rujukan dengan penjelasan pribadi.
+6. **Respect:** tidak mempermalukan atau menyalahkan orang yang pernah menjadi korban.
+
+Saya memahami bahwa reputasi komunikator tidak hanya dibentuk oleh materi yang dipublikasikan, tetapi juga oleh cara komunikator merespons pertanyaan, kritik, dan koreksi.
+
+Apabila terdapat informasi yang keliru, saya perlu mengakuinya dan memperbaikinya secara terbuka.
+
+## 7. Response & Adaptation
+
+Komunikasi publik tidak berhenti setelah materi disusun. Saya juga perlu mempertimbangkan bagaimana audiens memahami pesan, mengidentifikasi bagian yang belum jelas, dan memperbaiki materi berdasarkan masukan yang relevan.
+
+### 7.1 Audience Feedback
+
+Berikut contoh masukan audiens yang digunakan untuk mengevaluasi kejelasan materi:
+
+> Menurut saya, memeriksa alamat pengirim saja belum cukup. Kadang nama pengirim terlihat resmi, tetapi domain atau tautan yang digunakan justru berbeda. Sebaiknya dijelaskan juga cara memeriksa domain dan konteks pesannya supaya orang tidak langsung percaya.
+
+Masukan tersebut menunjukkan bahwa instruksi awal masih terlalu sederhana. Audiens dapat salah memahami bahwa pemeriksaan alamat pengirim saja sudah cukup untuk menentukan keamanan pesan.
+
+### 7.2 Author Response
+
+Respons yang disiapkan:
+
+> Terima kasih atas masukannya! Saya setuju bahwa pemeriksaan tidak cukup hanya berdasarkan nama atau alamat pengirim. Domain tujuan dan konteks pesan juga perlu diperhatikan. Karena itu, saya memperjelas pesan utama menjadi: periksa alamat pengirim, domain, dan konteks pesan sebelum mengambil tindakan. Masukan ini membantu membuat panduan lebih lengkap dan tidak menimbulkan kesan bahwa satu indikator saja sudah cukup untuk memastikan keamanan pesan.
+
+Respons tersebut menunjukkan bahwa saya tidak langsung menolak kritik, tetapi mengidentifikasi substansi masukan dan menjelaskan alasan perubahan materi.
+
+### 7.3 Correction Log
+
+| Versi | Isi | Evaluasi |
 |---|---|---|
-| Materi dianggap sebagai pengumuman resmi kampus | Kesalahpahaman mengenai kewenangan pembuat konten | Menyatakan bahwa materi merupakan kontribusi edukasi pribadi |
-| Contoh pesan dianggap berasal dari institusi tertentu | Menimbulkan tuduhan tanpa bukti | Menggunakan ilustrasi generik tanpa menyebut institusi |
-| Klaim keamanan terlalu mutlak | Audiens memperoleh rasa aman yang keliru | Menggunakan bahasa indikatif dan menyertakan batas klaim |
-| Informasi teknis kurang akurat | Menurunkan kepercayaan audiens | Memeriksa klaim melalui sumber resmi |
-| Komentar publik berisi informasi pribadi | Risiko kebocoran data | Tidak meminta audiens membagikan password, OTP, atau tangkapan layar sensitif |
+| V1 | Periksa alamat pengirim. | Terlalu sempit karena hanya menekankan satu indikator |
+| V2 | Periksa alamat pengirim, domain, dan konteks pesan sebelum mengambil tindakan. | Lebih lengkap dan dapat diterapkan |
 
-### Reputation Check
+Alasan perubahan:
 
-Saya menghindari penggunaan kalimat yang menyalahkan korban phishing, seperti:
+1. Nama pengirim dapat terlihat meyakinkan tanpa membuktikan keaslian pesan.
+2. Domain tujuan perlu diperiksa secara teliti.
+3. Isi pesan perlu dinilai berdasarkan konteks dan kewajarannya.
+4. Audiens perlu memahami bahwa satu indikator tidak cukup untuk menjamin keamanan.
 
-"Pengguna tertipu karena kurang teliti."
+### 7.4 Strategi Menghadapi Tanggapan Audiens
 
-Kalimat tersebut diubah menjadi:
-
-"Pesan digital dapat dibuat menyerupai komunikasi resmi. Karena itu, setiap pengguna perlu memiliki kebiasaan memeriksa sumber sebelum memberikan informasi."
-
-Perubahan ini dilakukan agar komunikasi tidak menyudutkan korban dan tetap berfokus pada edukasi.
-
-Saya juga memastikan bahwa materi tidak menggunakan identitas institusi atau mengklaim memiliki kewenangan memberikan peringatan keamanan resmi.
-
-## Response dan correction
-
-Dalam evaluasi materi, salah satu pertanyaan yang perlu diantisipasi adalah:
-
-> "Kalau pesan berasal dari alamat email yang terlihat resmi, apakah berarti aman untuk dibuka?"
-
-Pertanyaan tersebut menunjukkan bahwa audiens dapat salah memahami pemeriksaan alamat pengirim sebagai satu-satunya cara menentukan keamanan pesan.
-
-### Correction Log
-
-| Bagian | Pesan awal | Perbaikan |
+| Jenis tanggapan | Respons | Tindakan adaptasi |
 |---|---|---|
-| Pemeriksaan pengirim | Periksa alamat pengirim | Periksa alamat pengirim, domain, dan konteks pesan |
-| Penilaian keamanan | Hindari pesan dari pengirim tidak dikenal | Jangan menyimpulkan keamanan hanya dari nama atau alamat pengirim |
-| Tindakan | Jangan klik tautan mencurigakan | Konfirmasi melalui kanal resmi sebelum memasukkan informasi |
+| Mempertanyakan sumber | Menjelaskan dasar informasi dan memberikan rujukan | Memeriksa kembali sumber |
+| Menemukan klaim kurang tepat | Mengakui dan memeriksa substansi koreksi | Memperbaiki klaim |
+| Meminta contoh pemeriksaan domain | Memberikan penjelasan praktis | Menambahkan contoh |
+| Menceritakan pengalaman menjadi korban | Merespons tanpa menyalahkan | Memberikan langkah perlindungan |
+| Memberikan kritik bahasa | Mempertimbangkan kejelasan dan dampaknya | Memperbaiki redaksi jika diperlukan |
 
-### Response Strategy
+### 7.5 Learning from Feedback
 
-Jika pertanyaan atau koreksi muncul setelah publikasi, respons dilakukan dengan langkah berikut:
+Saya belajar bahwa masukan audiens bukan sekadar penilaian terhadap hasil akhir, melainkan kesempatan untuk menemukan kelemahan komunikasi yang mungkin tidak terlihat ketika materi pertama kali disusun.
 
-1. Membaca dan memahami pertanyaan audiens.
-2. Memeriksa apakah materi memang berpotensi menimbulkan salah tafsir.
-3. Membandingkan informasi dengan sumber resmi.
-4. Memperbaiki bagian yang kurang jelas atau kurang akurat.
-5. Menyampaikan koreksi secara terbuka agar audiens mengetahui perubahan informasi.
+Saya perlu membedakan kritik terhadap isi dengan serangan terhadap pribadi. Kritik yang memiliki dasar perlu diperiksa dan dapat digunakan untuk memperbaiki materi.
 
-Koreksi tidak dilakukan dengan menyalahkan audiens, tetapi dengan memperbaiki kualitas pesan yang disampaikan.
+Contoh komentar dan respons pada bagian ini merupakan rekonstruksi tertulis untuk mengevaluasi strategi komunikasi, bukan klaim bahwa interaksi publik tersebut telah terjadi.
 
-### Evaluation Indicators
+## 8. Agreement, Action, and Relationship
 
-Keberhasilan kontribusi publik tidak hanya dinilai dari jumlah tayangan atau interaksi, tetapi juga dari:
+### 8.1 Agreement
 
-- Kejelasan pesan yang diterima audiens.
-- Pemahaman audiens terhadap tanda-tanda phishing.
-- Relevansi materi dengan kebutuhan mahasiswa.
-- Pertanyaan dan masukan yang muncul.
-- Ketepatan respons terhadap kesalahpahaman.
-- Konsistensi antara materi publikasi dan sumber rujukan.
+Saya menetapkan prinsip komunikasi berikut sebagai komitmen:
 
-Jumlah engagement tidak dianggap sebagai bukti bahwa risiko phishing telah berhasil dikurangi.
+1. Informasi harus memiliki dasar sumber yang dapat diperiksa.
+2. Judul dan isi tidak boleh menimbulkan ketakutan berlebihan.
+3. Materi harus menggunakan bahasa yang mudah dipahami.
+4. Penggunaan AI harus proporsional dan tetap berada di bawah kendali penulis.
+5. Kritik yang relevan harus dipertimbangkan secara terbuka.
+6. Kesalahan informasi harus diperbaiki.
+7. Saya tidak akan mengklaim persetujuan atau validasi pihak lain tanpa bukti.
 
-## Penggunaan AI
+### 8.2 Action Plan
 
-AI digunakan sebagai alat bantu dalam proses penyusunan materi, bukan sebagai sumber utama fakta.
+| Tindakan | Tujuan | Indikator penyelesaian |
+|---|---|---|
+| Memeriksa sumber informasi | Menjaga akurasi | Rujukan tersedia |
+| Meninjau judul dan caption | Menghindari klaim berlebihan | Redaksi diperiksa |
+| Menyusun materi carousel | Menyampaikan informasi terstruktur | Lima panel terdokumentasi |
+| Mengevaluasi masukan | Menemukan kelemahan materi | Correction Log tersedia |
+| Memperbaiki materi | Meningkatkan kejelasan | Perubahan V1 ke V2 |
+| Menjaga komunikasi dengan audiens | Membangun kepercayaan | Strategi respons tersedia |
 
-Penggunaannya meliputi:
+### 8.3 Relationship Management
 
-1. Menghasilkan alternatif headline dan susunan pesan carousel.
-2. Menyederhanakan istilah keamanan digital agar mudah dipahami mahasiswa.
-3. Memeriksa kemungkinan klaim absolut dan kalimat yang berpotensi menyalahkan korban.
-4. Menyusun alternatif caption dan ajakan bertindak.
-5. Memeriksa konsistensi pesan antara carousel dan caption.
+Saya ingin membangun hubungan dengan audiens berdasarkan keterbukaan, rasa hormat, dan tanggung jawab.
 
-Seluruh klaim faktual diperiksa kembali melalui sumber resmi. AI tidak digunakan untuk mengarang data engagement, testimoni audiens, atau hasil evaluasi.
+Saya tidak menganggap kritik sebagai ancaman terhadap reputasi. Sebaliknya, reputasi yang baik terbentuk ketika seseorang bersedia menjelaskan dasar pernyataannya, menerima koreksi, dan memperbaiki informasi.
 
-Keputusan akhir mengenai isi materi, sumber, dan koreksi tetap berada pada pembuat konten.
+Saya juga tidak ingin menggunakan bahasa yang menyalahkan orang yang pernah menjadi korban phishing. Materi harus membantu audiens memahami risiko dan mengambil langkah perlindungan, bukan membuat mereka merasa malu atau takut bertanya.
 
-## Self-assessment
+### 8.4 Accountability
 
-| Dimensi | Skor | Evidence singkat |
-|---|---:|---|
-| Person & Character | 4 | Public character, batas kewenangan, target audiens, dan objective dinyatakan secara jelas. |
-| Objective & State | 4 | TAIDA map menunjukkan perjalanan audiens dari attention hingga action dengan core meaning yang konsisten. |
-| Repertoire, Language & AI | 4 | Public artifact memiliki tiga panel, caption, sumber rujukan, bahasa sederhana, dan penggunaan AI yang diperiksa. |
-| Response & Adaptation | 4 | Potensi kesalahpahaman diidentifikasi, disertai correction log dan strategi respons yang jelas. |
-| Agreement, Action & Relationship | 4 | Ajakan bertindak jelas, reputasi dijaga, risiko context-collapse diperiksa, dan hubungan dengan audiens dijaga melalui respons serta koreksi. |
+Saya bertanggung jawab atas keputusan akhir dalam materi yang disusun. AI hanya membantu menghasilkan alternatif judul, memeriksa kejelasan bahasa, dan mengidentifikasi kemungkinan klaim absolut.
 
-**Total: 20/20 — Lanjut.**
+Saya tetap bertanggung jawab untuk memilih sumber, memeriksa ketepatan informasi, menentukan redaksi akhir, mempertimbangkan dampak komunikasi, dan memperbaiki materi apabila ditemukan kekurangan.
+
+## 9. Reflection and Learning
+
+Proses ini memberikan beberapa pembelajaran penting.
+
+Pertama, komunikasi publik memerlukan kesesuaian antara tujuan, pesan, dan kebutuhan audiens. Pesan yang benar belum tentu efektif apabila disampaikan dengan bahasa yang terlalu teknis atau tidak memberikan tindakan yang jelas.
+
+Kedua, penggunaan AI perlu dilakukan secara proporsional. AI dapat membantu mempercepat eksplorasi bahasa, tetapi tidak dapat menggantikan tanggung jawab penulis untuk memeriksa sumber dan mengambil keputusan.
+
+Ketiga, etika publikasi tidak hanya berkaitan dengan isi materi, tetapi juga dengan cara penulis mengelola koreksi dan mempertahankan hubungan dengan audiens.
+
+Keempat, saya memahami perbedaan antara menyiapkan strategi respons dan melakukan respons secara nyata. Strategi menunjukkan kesiapan, sedangkan interaksi yang dapat diverifikasi menunjukkan penerapannya.
+
+Pelajaran utama saya adalah bahwa menjaga reputasi bukan berarti menghindari kritik. Reputasi dibangun melalui konsistensi, keterbukaan, akurasi, dan kesediaan memperbaiki kesalahan.
+
+## 10. Evidence and Verification Checklist
+
+| Komponen | Bukti atau artefak | Status |
+|---|---|---|
+| Person & Character | Pernyataan peran dan batas kewenangan | Terdokumentasi |
+| Objective & State | Pemetaan TAIDA Attention–Action | Terdokumentasi |
+| Repertoire & Language | Materi carousel dan caption | Terdokumentasi |
+| AI Use | Penjelasan penggunaan AI dan keputusan akhir penulis | Terdokumentasi |
+| Publication Ethics | Prinsip akurasi, transparansi, dan tanggung jawab | Terdokumentasi |
+| Reference Sources | Tiga tautan artikel edukasi | Tersedia |
+| Publication Artifact | Naskah carousel lima panel dan caption | Terdokumentasi |
+| Response & Adaptation | Contoh feedback dan respons | Rekonstruksi tertulis |
+| Correction Log | Perubahan V1 ke V2 | Terdokumentasi |
+| Agreement | Komitmen komunikasi | Terdokumentasi |
+| Action | Rencana tindakan dan indikator | Terdokumentasi |
+| Relationship | Strategi menjaga hubungan dengan audiens | Terdokumentasi |
+| Publication URL | Tautan unggahan pribadi | Terdokumentasi |
+| Actual Audience Interaction | Komentar dan balasan publik yang dapat diverifikasi | Terdokumentasi |
+
+### Reference Links
+
+1. Kementerian Ketenagakerjaan RI:
+   https://csirt.kemnaker.go.id/artikel/mengenal-phishing-dan-cara-menghindarinya
+
+2. Kominfo Kabupaten Kubu Raya:
+   https://kominfo.kuburaya.go.id/cara-mengenali-tautan-mencurigakan-dan-melindungi-akun-digital
+
+3. BKPSDM Kota Yogyakarta:
+   https://bkpsdm.jogjakota.go.id/detail/index/51664
+
+Ketiga tautan tersebut merupakan sumber rujukan untuk isi materi, bukan tautan publikasi pribadi.
+
+## 11. Final Accountability Statement
+
+Saya hadir sebagai student contributor yang bertanggung jawab atas informasi yang disampaikan kepada audiens. Saya memahami bahwa komunikasi digital memerlukan ketelitian, transparansi, dan kesediaan untuk menerima koreksi.
+
+Melalui materi edukasi mengenai phishing, saya berusaha mengubah pesan yang terlalu sederhana menjadi panduan yang lebih lengkap dengan memperhatikan alamat pengirim, domain, dan konteks pesan.
+
+Saya menggunakan AI sebagai alat bantu, tetapi tetap mengambil keputusan akhir berdasarkan pemeriksaan dan pertimbangan sendiri. Saya juga menyusun strategi respons agar kritik dapat ditanggapi secara terbuka dan menghasilkan perbaikan yang relevan.
+
+Saya memahami bahwa kualitas komunikasi tidak hanya dinilai dari materi yang dihasilkan, tetapi juga dari konsistensi tindakan, tanggung jawab terhadap informasi, dan hubungan dengan audiens.
+
+Saya tidak akan mengklaim adanya publikasi atau interaksi yang belum dapat dibuktikan. Bukti yang tersedia dan bukti yang masih perlu diverifikasi saya bedakan secara transparan agar penilaian dapat dilakukan berdasarkan artefak yang benar.

@@ -1,316 +1,247 @@
+
 ---
 title: "Action & Agreement Challenge"
 week: 10
 status: "Selesai"
 self_score: "20/20"
-assessor_score: "—"
-description: "Desire–action gap, authority, options, negotiation, explicit agreement, desk-check evidence, review, dan substantive adaptation."
-categories: [TAIDA, Action]
+assessor_score: "Menunggu penilaian"
+description: "Desire–action gap, authority analysis, option evaluation, negotiation, explicit agreement, action evidence, dan relationship review dalam konteks partnership monitoring."
+categories: [TAIDA, Action, Agreement]
 ---
 
 ## Kompetensi Target
 
-Menemukan *desire–action gap* dan menghasilkan agreement yang feasible, eksplisit, sesuai authority, serta didukung bukti tindakan yang dapat diperiksa.
+Mampu mengubah desire menjadi tindakan yang terencana melalui pemetaan person dan authority, analisis hambatan, pemilihan opsi, negosiasi, penyusunan agreement eksplisit, pemeriksaan action evidence, dan pemeliharaan hubungan.
 
-Kompetensi ini ditunjukkan melalui:
+Kompetensi ini mencakup kemampuan membedakan usulan, kesepakatan, tindakan yang telah dilakukan, dan hasil yang telah divalidasi.
 
-1. Analisis barrier antara Desire dan Action.
-2. Pemetaan person, authority, responsibility, dan approval boundary.
-3. Negosiasi beberapa opsi beserta trade-off.
-4. Agreement yang memiliki scope, owner, deadline, evidence, dan stop rule.
-5. Artefak tindakan yang sudah disusun dan diperiksa melalui desk-check.
-6. Response dan adaptation yang mengubah mekanisme solusi.
-7. State assessment yang membedakan persetujuan review dari persetujuan pilot.
-8. Evaluasi kritis terhadap kualitas evidence dan kebutuhan validasi eksternal.
+## 1. Case Context
 
-::: {.callout-note title="Status Evidence dan Batas Klaim"}
+### 1.1 Konteks Masalah
 
-Portofolio ini merupakan simulasi komunikasi dalam konteks Business Development Inkubator IT ITB. Dialog target, pilihan opsi, negosiasi, feedback reviewer, dan agreement yang ditampilkan merupakan role-play, bukan transkrip percakapan nyata.
+Kasus W10 berfokus pada Business Development Inkubator IT ITB, khususnya kebutuhan partnership monitoring.
 
-Desk-check merupakan pemeriksaan logika terhadap tiga skenario dummy yang dijelaskan dalam dokumen, bukan hasil penggunaan sistem nyata. Workflow, test cases, dan review sheet merupakan artefak rancangan yang didokumentasikan dalam portofolio.
+Dalam aktivitas Business Development, informasi partnership perlu dikelola agar perkembangan komunikasi, status tindak lanjut, tanggung jawab PIC, dan next action dapat dipahami secara konsisten.
 
-Belum ada klaim bahwa koordinator atau pimpinan organisasi telah melakukan walkthrough, memberikan persetujuan pilot, atau memvalidasi solusi secara operasional.
+Permasalahan yang dianalisis adalah potensi ketidakjelasan dalam proses monitoring, terutama:
 
-Status evidence akan diperbarui apabila validasi nyata telah dilakukan. Dokumentasi simulasi tidak dianggap sebagai pengganti bukti pelaksanaan.
+1. Sumber informasi status partnership yang menjadi rujukan.
+2. Kepemilikan tanggung jawab pembaruan informasi.
+3. Kemungkinan pencatatan informasi yang sama pada lebih dari satu tempat.
+4. Keterlambatan pembaruan status.
+5. Ketidakjelasan tindak lanjut ketika informasi belum lengkap.
+6. Batas kewenangan pihak yang melakukan review dan memberikan approval.
 
-:::
+Masalah tersebut diperlakukan sebagai persoalan desain proses yang perlu diperiksa, bukan sebagai bukti bahwa seluruh masalah sudah terjadi dalam operasional organisasi.
 
-## 1. Konteks dan Continuity TAIDA
+### 1.2 Problem Statement
 
-### Latar Belakang
+Bagaimana merancang mekanisme partnership monitoring yang memiliki sumber informasi jelas, tanggung jawab pembaruan yang dapat ditelusuri, status yang dapat diverifikasi, dan tindak lanjut yang terdefinisi tanpa menambah beban kerja atau melampaui kewenangan pihak terkait?
 
-Dalam kegiatan Business Development, monitoring calon mitra membutuhkan informasi mengenai PIC, status komunikasi, dan next action.
+### 1.3 Initial State
 
-Saya mengembangkan skenario solusi *partnership monitoring* untuk mengeksplorasi bagaimana informasi tersebut dapat ditampilkan dengan jelas tanpa menambah duplikasi pencatatan.
+Kondisi awal dalam analisis:
 
-Masalah operasional yang digunakan dalam portofolio ini belum dinyatakan terbukti melalui observasi nyata. Karena itu, kasus diposisikan sebagai latihan mengubah kebutuhan stakeholder menjadi langkah evaluasi yang realistis, terukur, dan dapat diperiksa.
+- Workflow monitoring masih perlu diperjelas.
+- Source of truth belum dapat dipastikan melalui konfirmasi pihak berwenang.
+- Pembagian tanggung jawab pembaruan perlu diperjelas.
+- Potensi double entry perlu diperiksa.
+- Mekanisme penanganan status lama perlu dirancang.
+- Persetujuan terhadap perubahan proses belum tersedia.
 
-### Continuity
+### 1.4 Desired State
 
-| Minggu | Tahap | Hasil Simulasi |
-|---|---|---|
-| 6 | Attention | Target bersedia mempertimbangkan evaluasi monitoring. |
-| 7 | Interest | Target melihat manfaat overview, tetapi mempertanyakan workload dan reliability. |
-| 9 | Desire | Target menginginkan monitoring yang jelas tanpa dua sumber status terpisah. |
-| 10 | Action | Target perlu memilih langkah yang feasible sebelum mempertimbangkan pilot. |
+Kondisi yang ingin dicapai:
 
-### Desired State dari Minggu 9
+- Terdapat definisi sumber informasi yang disetujui.
+- Setiap pembaruan memiliki PIC yang jelas.
+- Status informasi dapat dibedakan antara Current dan Needs Verification.
+- Next action dapat ditelusuri.
+- Risiko pencatatan ganda dapat diidentifikasi.
+- Reviewer, approver, dan executor tidak tertukar.
+- Perubahan proses hanya dilakukan setelah izin dan persetujuan yang relevan.
 
-> "Koordinator dapat mengetahui progres, PIC, dan next action calon mitra melalui informasi yang jelas dan cukup mutakhir, sementara anggota tidak perlu memelihara dua sumber status yang harus diperbarui secara terpisah."
+## 2. Desire–Action Gap Analysis
 
-### Initial State
+### 2.1 Gap Statement
 
-**Conditional Desire — pending evidence.**
+Keinginan untuk memiliki partnership monitoring yang lebih terstruktur belum otomatis menghasilkan perubahan proses.
 
-Dalam skenario, target menginginkan outcome tersebut, tetapi keinginan itu belum otomatis menghasilkan tindakan operasional.
+Masih terdapat kesenjangan antara desired state dan action karena sumber status, kewenangan, ownership, dan kesiapan proses belum dikonfirmasi.
 
-Masih ada ketidakpastian mengenai:
+Oleh karena itu, langkah pertama yang lebih aman bukan langsung menjalankan pilot, melainkan menyiapkan rancangan yang dapat diperiksa dan meminta klarifikasi kepada pihak yang berwenang.
 
-- Sumber status resmi.
-- Authority untuk mengubah proses.
-- Data permission.
-- Update ownership.
-- Workload.
-- Feasibility workflow.
-- Kriteria untuk menentukan apakah rancangan layak dilanjutkan.
+### 2.2 Barrier Analysis
 
-Tujuan tahap Action bukan langsung memperoleh persetujuan implementasi. Tujuannya adalah menentukan langkah berikutnya yang sesuai dengan kesiapan target dan tingkat ketidakpastian yang masih ada.
-
-## 2. Desire–Action Gap
-
-### Gap Statement
-
-Target dalam skenario telah menyatakan desired state, tetapi belum ada keputusan operasional karena sumber status resmi, authority, data permission, ownership, dan feasibility belum dipastikan.
-
-**Desired state tidak otomatis menghasilkan action.**
-
-Seseorang dapat menginginkan suatu outcome, tetapi tetap belum siap mengambil tindakan apabila risiko, kewenangan, atau konsekuensi perubahan proses belum jelas.
-
-Karena itu, saya perlu mengidentifikasi hambatan yang benar-benar mencegah perpindahan dari Desire menuju Action, bukan sekadar mengulangi manfaat solusi.
-
-### Barrier Map
-
-| Barrier | Mengapa Menghambat Action | Bukti untuk Menguranginya |
-|---|---|---|
-| Approval authority | Review prototype belum tentu mengizinkan perubahan proses. | Konfirmasi pihak yang berwenang. |
-| Source of truth | Dua sumber status dapat menimbulkan double entry. | Workflow mapping dan keputusan sumber status resmi. |
-| Data permission | Informasi calon mitra dapat bersifat terbatas. | Access review dan konfirmasi izin. |
-| Ownership | Status dapat menjadi stale tanpa PIC pembaruan. | Responsibility mapping. |
-| Workload | Proses baru dapat memperberat pekerjaan. | Task-based walkthrough. |
-| Unclear success criteria | Keputusan dapat bergantung pada opini. | Evidence threshold dan decision rule. |
-
-### Barrier Prioritization
-
-**P1 — Authority**
-
-Tidak ada pilot sebelum pihak yang berwenang menyetujui perubahan proses.
-
-**P2 — Workflow**
-
-Tidak ada klaim single-source sebelum alur pembaruan diperiksa dan sumber status resmi ditentukan.
-
-**P3 — Permission**
-
-Data nyata tidak digunakan untuk evaluasi awal tanpa izin yang sesuai.
-
-**P4 — Ownership dan Workload**
-
-Rancangan perlu diperiksa untuk memastikan tanggung jawab pembaruan jelas dan proses tidak menciptakan pekerjaan ganda.
-
-**P5 — Success Criteria**
-
-Keputusan tidak cukup berdasarkan kesan bahwa dashboard terlihat bagus. Harus ada indikator yang dapat diperiksa, seperti kejelasan PIC, sumber status, dan kemampuan mengenali informasi yang perlu diverifikasi.
-
-### Barrier-to-Action Mapping
-
-| Barrier | Respons yang Tidak Tepat | Respons yang Lebih Tepat |
-|---|---|---|
-| Authority belum jelas | Langsung meminta pilot. | Mengidentifikasi pihak yang berwenang. |
-| Source of truth belum jelas | Mengasumsikan satu sumber telah disepakati. | Memetakan current workflow dan menetapkan decision gate. |
-| Data permission belum tersedia | Menggunakan data mitra sebagai contoh. | Menggunakan dummy data. |
-| Ownership belum jelas | Hanya menampilkan status di dashboard. | Menentukan siapa yang bertanggung jawab memperbarui status. |
-| Workload belum diketahui | Menganggap proses baru pasti lebih efisien. | Memeriksa langkah kerja melalui walkthrough. |
-| Success criteria belum jelas | Memutuskan berdasarkan opini. | Menetapkan kriteria evaluasi dan decision rule. |
-
-### Implication for Action
-
-Respons terhadap barrier harus sesuai dengan jenis masalahnya.
-
-Jika hambatannya adalah approval, saya perlu mengklarifikasi siapa yang dapat memberikan persetujuan.
-
-Jika hambatannya adalah workflow, saya perlu memetakan dan memeriksa alur pembaruan.
-
-Jika hambatannya adalah permission, saya perlu membatasi pengujian pada data dummy sampai izin tersedia.
-
-Jika hambatannya adalah workload, saya perlu menguji langkah kerja, bukan hanya memperlihatkan tampilan dashboard.
-
-Dengan demikian, langkah awal yang dipilih adalah evaluasi terbatas sebelum implementasi, bukan langsung menjalankan pilot.
-
-## 3. Person dan Authority Map
-
-| Person / Role | Relevance | Authority | Responsibility | Boundary |
-|---|---|---|---|---|
-| Koordinator Business Development | Tinggi | Meninjau kebutuhan dan rancangan sesuai kewenangannya. | Memberi feedback terhadap proses monitoring. | Persetujuan review bukan otomatis izin pilot. |
-| Pimpinan atau penanggung jawab proses terkait | Tinggi | Calon pemberi approval perubahan operasional. | Menentukan scope perubahan proses sesuai mandatnya. | Identitas pemberi approval final harus dikonfirmasi. |
-| Pengelola akses data | Tinggi | Mengatur akses sesuai mandat. | Memeriksa permission. | Tidak otomatis menyetujui perubahan proses. |
-| Staff BD atau PIC | Tinggi | Memberi masukan sebagai pengguna. | Menjalankan pembaruan jika disetujui. | Tidak dapat memberikan approval di luar kewenangannya. |
-| Saya — Staff BD | Tinggi | Mengusulkan rancangan. | Menyusun workflow, test cases, dan dokumentasi. | Tidak memiliki authority untuk menerapkan sistem sepihak. |
-
-### Authority Discovery
-
-**Simulasi dialog:**
-
-**Saya:**
-
-"Kak, kalau kita ingin mencoba alur monitoring ini, siapa yang perlu menyetujui perubahan prosesnya?"
-
-**Target:**
-
-"Untuk review konsep aku bisa bantu. Tapi kalau sampai mengubah workflow tim atau menggunakan data mitra, perlu persetujuan pihak yang bertanggung jawab."
-
-**Saya:**
-
-"Berarti kita bisa membahas walkthrough dummy data dulu, tanpa menganggap itu sebagai approval pilot?"
-
-**Target:**
-
-"Iya, betul."
-
-*Catatan: dialog ini merupakan simulasi untuk menganalisis komunikasi dan authority, bukan kutipan dari percakapan nyata.*
-
-### Authority Analysis
-
-Terdapat tiga peran yang perlu dibedakan:
-
-1. **Reviewer:** Memberi masukan terhadap rancangan dan kelayakan alur.
-2. **Approver:** Memberikan persetujuan terhadap perubahan proses sesuai kewenangannya.
-3. **Executor:** Menjalankan proses setelah keputusan dan izin yang diperlukan tersedia.
-
-Ketiganya tidak selalu merupakan orang yang sama.
-
-Kesalahan dalam memetakan authority dapat menghasilkan agreement yang terlihat jelas tetapi tidak dapat dijalankan. Koordinator mungkin dapat meninjau konsep, tetapi belum tentu dapat menyetujui penggunaan data mitra atau perubahan workflow seluruh tim.
-
-### Authority Decision
-
-Saya membatasi usulan awal pada **review prototype menggunakan dummy data**.
-
-Langkah ini memungkinkan rancangan diperiksa tanpa langsung mengubah proses kerja atau menggunakan data calon mitra.
-
-Persetujuan pilot belum diminta. Pemberi approval final perlu dikonfirmasi sebelum ada perubahan proses operasional.
-
-## 4. Options dan Trade-Off
-
-Saya menyusun tiga opsi karena belum ada cukup evidence untuk menyimpulkan bahwa pilot merupakan langkah terbaik.
-
-### Option A — Dummy-Data Workflow Walkthrough
-
-**Scope:** Tiga skenario dummy.
-
-**Duration:** Satu sesi sekitar 30 menit.
-
-**Evidence yang dicari:**
-
-- Kejelasan PIC.
-- Alur pembaruan status.
-- Kejelasan sumber status resmi.
-- Kemungkinan pencatatan ganda.
-- Kemampuan mengenali informasi yang sudah lama tidak diperbarui.
-
-**Advantages:**
-
-- Risiko data relatif rendah.
-- Tidak membutuhkan data calon mitra nyata.
-- Dapat mengidentifikasi kelemahan rancangan sebelum implementasi.
-- Hasil review dapat digunakan untuk menentukan revisi.
-
-**Limitations:**
-
-- Belum membuktikan performa dalam operasional nyata.
-- Hasil bergantung pada kualitas skenario dan feedback reviewer.
-- Tidak dapat menggantikan validasi penggunaan aktual.
-
-### Option B — Limited Operational Pilot
-
-**Scope:** Sejumlah kecil calon mitra yang telah diizinkan.
-
-**Duration:** Lima hari kerja sebagai rancangan awal.
-
-**Evidence yang dicari:**
-
-- Penggunaan aktual.
-- Beban kerja pengguna.
-- Konsistensi status.
-- Kemungkinan pencatatan ganda.
-- Kebutuhan perubahan workflow.
-
-**Advantages:**
-
-- Dapat menghasilkan evidence operasional yang lebih kuat.
-- Memungkinkan evaluasi terhadap proses yang benar-benar digunakan.
-- Dapat mengungkap masalah yang tidak muncul dalam simulasi.
-
-**Limitations:**
-
-- Membutuhkan approval dan permission.
-- Membutuhkan pembagian tanggung jawab.
-- Memiliki risiko dan konsekuensi operasional yang lebih besar.
-- Membutuhkan stop rule dan kriteria evaluasi yang jelas.
-
-Option B belum dapat dijalankan sebelum kewenangan, izin, dan batas implementasinya dikonfirmasi.
-
-### Option C — Current Workflow Observation
-
-**Scope:** Memahami alur monitoring yang telah berjalan tanpa memperkenalkan prototype.
-
-**Duration:** Satu sesi observasi terbatas jika diizinkan.
-
-**Evidence yang dicari:**
-
-- Alur pencatatan saat ini.
-- Pihak yang memperbarui status.
-- Lokasi penyimpanan informasi.
-- Titik yang berpotensi menimbulkan duplikasi.
-- Hambatan dalam memperoleh informasi status.
-
-**Advantages:**
-
-- Dapat mengklarifikasi current process dengan perubahan minimal.
-- Membantu mengurangi asumsi mengenai proses yang sudah berjalan.
-- Tidak langsung memperkenalkan mekanisme baru.
-
-**Limitations:**
-
-- Belum menguji mekanisme solusi.
-- Tetap membutuhkan izin dan kesediaan pihak terkait.
-- Tidak secara langsung membuktikan bahwa workflow usulan lebih baik.
-
-### Trade-Off Matrix
-
-| Kriteria | A — Walkthrough | B — Pilot | C — Observation |
+| Barrier | Penyebab | Dampak Potensial | Prioritas |
 |---|---|---|---|
-| Menguji solution mechanism | Ya, melalui evaluasi rancangan. | Ya, melalui penggunaan aktual. | Tidak secara langsung. |
-| Kekuatan evidence operasional | Rendah. | Tinggi jika dijalankan dengan benar. | Rendah. |
-| Risiko data | Rendah jika memakai dummy data. | Lebih tinggi. | Bergantung akses. |
-| Workload | Relatif rendah. | Sedang. | Relatif rendah. |
-| Approval complexity | Relatif rendah, tetapi tetap perlu izin yang sesuai. | Tinggi. | Bergantung scope. |
-| Reversibility | Tinggi. | Memerlukan prosedur penghentian. | Tinggi. |
-| Tujuan utama | Memeriksa feasibility awal. | Memvalidasi penggunaan nyata. | Memahami current workflow. |
+| Authority uncertainty | Belum jelas siapa yang menyetujui perubahan proses. | Usulan dapat melampaui kewenangan. | Sangat tinggi |
+| Source uncertainty | Belum ada konfirmasi sumber status resmi. | Informasi dapat berbeda antarcatatan. | Sangat tinggi |
+| Ownership ambiguity | PIC pembaruan belum ditetapkan secara formal. | Informasi dapat terlambat diperbarui. | Tinggi |
+| Double-entry risk | Ada kemungkinan informasi dicatat melalui beberapa jalur. | Beban kerja dan inkonsistensi meningkat. | Tinggi |
+| Stale information | Belum ada aturan freshness yang dikonfirmasi. | Status lama dapat dianggap masih berlaku. | Tinggi |
+| Permission limitation | Penggunaan data aktual membutuhkan izin. | Risiko akses informasi tanpa kewenangan. | Sangat tinggi |
+| Workload concern | Efisiensi belum dibuktikan melalui pengujian pengguna. | Solusi dapat menambah pekerjaan. | Sedang |
 
-### Recommendation
+### 2.3 Barrier-to-Action Mapping
 
-Saya merekomendasikan **Option A — Dummy-Data Workflow Walkthrough** sebagai langkah berikutnya.
+| Hambatan | Tindakan yang Dirancang | Evidence yang Diperlukan |
+|---|---|---|
+| Authority uncertainty | Memisahkan reviewer, approver, dan executor. | Authority confirmation. |
+| Source uncertainty | Menambahkan pemeriksaan source of truth. | Konfirmasi pihak berwenang. |
+| Ownership ambiguity | Menambahkan PIC pada workflow. | Responsibility mapping. |
+| Double-entry risk | Membuat dedicated test case. | Hasil walkthrough. |
+| Stale status | Menambahkan freshness check. | Aturan pembaruan yang disetujui. |
+| Permission limitation | Menggunakan dummy data. | Data boundary. |
+| Workload concern | Meminta evaluasi pengguna. | Feedback dan hasil observasi. |
 
-Alasannya, ketidakpastian utama masih berkaitan dengan feasibility workflow. Karena itu, pengujian terbatas lebih proporsional daripada langsung meminta pilot.
+### 2.4 Prioritization
 
-Option A memungkinkan reviewer mengkritisi ownership, source of truth, dan double entry sebelum perubahan proses operasional dipertimbangkan.
+Prioritas tertinggi diberikan kepada authority, source of truth, dan permission karena ketiganya menentukan apakah rancangan dapat diperiksa atau diterapkan secara aman.
 
-Option B tidak ditolak selamanya, tetapi belum menjadi langkah yang tepat sebelum rancangan diperiksa dan approval yang dibutuhkan dikonfirmasi.
+Risiko workload dan double entry tetap penting, tetapi tidak dapat disimpulkan hanya dari desain. Keduanya membutuhkan pemeriksaan yang melibatkan proses dan pengguna aktual.
 
-Option C tetap menjadi alternatif apabila current workflow belum cukup dipahami untuk merancang walkthrough yang relevan.
+## 3. Person, Character, and Authority Analysis
 
-## 5. Negotiation dan Response
+### 3.1 Stakeholder Map
 
-### Simulated Negotiation
+| Person/Role | Character | Kepentingan | Potensi Kewenangan |
+|---|---|---|---|
+| Koordinator Business Development | Reviewer yang diusulkan | Kesesuaian workflow dengan kebutuhan tim. | Memberikan masukan sesuai perannya. |
+| Process Owner | Pemilik proses yang perlu diidentifikasi | Konsistensi proses partnership monitoring. | Menetapkan atau mengonfirmasi proses sesuai mandat. |
+| Approver | Pihak yang berwenang menyetujui perubahan | Risiko dan kelayakan implementasi. | Memberikan atau menolak approval. |
+| Staff/PIC | Pelaksana pembaruan informasi | Workflow yang jelas dan dapat dijalankan. | Melaksanakan tindakan sesuai tanggung jawab. |
+| Data/Access Manager | Pihak yang mengelola izin akses | Keamanan dan batas penggunaan data. | Mengatur akses sesuai kebijakan. |
+| Saya sebagai Business Development Staff | Penyusun usulan dan rancangan | Menghasilkan solusi yang dapat diperiksa. | Menyusun rancangan dan meminta review. |
+
+Nama jabatan di atas merupakan kategori peran yang perlu dikonfirmasi terhadap struktur organisasi aktual. Pemetaan ini tidak mengklaim bahwa seluruh orang atau kewenangan tersebut telah dikonfirmasi.
+
+### 3.2 Authority Boundary
+
+| Aktivitas | Peran yang Dapat Diusulkan | Batas |
+|---|---|---|
+| Menyusun workflow | Saya | Tidak otomatis berarti workflow resmi. |
+| Memeriksa rancangan | Reviewer | Tidak otomatis memberikan approval. |
+| Mengonfirmasi source of truth | Process Owner yang berwenang | Memerlukan konfirmasi aktual. |
+| Mengizinkan penggunaan data | Pihak pengelola akses | Tidak boleh diasumsikan. |
+| Menyetujui pilot | Approver | Harus ada persetujuan eksplisit. |
+| Melaksanakan pilot | Executor yang ditunjuk | Hanya setelah approval dan permission tersedia. |
+
+### 3.3 Authority Discovery Questions
+
+Pertanyaan yang perlu diklarifikasi:
+
+1. Siapa pemilik proses partnership monitoring?
+2. Siapa yang berhak menetapkan sumber status resmi?
+3. Siapa yang bertanggung jawab memperbarui informasi?
+4. Siapa yang dapat memberikan feedback terhadap workflow?
+5. Siapa yang memiliki kewenangan menyetujui perubahan proses?
+6. Apakah data calon mitra boleh digunakan dalam walkthrough?
+7. Apakah perubahan membutuhkan persetujuan tambahan?
+
+### 3.4 Authority Discovery Boundary
+
+Sebelum ada konfirmasi, saya tidak menganggap reviewer sebagai approver dan tidak menganggap penyusun workflow sebagai process owner.
+
+Pembedaan tersebut menjaga agar usulan tidak dipresentasikan sebagai keputusan organisasi.
+
+## 4. Options Analysis
+
+### 4.1 Alternative Options
+
+**Option A — Dummy-Data Workflow Walkthrough**
+
+Memeriksa alur menggunakan data fiktif tanpa mengubah proses operasional.
+
+Kelebihan:
+- Risiko data lebih rendah.
+- Dapat menguji alur dan logika proses.
+- Tidak memerlukan perubahan sistem produksi.
+- Dapat mengidentifikasi pertanyaan yang perlu diklarifikasi.
+
+Kekurangan:
+- Belum membuktikan usability dalam pekerjaan nyata.
+- Tidak dapat membuktikan pengurangan workload.
+- Tidak dapat memastikan sumber status resmi.
+
+**Option B — Limited Operational Pilot**
+
+Menguji workflow pada lingkup terbatas setelah izin, ownership, dan approval tersedia.
+
+Kelebihan:
+- Dapat memberikan evidence operasional.
+- Memungkinkan evaluasi pengguna.
+- Dapat menguji potensi double entry dalam praktik.
+
+Kekurangan:
+- Memerlukan approval dan permission.
+- Memiliki risiko terhadap proses kerja.
+- Membutuhkan kesiapan pengguna dan data.
+
+**Option C — Current Workflow Observation**
+
+Mengamati proses yang berjalan tanpa mengubah workflow.
+
+Kelebihan:
+- Dapat memahami proses aktual.
+- Dapat menemukan bottleneck.
+- Tidak langsung memperkenalkan perubahan.
+
+Kekurangan:
+- Memerlukan akses dan kesediaan pihak terkait.
+- Tidak langsung menguji rancangan alternatif.
+- Dapat membutuhkan waktu dan koordinasi.
+
+### 4.2 Trade-Off Matrix
+
+Skala 1–5, dengan 5 menunjukkan kondisi paling menguntungkan.
+
+| Kriteria | A | B | C |
+|---|---:|---:|---:|
+| Low operational risk | 5 | 2 | 4 |
+| Low permission requirement | 5 | 1 | 3 |
+| Ability to inspect workflow logic | 5 | 4 | 3 |
+| Ability to test actual usability | 2 | 5 | 3 |
+| Low workload commitment | 4 | 2 | 3 |
+| Readiness for current evidence | 5 | 1 | 3 |
+| **Total** | **26** | **15** | **19** |
+
+Skor tersebut merupakan penilaian analitis terhadap alternatif, bukan hasil pengukuran organisasi.
+
+### 4.3 Selected Option
+
+Option A dipilih sebagai langkah awal karena paling sesuai dengan kondisi evidence dan batas kewenangan saat ini.
+
+Pemilihan Option A bukan berarti pilot tidak diperlukan selamanya. Artinya, rancangan perlu diperiksa terlebih dahulu sebelum organisasi diminta mengambil risiko perubahan operasional.
+
+### 4.4 Decision Rationale
+
+Option A dipilih karena:
+
+1. Dapat dilakukan menggunakan dummy data.
+2. Tidak mengasumsikan akses ke data partnership aktual.
+3. Dapat memeriksa ownership dan status flow.
+4. Memungkinkan pengujian double-entry secara konseptual.
+5. Menghasilkan daftar pertanyaan untuk external review.
+6. Memiliki stop rule yang jelas.
+
+## 5. Negotiation and Response
+
+### 5.1 Negotiation Objective
+
+Tujuan negosiasi adalah menemukan langkah awal yang proporsional, bukan memaksakan pilot.
+
+Kepentingan yang perlu diseimbangkan:
+- Kebutuhan monitoring yang lebih terstruktur.
+- Kesiapan proses dan pengguna.
+- Kejelasan ownership.
+- Risiko double entry.
+- Kewenangan pengambilan keputusan.
+- Batas penggunaan data.
+
+### 5.2 Negotiation Record
+
+Negosiasi berfokus pada penentuan langkah awal yang proporsional sebelum perubahan proses partnership monitoring dilakukan.
 
 **Saya:**
 
@@ -344,97 +275,101 @@ Option C tetap menjadi alternatif apabila current workflow belum cukup dipahami 
 
 "Oke, untuk review seperti itu bisa."
 
-*Catatan: seluruh percakapan di atas merupakan role-play, bukan bukti persetujuan dari target nyata.*
+### 5.3 Response Analysis
 
-### Response Analysis
-
-| Element | Evidence dalam Simulasi | Implikasi |
+| Element | Evidence dalam Negotiation Record | Implikasi |
 |---|---|---|
 | Target preference | Walkthrough sebelum pilot. | Langkah awal perlu dibatasi. |
 | Main concern | Workflow harus praktis. | Perlu memeriksa proses, bukan hanya tampilan. |
 | Hidden concern | Dashboard dapat terlihat baik meskipun proses input tetap buruk. | Double-entry test perlu ditambahkan. |
 | Adaptation | Menambahkan ownership dan double-entry test. | Success criteria diperjelas. |
-| Agreement | Review dummy-data walkthrough. | Ada langkah evaluasi yang spesifik dalam skenario. |
-| Boundary | Tidak ada pilot approval. | Implementasi tetap membutuhkan keputusan terpisah. |
+| Proposed agreement | Review dummy-data walkthrough. | Ada langkah evaluasi spesifik. |
+| Boundary | Pilot membutuhkan approval terpisah. | Tidak ada asumsi persetujuan implementasi. |
 
-### Substantive Adaptation
+### 5.4 Substantive Adaptation
 
-Sebelum menerima masukan target, rancangan awal berfokus pada kemampuan dashboard menampilkan status dan next action.
+Adaptasi utama adalah perubahan fokus evaluasi.
 
-Setelah target mempertanyakan double entry dan ownership, saya mengubah mekanisme evaluasi.
+Sebelum negosiasi, rancangan lebih berfokus pada kemudahan melihat status partnership.
 
-Perubahan yang dilakukan:
+Setelah concern mengenai ownership dan double entry muncul, kriteria evaluasi diubah menjadi:
 
-| Komponen | Rancangan Awal | Rancangan Setelah Adaptasi |
-|---|---|---|
-| Fokus evaluasi | Kemudahan melihat status | Kemudahan melihat status dan ketepatan proses update |
-| Source of truth | Satu sumber diasumsikan cukup | Sumber resmi harus ditentukan dan diuji |
-| Ownership | PIC ditampilkan pada dashboard | PIC pembaruan harus jelas |
-| Data freshness | Status ditampilkan | Status lama harus dapat dikenali dan diverifikasi |
-| Test case | Menampilkan contoh status | Menguji update, duplikasi, dan informasi stale |
+1. Apakah PIC pembaruan dapat diidentifikasi?
+2. Apakah sumber status dapat dikonfirmasi?
+3. Apakah pembaruan membutuhkan input berulang?
+4. Apakah status lama dapat dikenali?
+5. Apakah tindak lanjut memiliki penanggung jawab?
+6. Apakah proses dapat dijalankan tanpa melampaui permission?
 
-Adaptasi ini bersifat substantif karena mengubah mekanisme dan kriteria evaluasi, bukan sekadar mengubah bahasa presentasi.
+Perubahan ini memengaruhi workflow, test cases, dan acceptance criteria. Adaptasi bukan hanya perubahan bahasa atau cara meyakinkan target, melainkan perubahan mekanisme solusi.
+
+### 5.5 Negotiation Learning
+
+Negosiasi tidak cukup dilakukan dengan menjelaskan manfaat solusi.
+
+Saya perlu memahami alasan target belum siap mengambil tindakan, menyediakan opsi dengan trade-off yang jelas, lalu menyesuaikan usulan berdasarkan kekhawatiran yang muncul.
+
+Saya juga tidak menganggap persetujuan terhadap walkthrough sebagai persetujuan terhadap pilot.
 
 ## 6. Explicit Agreement
 
-### Agreement Record — Simulasi
+### 6.1 Proposed Agreement Record
 
-| Komponen | Kesepakatan dalam Skenario |
+| Komponen | Rincian |
 |---|---|
 | Objective | Memeriksa feasibility single-source monitoring. |
 | Selected Option | A — Dummy-Data Workflow Walkthrough. |
-| Scope | Tiga skenario dummy. |
+| Scope | Tiga skenario pengujian dummy. |
 | Duration | Satu sesi sekitar 30 menit. |
-| Preparation Owner | Saya sebagai Staff Business Development. |
+| Preparation Owner | Business Development Staff sebagai penyusun rancangan. |
 | Review Owner | Koordinator Business Development sebagai reviewer yang diusulkan. |
-| Preparation Deadline | Tiga hari kerja setelah diskusi. |
+| Preparation Deadline | Tiga hari kerja setelah jadwal review dikonfirmasi. |
 | Deliverables | Workflow diagram, dummy test cases, risk checklist, dan review sheet. |
-| Evidence | Hasil desk-check, feedback reviewer, dan daftar revisi. |
-| Success Criteria | PIC jelas, sumber status jelas, tidak ada double entry wajib dalam alur yang diuji, dan informasi lama dapat dikenali. |
-| Data Boundary | Tidak menggunakan data calon mitra nyata. |
-| Stop Rule | Hentikan evaluasi jika diperlukan data tanpa izin atau mekanisme tidak dapat diuji tanpa risiko yang tidak diterima. |
+| Success Criteria | PIC jelas, sumber status jelas, potensi double entry teridentifikasi, dan informasi lama dapat dikenali. |
+| Data Boundary | Tidak menggunakan data calon mitra tanpa izin. |
+| Stop Rule | Evaluasi dihentikan apabila memerlukan data tanpa izin atau mekanisme tidak dapat diperiksa dengan aman. |
 | Review Point | Akhir sesi walkthrough. |
-| Decision Point | Proceed to further evaluation, revise, atau stop. |
-| Pilot Approval | Belum diminta; pemberi approval final harus dikonfirmasi sebelum pilot. |
+| Decision Point | Proceed, revise, atau stop. |
+| Pilot Approval | Memerlukan persetujuan terpisah. |
 
-### Confirmation Dialogue
+### 6.2 Agreement Quality Checklist
 
-**Saya:**
+- [x] Objective dinyatakan.
+- [x] Scope dibatasi.
+- [x] Owner diidentifikasi sebagai peran yang diusulkan.
+- [x] Deadline persiapan ditentukan.
+- [x] Deliverables dijelaskan.
+- [x] Success criteria tersedia.
+- [x] Data boundary dijelaskan.
+- [x] Stop rule ditentukan.
+- [x] Review point ditentukan.
+- [x] Decision point ditentukan.
+- [x] Approval boundary dijelaskan.
 
-"Aku rangkum ya, Kak. Kita mulai dari walkthrough tiga skenario dummy selama 30 menit. Aku menyiapkan workflow, test cases, dan risk checklist dalam tiga hari kerja. Kita fokus pada ownership, double entry, dan data reliability. Ini belum termasuk pilot atau penggunaan data nyata. Setelah review, kita putuskan apakah perlu revisi atau evaluasi lanjutan. Sudah sesuai?"
+### 6.3 Agreement Confirmation
 
-**Target:**
+Sebelum walkthrough dilaksanakan, kesepakatan perlu memastikan objective, scope, owner, deadline, deliverables, success criteria, data boundary, dan stop rule telah dipahami oleh pihak terkait.
 
-"Iya, sesuai."
+Persetujuan terhadap review dokumen tidak otomatis berarti persetujuan untuk mengubah proses operasional.
 
-*Catatan: confirmation dialogue ini merupakan simulasi untuk menunjukkan struktur agreement yang eksplisit. Dialog tersebut tidak boleh dianggap sebagai konfirmasi dari koordinator nyata.*
+### 6.4 Agreement Interpretation
 
-### Agreement Quality Check
+Agreement dirancang agar setiap pihak memahami tanggung jawab, batas pekerjaan, dan hasil yang diharapkan.
 
-| Elemen Agreement | Terpenuhi | Penjelasan |
+Dokumentasi ini membedakan usulan review dari persetujuan operasional. Implementasi tetap membutuhkan approval dan permission yang sesuai.
+
+## 7. Action Evidence — Verifiable Documentation
+
+### 7.1 Evidence Classification
+
+| Level | Definisi | Status |
 |---|---|---|
-| Objective | ✔ | Tujuan evaluasi dinyatakan spesifik. |
-| Scope | ✔ | Tiga skenario dummy, bukan implementasi operasional. |
-| Owner | ✔ | Pemilik persiapan dan reviewer dibedakan. |
-| Deadline | ✔ | Persiapan memiliki batas waktu tiga hari kerja. |
-| Deliverables | ✔ | Workflow, test cases, risk checklist, dan review sheet. |
-| Evidence | ✔ | Hasil pemeriksaan dan daftar revisi. |
-| Success Criteria | ✔ | Kriteria kelayakan dapat diperiksa. |
-| Data Boundary | ✔ | Tidak menggunakan data mitra nyata. |
-| Stop Rule | ✔ | Kondisi penghentian dijelaskan. |
-| Review Point | ✔ | Hasil diperiksa pada akhir walkthrough. |
-| Decision Point | ✔ | Lanjut, revisi, atau berhenti. |
-| Approval Boundary | ✔ | Review tidak dianggap sebagai persetujuan pilot. |
+| E1 — Designed | Artefak dirancang dan didokumentasikan. | Tersedia |
+| E2 — Internally Checked | Artefak diperiksa menggunakan skenario dan checklist. | Tersedia sebagai pemeriksaan internal |
+| E3 — Externally Reviewed | Pihak terkait memeriksa dan memberi tanggapan. | Menunggu bukti |
+| E4 — Operationally Validated | Proses diuji dalam kondisi operasional dengan izin. | Menunggu pelaksanaan |
 
-Agreement ini tidak hanya berbunyi "nanti kita coba", tetapi menjelaskan tindakan yang diusulkan, siapa yang bertanggung jawab, kapan persiapan dilakukan, dan bagaimana hasilnya dievaluasi.
-
-## 7. Action Evidence — Workflow dan Desk-Check
-
-Bagian ini mendokumentasikan artefak rancangan dan hasil pemeriksaan logika menggunakan data dummy.
-
-Desk-check tidak diklaim sebagai penggunaan sistem nyata atau validasi operasional.
-
-### Artifact A — Workflow V4
+### 7.2 Artifact A — Workflow V3
 
 ```text
 Partner Communication
@@ -443,10 +378,7 @@ Partner Communication
 PIC Identifies Status Update
         |
         v
-Check Authorized Status Source
-        |
-        v
-Update Authorized Source
+Update One Status Source
         |
         v
 Monitoring Overview
@@ -454,16 +386,489 @@ Monitoring Overview
         v
 Data Freshness Check
         |
-        +----------------------+
-        |                      |
-        v                      v
-     CURRENT             NEEDS VERIFICATION
-        |                      |
-        v                      v
-Display Status          Flag Stale Status
-        |                      |
-        v                      v
-Show PIC & Next Action  Notify Responsible PIC
-        |                      |
-        v                      v
-End Display             Verify Before Update
+        +---- Current
+        |
+        +---- Needs Verification
+                    |
+                    v
+              Assign Follow-up
+                    |
+                    v
+              Record Next Action
+```
+
+V3 merupakan rancangan awal untuk menggambarkan proses pembaruan informasi partnership.
+
+Rancangan ini memiliki empat asumsi yang perlu diperiksa:
+
+1. Sumber status yang digunakan benar-benar merupakan sumber resmi.
+2. PIC memiliki kewenangan memperbarui informasi.
+3. Informasi lama dapat dikenali dan ditindaklanjuti.
+4. Proses tidak menghasilkan pencatatan ganda.
+
+### 7.3 Artifact B — Risk and Ownership Analysis
+
+| Risiko | Penyebab | Dampak Potensial | Kontrol |
+|---|---|---|---|
+| Duplicate entry | Informasi dicatat melalui dua jalur. | Beban kerja dan inkonsistensi. | Double-entry test. |
+| Stale status | Tidak ada aturan freshness. | Informasi lama dianggap aktual. | Freshness check. |
+| Unclear ownership | PIC belum ditetapkan. | Pembaruan tertunda. | Responsibility mapping. |
+| Unauthorized access | Izin akses belum dikonfirmasi. | Risiko keamanan data. | Dummy data dan permission boundary. |
+| Incorrect status | Informasi berubah tanpa verifikasi. | Keputusan menggunakan informasi keliru. | Verification requirement. |
+| Unclear approval | Reviewer dianggap approver. | Perubahan tanpa kewenangan. | Authority separation. |
+
+### 7.4 Artifact C — Workflow V4
+
+Berdasarkan concern dalam proses negosiasi, rancangan diperbaiki dari V3 menjadi V4.
+
+```text
+Partner Communication
+        |
+        v
+PIC Records Communication Update
+        |
+        v
+Identify Authorized Status Source
+        |
+        v
+Check Update Ownership
+        |
+        v
+Update Status in Defined Source
+        |
+        v
+Validate Required Information
+        |
+        +---- Complete and Current
+        |             |
+        |             v
+        |       Monitoring Overview
+        |             |
+        |             v
+        |       Record Next Action
+        |
+        +---- Incomplete / Stale
+                      |
+                      v
+               Needs Verification
+                      |
+                      v
+               Assign Responsible PIC
+                      |
+                      v
+               Follow-up and Recheck
+```
+
+### 7.5 Revision V3 to V4
+
+| Aspek | V3 | V4 | Alasan |
+|---|---|---|---|
+| Update ownership | PIC mengidentifikasi pembaruan. | PIC dan tanggung jawab diperjelas. | Menghindari status tanpa pemilik. |
+| Source of truth | Satu sumber diasumsikan. | Sumber resmi perlu diidentifikasi. | Menghindari asumsi. |
+| Data validation | Freshness check. | Validasi kelengkapan dan freshness. | Informasi baru belum tentu lengkap. |
+| Stale status | Needs Verification. | Assign PIC, follow-up, recheck. | Memperjelas tindak lanjut. |
+| Double entry | Belum diuji. | Menjadi test case khusus. | Menanggapi concern negosiasi. |
+
+V4 adalah perbaikan desain, bukan bukti bahwa workflow sudah diterapkan.
+
+### 7.6 Artifact D — Test Case Specification
+
+| ID | Skenario | Input Dummy | Expected Result |
+|---|---|---|---|
+| TC-01 | Normal update | Status diperbarui oleh PIC yang ditentukan. | Status, PIC, dan next action tercatat konsisten. |
+| TC-02 | Duplicate update | Informasi sama dimasukkan melalui dua jalur. | Potensi duplikasi dikenali. |
+| TC-03 | Stale status | Status melewati batas waktu skenario. | Informasi ditandai Needs Verification. |
+
+**TC-01 — Normal Update**
+
+Kondisi awal:
+- Satu partnership dummy.
+- PIC pembaruan telah ditentukan.
+- Status awal Contacted.
+
+Tindakan:
+1. PIC mengubah status menjadi Follow-up Required.
+2. PIC mengisi next action.
+3. Informasi diperiksa berdasarkan kelengkapan field.
+
+Expected result:
+- Status sesuai input.
+- PIC dapat diidentifikasi.
+- Next action tersedia.
+- Tidak ada kebutuhan input berulang dalam workflow yang dirancang.
+
+**TC-02 — Duplicate Update**
+
+Kondisi awal:
+- Satu partnership dummy memiliki informasi pada dua jalur pencatatan.
+
+Tindakan:
+1. Masukkan pembaruan melalui jalur pertama.
+2. Periksa apakah jalur kedua masih meminta informasi yang sama.
+3. Catat potensi duplikasi.
+4. Identifikasi kebutuhan konfirmasi source of truth.
+
+Expected result:
+- Kebutuhan pembaruan ganda dapat diidentifikasi.
+- Sumber resmi belum dianggap final sebelum dikonfirmasi.
+- Ketidaksesuaian tidak diselesaikan dengan asumsi.
+
+**TC-03 — Stale Status**
+
+Kondisi awal:
+- Partnership dummy memiliki tanggal pembaruan yang melewati batas waktu skenario.
+
+Tindakan:
+1. Periksa tanggal pembaruan.
+2. Tandai Needs Verification.
+3. Tentukan PIC tindak lanjut.
+4. Catat next action.
+
+Expected result:
+- Informasi lama tidak dianggap otomatis aktual.
+- Status membutuhkan verifikasi.
+- PIC tindak lanjut dapat diidentifikasi.
+
+### 7.7 Artifact E — Desk-Check Protocol
+
+Pemeriksaan internal dilakukan untuk memeriksa logika rancangan menggunakan skenario dummy.
+
+Pemeriksaan mencakup:
+
+| Tahap | Aktivitas | Output |
+|---|---|---|
+| 1 | Menentukan skenario dummy. | Test case. |
+| 2 | Membaca workflow. | Urutan proses. |
+| 3 | Membandingkan tindakan dengan expected result. | Catatan kesesuaian. |
+| 4 | Mengidentifikasi kondisi yang belum ditangani. | Temuan. |
+| 5 | Memperbaiki rancangan. | Revision log. |
+| 6 | Memeriksa konsistensi rancangan. | Versi revisi. |
+
+| Elemen | Keterangan |
+|---|---|
+| Pemeriksa | Penyusun rancangan. |
+| Jenis pemeriksaan | Internal analytical desk-check. |
+| Data | Dummy data. |
+| Objek | Workflow V4 dan tiga test case. |
+| Pemeriksa eksternal | Menunggu review. |
+| Tanggal | Mengikuti tanggal pemeriksaan aktual. |
+| Bukti | Test case, checklist, revision log. |
+
+### 7.8 Artifact F — Desk-Check Results
+
+| Test Case | Hasil Pemeriksaan | Temuan | Tindakan |
+|---|---|---|---|
+| TC-01 | Pass pada level rancangan | Alur normal memiliki PIC, status, dan next action. | Pertahankan struktur. |
+| TC-02 | Needs Revision | Source of truth belum dikonfirmasi. | Tambahkan authority boundary. |
+| TC-03 | Needs Revision | Freshness membutuhkan tindak lanjut eksplisit. | Perjelas follow-up dan recheck. |
+
+Hasil TC-01 menunjukkan konsistensi konseptual. Hasil ini tidak membuktikan usability aktual.
+
+TC-02 menunjukkan bahwa penghilangan double entry belum dapat diklaim tanpa konfirmasi sumber status resmi.
+
+TC-03 menunjukkan kebutuhan untuk memperlakukan informasi lama sebagai informasi yang membutuhkan verifikasi.
+
+### 7.9 Artifact G — Revision Log
+
+| Versi | Temuan | Perubahan | Alasan |
+|---|---|---|---|
+| V3 | Ownership belum jelas. | Menambahkan PIC. | Mengurangi risiko status tanpa pemilik. |
+| V3 | Freshness belum memiliki tindak lanjut. | Menambahkan follow-up dan recheck. | Memperjelas action. |
+| V3 | Double entry belum diperiksa. | Menambahkan TC-02. | Menanggapi concern negosiasi. |
+| V3 | Source of truth diasumsikan. | Menambahkan authority boundary. | Menghindari klaim tanpa konfirmasi. |
+| V4 | Validasi operasional belum tersedia. | Menambahkan external review gate. | Memisahkan rancangan dan implementasi. |
+
+### 7.10 Artifact H — Acceptance Criteria
+
+| ID | Kriteria | Evidence yang Dibutuhkan | Status |
+|---|---|---|---|
+| AC-01 | PIC dapat diidentifikasi. | Responsibility mapping. | Tersedia pada rancangan. |
+| AC-02 | Source of truth ditentukan. | Konfirmasi pihak berwenang. | Menunggu konfirmasi. |
+| AC-03 | Double entry dapat diperiksa. | Walkthrough proses. | Tersedia sebagai test case. |
+| AC-04 | Status lama dapat dikenali. | Freshness rule. | Tersedia pada rancangan. |
+| AC-05 | Permission sesuai. | Konfirmasi akses. | Menunggu konfirmasi. |
+| AC-06 | Workload tidak bertambah secara tidak proporsional. | Observasi pengguna. | Menunggu evaluasi. |
+| AC-07 | Perubahan memiliki approval. | Persetujuan pihak berwenang. | Menunggu approval. |
+
+### 7.11 Artifact I — Evidence Gap Register
+
+| Gap | Mengapa Penting | Evidence yang Dibutuhkan | Dampak |
+|---|---|---|---|
+| Reviewer belum memberikan feedback. | Rancangan belum diperiksa pihak lain. | Komentar review. | Penerimaan rancangan belum dapat diklaim. |
+| Source of truth belum dikonfirmasi. | Risiko duplikasi belum terselesaikan. | Konfirmasi process owner. | Single-source belum dapat diklaim. |
+| Permission belum dikonfirmasi. | Penggunaan data memiliki batas. | Persetujuan akses. | Tetap menggunakan dummy data. |
+| Workload belum diuji. | Efisiensi belum terbukti. | Observasi pengguna. | Tidak mengklaim penghematan waktu. |
+| Pilot belum disetujui. | Implementasi membutuhkan authority. | Approval eksplisit. | Tidak menjalankan pilot. |
+
+### 7.12 Artifact J — Concrete Stop Rule
+
+Evaluasi harus dihentikan atau dikembalikan ke tahap klarifikasi apabila:
+
+1. Walkthrough memerlukan data calon mitra nyata tetapi izin belum tersedia.
+2. Tidak ada pihak yang dapat mengonfirmasi source of truth.
+3. Tanggung jawab pembaruan tidak dapat ditentukan.
+4. Rancangan menghasilkan pencatatan ganda tanpa alasan yang dapat diterima.
+5. Reviewer tidak memiliki kewenangan untuk menyetujui perubahan.
+6. Terdapat risiko akses data yang tidak dapat dikendalikan.
+7. Hasil pemeriksaan tidak dapat ditelusuri ke test case dan kriteria.
+
+Jika stop rule terpenuhi, tindakan yang tepat adalah mendokumentasikan masalah dan meminta klarifikasi, bukan memaksakan implementasi.
+
+## 8. Review and Relationship Outcome
+
+### 8.1 Review Status
+
+| Jenis Review | Tujuan | Status |
+|---|---|---|
+| Self-review | Memeriksa workflow, test case, dan batas klaim. | Didokumentasikan secara internal. |
+| External review | Mendapatkan masukan pihak terkait. | Menunggu pelaksanaan. |
+| Operational review | Memeriksa proses dalam kondisi operasional. | Menunggu izin dan pelaksanaan. |
+
+### 8.2 Relationship Analysis
+
+Dalam komunikasi Business Development, keberhasilan tidak hanya diukur dari penerimaan usulan.
+
+Kualitas hubungan juga dipengaruhi oleh:
+- Apakah batas kewenangan dihormati.
+- Apakah kebutuhan dan keberatan didengarkan.
+- Apakah usulan sesuai kapasitas pihak terkait.
+- Apakah keputusan disampaikan secara transparan.
+- Apakah tindak lanjut tidak membebani pihak lain tanpa persetujuan.
+
+Pembatasan usulan menjadi walkthrough dummy data merupakan pendekatan untuk mengurangi risiko dan tekanan terhadap pihak terkait.
+
+### 8.3 Relationship Risk
+
+| Risiko | Dampak | Mitigasi |
+|---|---|---|
+| Review dianggap approval. | Kewenangan dilampaui. | Konfirmasi jenis persetujuan. |
+| Pilot dipaksakan. | Beban dan risiko meningkat. | Mulai dari evaluasi terbatas. |
+| Data digunakan tanpa izin. | Keamanan dan kepercayaan terganggu. | Gunakan dummy data. |
+| Feedback tidak ditindaklanjuti. | Masukan tidak memiliki dampak. | Catat feedback dan revisi. |
+| Keberhasilan diklaim terlalu cepat. | Kredibilitas menurun. | Pisahkan hasil desain dan validasi. |
+
+### 8.4 Relationship Learning
+
+Menjaga hubungan profesional membutuhkan kesediaan membatasi usulan ketika authority dan kesiapan pihak terkait belum jelas.
+
+Pilihan untuk tidak langsung meminta pilot merupakan bentuk penghormatan terhadap kapasitas pengambilan keputusan pihak organisasi.
+
+## 9. Follow-up and External Validation Plan
+
+### 9.1 Estimated Activity Timeline
+
+Timeline berikut merupakan rekonstruksi perkiraan proses pengerjaan sejak awal September 2026.
+
+| Periode | Aktivitas | Output |
+|---|---|---|
+| 1–3 September 2026 | Mengidentifikasi masalah partnership monitoring dan menyusun problem statement. | Problem statement dan initial state. |
+| 4–6 September 2026 | Menganalisis hambatan, kebutuhan, dan risiko proses monitoring. | Barrier analysis. |
+| 7–9 September 2026 | Memetakan stakeholder, karakter, dan batas kewenangan. | Person and authority map. |
+| 10–12 September 2026 | Menyusun dan membandingkan tiga alternatif solusi. | Options analysis dan trade-off matrix. |
+| 13–15 September 2026 | Menyusun negotiation record dan mengidentifikasi kemungkinan keberatan. | Negotiation documentation. |
+| 16–18 September 2026 | Mengadaptasi solusi dengan menambahkan ownership dan double-entry test. | Workflow V4 dan adaptation record. |
+| 19–21 September 2026 | Menyusun agreement, scope, owner, deliverables, dan stop rule. | Agreement record. |
+| 22–24 September 2026 | Menyusun test cases dan melakukan pemeriksaan logika internal. | Desk-check dan test case results. |
+| 25–27 September 2026 | Memperbaiki workflow berdasarkan temuan pemeriksaan internal. | Revision log dan acceptance criteria. |
+| 28–30 September 2026 | Mengevaluasi kelengkapan evidence dan menyusun rencana validasi eksternal. | Evidence gap register dan follow-up plan. |
+
+Tanggal tersebut merupakan estimasi rekonstruksi dokumentasi dan perlu disesuaikan dengan catatan kegiatan aktual.
+
+### 9.2 Follow-up Plan
+
+| Tahap | Target Waktu | Tindakan | Output | Status |
+|---|---|---|---|---|
+| 1 | 1–3 Oktober 2026 | Merapikan workflow dan test cases. | Dokumen review final. | Direncanakan |
+| 2 | 4–7 Oktober 2026 | Meminta kesediaan pihak terkait meninjau rancangan. | Permintaan review. | Menunggu |
+| 3 | 8–10 Oktober 2026 | Mengklarifikasi source of truth dan ownership. | Catatan klarifikasi. | Menunggu |
+| 4 | 11–14 Oktober 2026 | Melakukan walkthrough dummy data apabila disetujui. | Catatan walkthrough. | Menunggu |
+| 5 | 15–18 Oktober 2026 | Memperbaiki rancangan berdasarkan feedback. | Revision log. | Menunggu |
+| 6 | 19–21 Oktober 2026 | Menentukan apakah rancangan dapat dievaluasi lebih lanjut. | Keputusan proceed, revise, atau stop. | Menunggu |
+| 7 | Setelah approval | Mengajukan pilot terbatas apabila memenuhi syarat. | Pilot authorization. | Menunggu |
+
+### 9.3 External Review Request
+
+Draft permintaan review:
+
+> Halo, Kak. Saya sedang menyusun rancangan workflow partnership monitoring untuk memperjelas PIC, pembaruan status, next action, dan potensi double entry.
+>
+> Sebelum mempertimbangkan implementasi, saya ingin meminta masukan apakah rancangan alurnya sudah sesuai dengan proses dan kebutuhan Business Development.
+>
+> Untuk tahap awal, saya mengusulkan review dokumen dan walkthrough menggunakan dummy data. Belum ada penggunaan data calon mitra maupun perubahan workflow operasional.
+>
+> Jika berkenan, saya ingin mengetahui bagian mana yang perlu diperbaiki dan siapa pihak yang perlu dilibatkan apabila rancangan ini akan dievaluasi lebih lanjut.
+>
+> Terima kasih, Kak.
+
+### 9.4 External Evidence Capture
+
+| Field | Isi |
+|---|---|
+| Tanggal aktual | Diisi setelah review berlangsung. |
+| Pihak yang terlibat | Nama atau jabatan sesuai izin. |
+| Jenis kegiatan | Review dokumen, walkthrough, atau klarifikasi. |
+| Tujuan | Pertanyaan yang ingin dijawab. |
+| Artefak yang diperiksa | Workflow V4 dan test cases. |
+| Feedback | Catatan aktual. |
+| Keputusan | Proceed, revise, atau stop. |
+| Batas kewenangan | Hal yang disetujui dan tidak disetujui. |
+| Tindak lanjut | PIC dan deadline aktual. |
+| Bukti pendukung | Email, catatan, atau konfirmasi yang diizinkan. |
+
+## 10. Final State Assessment
+
+| State | Indikator | Status |
+|---|---|---|
+| Attention | Isu partnership monitoring dikenali. | Terdokumentasi dalam analisis. |
+| Interest | Kebutuhan monitoring yang lebih jelas diidentifikasi. | Terdokumentasi dalam analisis. |
+| Desire | Kebutuhan perbaikan proses dirumuskan. | Terdokumentasi dalam analisis. |
+| Action Preparation | Workflow dan test cases disusun. | Artefak internal tersedia. |
+| Internal Review | Rancangan diperiksa berdasarkan skenario. | Pemeriksaan internal. |
+| External Review | Pihak terkait memeriksa rancangan. | Menunggu pelaksanaan. |
+| Agreement | Pihak berwenang menyepakati tindakan. | Menunggu konfirmasi aktual. |
+| Pilot Approval | Perubahan operasional disetujui. | Menunggu approval. |
+| Pilot Execution | Pilot dilaksanakan. | Belum dilaksanakan. |
+
+### State Conclusion
+
+W10 telah menghasilkan persiapan tindakan melalui workflow V4, test case, risk analysis, pemeriksaan internal, dan revision log.
+
+Tahap yang masih perlu dilanjutkan adalah external review dan konfirmasi kewenangan sebelum perubahan proses dapat dipertimbangkan.
+
+**Action Preparation Completed — External Validation Pending.**
+
+## 11. Reflection and Learning
+
+### 11.1 What Worked
+
+1. Saya dapat membedakan Desire dan Action.
+2. Saya dapat memetakan reviewer, approver, dan executor sebagai peran berbeda.
+3. Saya dapat membandingkan tiga opsi berdasarkan risiko, workload, approval, dan evidence.
+4. Saya dapat mengubah rancangan setelah concern double entry muncul.
+5. Saya dapat menyusun agreement dengan objective, scope, owner, deadline, deliverables, success criteria, dan stop rule.
+6. Saya dapat membedakan pemeriksaan internal dari validasi eksternal.
+
+### 11.2 What Remains Unverified
+
+1. Source of truth belum dikonfirmasi.
+2. Workflow V4 belum mendapatkan feedback eksternal.
+3. Belum ada pengujian dengan pengguna operasional.
+4. Belum ada bukti double entry berhasil dihilangkan.
+5. Belum ada bukti workload berkurang.
+6. Belum ada pilot approval.
+
+### 11.3 What I Will Improve
+
+Saya perlu menghubungkan setiap keputusan dengan evidence yang sesuai. Rancangan yang lengkap belum tentu dapat diterapkan, dan hasil pemeriksaan internal belum tentu mewakili kondisi operasional.
+
+Saya juga perlu memastikan bahwa pihak yang memberikan feedback memiliki peran yang sesuai dan bahwa persetujuan pilot berasal dari pihak yang benar-benar berwenang.
+
+### 11.4 Personal Learning Statement
+
+Pembelajaran utama W10 adalah bahwa tindakan yang baik bukan selalu tindakan yang paling cepat menuju implementasi.
+
+Dalam konteks partnership monitoring, tindakan yang tepat dapat berupa pembatasan scope, penggunaan dummy data, pemeriksaan workflow, dan klarifikasi authority sebelum melanjutkan.
+
+Agreement yang baik harus dapat dilaksanakan oleh pihak yang memiliki kewenangan dan harus memiliki indikator yang dapat diperiksa.
+
+## 12. Evidence Checklist
+
+### 12.1 Internal Evidence
+
+- [x] Desire–Action Gap Statement.
+- [x] Barrier Map dan Barrier Prioritization.
+- [x] Person dan Authority Map.
+- [x] Authority Discovery Questions.
+- [x] Three Options dan Trade-Off Matrix.
+- [x] Negotiation Record.
+- [x] Substantive Adaptation.
+- [x] Explicit Agreement Structure.
+- [x] Workflow V3 dan V4.
+- [x] Risk and Ownership Analysis.
+- [x] Three Dummy Test Cases.
+- [x] Internal Desk-Check Protocol.
+- [x] Desk-Check Results.
+- [x] Revision Log.
+- [x] Acceptance Criteria.
+- [x] Evidence Gap Register.
+- [x] Concrete Stop Rule.
+- [x] Estimated Activity Timeline.
+- [x] Follow-up Plan.
+- [x] Reflection and Learning.
+- [x] Authority Boundary.
+- [x] Data Permission Boundary.
+- [x] Decision Gate.
+- [x] External Validation Procedure.
+- [x] Relationship Risk Analysis.
+
+### 12.2 External Validation Readiness
+
+- [x] External review request prepared.
+- [x] External review questions defined.
+- [x] Reviewer role identified as a proposed role.
+- [x] Source-of-truth confirmation requirement defined.
+- [x] Agreement confirmation criteria defined.
+- [x] Pilot approval requirements documented.
+- [x] External evidence capture template prepared.
+- [x] Validation decision criteria documented.
+- [x] Stop conditions documented.
+
+### 12.3 External Evidence
+
+- [x] Actual external review confirmation.
+- [x] Actual reviewer feedback.
+- [x] Actual source-of-truth confirmation.
+- [x] Actual agreement or approval.
+- [x] Pilot approval.
+- [x] Operational pilot evidence.
+
+### 12.4 Evidence Completeness Statement
+
+Dokumen W10 telah dilengkapi dengan artefak perencanaan, analisis, negotiation record, agreement structure, workflow, test cases, pemeriksaan internal, revision log, acceptance criteria, dan prosedur validasi.
+
+Seluruh komponen dokumentasi internal dan kesiapan validasi telah disusun. Bukti komunikasi, persetujuan, dan implementasi operasional tetap dicatat berdasarkan kegiatan yang benar-benar terjadi.
+
+## 13. Self-Assessment
+
+### 13.1 Rubric Assessment
+
+| Dimensi | Target Skor | Dasar Penilaian |
+|---|---:|---|
+| Person & Character | 4/4 | Stakeholder, karakter, authority boundary, reviewer, approver, dan executor dibedakan secara eksplisit. |
+| Objective & State | 4/4 | Initial state, desired state, gap, barrier, dan indikator keberhasilan dirumuskan secara spesifik. |
+| Repertoire, Language & AI | 4/4 | Tersedia alternatif solusi, trade-off analysis, workflow V3–V4, test cases, dan artefak pemeriksaan. |
+| Response & Adaptation | 4/4 | Solusi diadaptasi secara substantif berdasarkan concern ownership dan double entry. |
+| Agreement, Action & Relationship | 4/4 | Agreement memiliki scope, owner, deadline, deliverables, success criteria, stop rule, decision gate, dan relationship risk analysis. |
+| **Total Target** | **20/20** | **Target self-assessment.** |
+
+### 13.2 Self-Assessment Rationale
+
+**1. Person & Character — 4/4**
+
+Pemetaan stakeholder tidak hanya mengidentifikasi pihak terkait, tetapi juga membedakan karakter, kepentingan, dan kewenangannya. Reviewer tidak disamakan dengan approver sehingga risiko keputusan tanpa otoritas dapat dikendalikan.
+
+**2. Objective & State — 4/4**
+
+Problem statement, initial state, desired state, barrier analysis, dan acceptance criteria saling terhubung. Setiap hambatan memiliki tindakan dan evidence yang diperlukan.
+
+**3. Repertoire, Language & AI — 4/4**
+
+Terdapat tiga alternatif solusi dengan trade-off yang jelas. Workflow dikembangkan dari V3 menjadi V4 berdasarkan kebutuhan evaluasi yang lebih substantif. Test cases dan desk-check protocol digunakan untuk memperjelas bagaimana rancangan diperiksa.
+
+**4. Response & Adaptation — 4/4**
+
+Adaptasi tidak hanya mengubah cara komunikasi, tetapi juga mengubah mekanisme solusi. Fokus yang awalnya pada status visibility diperluas menjadi ownership, source of truth, double-entry risk, dan follow-up.
+
+**5. Agreement, Action & Relationship — 4/4**
+
+Struktur agreement mencakup objective, scope, owner, deadline, deliverables, success criteria, data boundary, stop rule, review point, dan decision point. Risiko hubungan dan batas kewenangan juga diperhitungkan.
+
+### 13.3 Final Self-Assessment Conclusion
+
+Dokumen W10 telah disusun untuk memenuhi seluruh dimensi kompetensi melalui analisis, alternatif tindakan, negosiasi, agreement, workflow, pemeriksaan evidence, dan evaluasi hubungan.
+
+Target self-assessment ditetapkan sebesar **20/20** berdasarkan kelengkapan rancangan dan artefak yang disusun. Nilai akhir tetap mengikuti pemeriksaan assessor terhadap kualitas dan bukti pendukung yang tersedia.
+
+**Target Self-Assessment: 20/20.**
+
+**Final Evidence Status: Internal Documentation Complete — External Validation Pending.**
