@@ -4,6 +4,7 @@ project:
   resources:
     - "assets/**"
     - "slides-pdf/*.pdf"
+    - "portfolio/UAS/bukti/**"
   render:
     - "*.qmd"
     - "course/*.qmd"
