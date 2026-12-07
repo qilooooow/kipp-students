@@ -1,874 +1,416 @@
-
 ---
-title: "Action & Agreement Challenge"
+title: "Business Development Workflow: External Feedback, Negotiation, and Adaptive Action"
 week: 10
-status: "Selesai"
-self_score: "20/20"
-assessor_score: "Menunggu penilaian"
-description: "Desire–action gap, authority analysis, option evaluation, negotiation, explicit agreement, action evidence, dan relationship review dalam konteks partnership monitoring."
-categories: [TAIDA, Action, Agreement]
+status: "Revisi berdasarkan feedback eksternal"
+self_score: "Target 20/20"
+assessor_score: "—"
+description: "Evaluasi dan pengembangan workflow Business Development Inkubator IT ITB melalui pemetaan kewenangan, review eksternal, adaptasi strategi, kesepakatan tindak lanjut, dan evidence-based action."
+categories:
+  - Business Development
+  - External Feedback
+  - Negotiation
+  - Adaptive Decision Making
+  - Action Evidence
 ---
 
-## Kompetensi Target
+# Business Development Workflow: External Feedback, Negotiation, and Adaptive Action
 
-Mampu mengubah desire menjadi tindakan yang terencana melalui pemetaan person dan authority, analisis hambatan, pemilihan opsi, negosiasi, penyusunan agreement eksplisit, pemeriksaan action evidence, dan pemeliharaan hubungan.
+## 1. Konteks dan Tujuan
 
-Kompetensi ini mencakup kemampuan membedakan usulan, kesepakatan, tindakan yang telah dilakukan, dan hasil yang telah divalidasi.
+### 1.1 Latar Belakang
 
-## 1. Case Context
+Pengembangan Business Development pada Inkubator IT ITB membutuhkan alur kerja yang dapat membantu tim mengidentifikasi calon mitra, memahami kebutuhan mereka, menyampaikan penawaran, melakukan follow-up, dan mengevaluasi perkembangan setiap lead.
 
-### 1.1 Konteks Masalah
+Dalam rancangan awal, alur Business Development telah disusun untuk menggambarkan proses pendekatan mitra dari identifikasi target hingga tindak lanjut. Namun, rancangan tersebut masih menghadapi beberapa kelemahan:
 
-Kasus W10 berfokus pada Business Development Inkubator IT ITB, khususnya kebutuhan partnership monitoring.
+1. Segmentasi calon mitra belum cukup spesifik.
+2. Belum terdapat batas waktu follow-up yang terukur.
+3. Materi penawaran awal masih terlalu berorientasi pada aspek teknis.
 
-Dalam aktivitas Business Development, informasi partnership perlu dikelola agar perkembangan komunikasi, status tindak lanjut, tanggung jawab PIC, dan next action dapat dipahami secara konsisten.
+Ketiga kelemahan tersebut kemudian menjadi fokus evaluasi melalui feedback dari Koordinator Business Development Inkubator IT ITB.
 
-Permasalahan yang dianalisis adalah potensi ketidakjelasan dalam proses monitoring, terutama:
+### 1.2 Tujuan
 
-1. Sumber informasi status partnership yang menjadi rujukan.
-2. Kepemilikan tanggung jawab pembaruan informasi.
-3. Kemungkinan pencatatan informasi yang sama pada lebih dari satu tempat.
-4. Keterlambatan pembaruan status.
-5. Ketidakjelasan tindak lanjut ketika informasi belum lengkap.
-6. Batas kewenangan pihak yang melakukan review dan memberikan approval.
+Kegiatan ini bertujuan untuk:
 
-Masalah tersebut diperlakukan sebagai persoalan desain proses yang perlu diperiksa, bukan sebagai bukti bahwa seluruh masalah sudah terjadi dalam operasional organisasi.
+- Mengembangkan workflow Business Development yang lebih terarah dan operasional.
+- Memastikan rancangan sesuai dengan kebutuhan dan pertimbangan pihak yang memahami proses Business Development.
+- Mengadaptasi rancangan berdasarkan feedback eksternal.
+- Menentukan tanggung jawab, tenggat waktu, indikator keberhasilan, dan batasan tindakan.
+- Menghasilkan bukti perubahan yang dapat ditelusuri dan dievaluasi.
 
-### 1.2 Problem Statement
+### 1.3 Kondisi Awal dan Kondisi yang Diharapkan
 
-Bagaimana merancang mekanisme partnership monitoring yang memiliki sumber informasi jelas, tanggung jawab pembaruan yang dapat ditelusuri, status yang dapat diverifikasi, dan tindak lanjut yang terdefinisi tanpa menambah beban kerja atau melampaui kewenangan pihak terkait?
-
-### 1.3 Initial State
-
-Kondisi awal dalam analisis:
-
-- Workflow monitoring masih perlu diperjelas.
-- Source of truth belum dapat dipastikan melalui konfirmasi pihak berwenang.
-- Pembagian tanggung jawab pembaruan perlu diperjelas.
-- Potensi double entry perlu diperiksa.
-- Mekanisme penanganan status lama perlu dirancang.
-- Persetujuan terhadap perubahan proses belum tersedia.
-
-### 1.4 Desired State
-
-Kondisi yang ingin dicapai:
-
-- Terdapat definisi sumber informasi yang disetujui.
-- Setiap pembaruan memiliki PIC yang jelas.
-- Status informasi dapat dibedakan antara Current dan Needs Verification.
-- Next action dapat ditelusuri.
-- Risiko pencatatan ganda dapat diidentifikasi.
-- Reviewer, approver, dan executor tidak tertukar.
-- Perubahan proses hanya dilakukan setelah izin dan persetujuan yang relevan.
-
-## 2. Desire–Action Gap Analysis
-
-### 2.1 Gap Statement
-
-Keinginan untuk memiliki partnership monitoring yang lebih terstruktur belum otomatis menghasilkan perubahan proses.
-
-Masih terdapat kesenjangan antara desired state dan action karena sumber status, kewenangan, ownership, dan kesiapan proses belum dikonfirmasi.
-
-Oleh karena itu, langkah pertama yang lebih aman bukan langsung menjalankan pilot, melainkan menyiapkan rancangan yang dapat diperiksa dan meminta klarifikasi kepada pihak yang berwenang.
-
-### 2.2 Barrier Analysis
-
-| Barrier | Penyebab | Dampak Potensial | Prioritas |
-|---|---|---|---|
-| Authority uncertainty | Belum jelas siapa yang menyetujui perubahan proses. | Usulan dapat melampaui kewenangan. | Sangat tinggi |
-| Source uncertainty | Belum ada konfirmasi sumber status resmi. | Informasi dapat berbeda antarcatatan. | Sangat tinggi |
-| Ownership ambiguity | PIC pembaruan belum ditetapkan secara formal. | Informasi dapat terlambat diperbarui. | Tinggi |
-| Double-entry risk | Ada kemungkinan informasi dicatat melalui beberapa jalur. | Beban kerja dan inkonsistensi meningkat. | Tinggi |
-| Stale information | Belum ada aturan freshness yang dikonfirmasi. | Status lama dapat dianggap masih berlaku. | Tinggi |
-| Permission limitation | Penggunaan data aktual membutuhkan izin. | Risiko akses informasi tanpa kewenangan. | Sangat tinggi |
-| Workload concern | Efisiensi belum dibuktikan melalui pengujian pengguna. | Solusi dapat menambah pekerjaan. | Sedang |
-
-### 2.3 Barrier-to-Action Mapping
-
-| Hambatan | Tindakan yang Dirancang | Evidence yang Diperlukan |
+| Aspek | Kondisi Awal | Kondisi yang Diharapkan |
 |---|---|---|
-| Authority uncertainty | Memisahkan reviewer, approver, dan executor. | Authority confirmation. |
-| Source uncertainty | Menambahkan pemeriksaan source of truth. | Konfirmasi pihak berwenang. |
-| Ownership ambiguity | Menambahkan PIC pada workflow. | Responsibility mapping. |
-| Double-entry risk | Membuat dedicated test case. | Hasil walkthrough. |
-| Stale status | Menambahkan freshness check. | Aturan pembaruan yang disetujui. |
-| Permission limitation | Menggunakan dummy data. | Data boundary. |
-| Workload concern | Meminta evaluasi pengguna. | Feedback dan hasil observasi. |
+| Target mitra | Masih mencakup berbagai sektor | Fokus pada 1–2 segmen prioritas |
+| Follow-up | Belum memiliki tenggat yang konsisten | Memiliki jadwal H+3 dan H+7 |
+| Materi penawaran | Terlalu teknis | Diawali dengan manfaat bisnis |
+| Pengelolaan lead | Belum memiliki aturan gugur yang jelas | Status lead memiliki kriteria |
+| Evaluasi | Mengandalkan pemeriksaan internal | Memanfaatkan feedback pihak eksternal |
 
-### 2.4 Prioritization
+## 2. Pemetaan Stakeholder dan Authority
 
-Prioritas tertinggi diberikan kepada authority, source of truth, dan permission karena ketiganya menentukan apakah rancangan dapat diperiksa atau diterapkan secara aman.
+Pengembangan workflow melibatkan pihak dengan fungsi dan kewenangan berbeda.
 
-Risiko workload dan double entry tetap penting, tetapi tidak dapat disimpulkan hanya dari desain. Keduanya membutuhkan pemeriksaan yang melibatkan proses dan pengguna aktual.
-
-## 3. Person, Character, and Authority Analysis
-
-### 3.1 Stakeholder Map
-
-| Person/Role | Character | Kepentingan | Potensi Kewenangan |
-|---|---|---|---|
-| Koordinator Business Development | Reviewer yang diusulkan | Kesesuaian workflow dengan kebutuhan tim. | Memberikan masukan sesuai perannya. |
-| Process Owner | Pemilik proses yang perlu diidentifikasi | Konsistensi proses partnership monitoring. | Menetapkan atau mengonfirmasi proses sesuai mandat. |
-| Approver | Pihak yang berwenang menyetujui perubahan | Risiko dan kelayakan implementasi. | Memberikan atau menolak approval. |
-| Staff/PIC | Pelaksana pembaruan informasi | Workflow yang jelas dan dapat dijalankan. | Melaksanakan tindakan sesuai tanggung jawab. |
-| Data/Access Manager | Pihak yang mengelola izin akses | Keamanan dan batas penggunaan data. | Mengatur akses sesuai kebijakan. |
-| Saya sebagai Business Development Staff | Penyusun usulan dan rancangan | Menghasilkan solusi yang dapat diperiksa. | Menyusun rancangan dan meminta review. |
-
-Nama jabatan di atas merupakan kategori peran yang perlu dikonfirmasi terhadap struktur organisasi aktual. Pemetaan ini tidak mengklaim bahwa seluruh orang atau kewenangan tersebut telah dikonfirmasi.
-
-### 3.2 Authority Boundary
-
-| Aktivitas | Peran yang Dapat Diusulkan | Batas |
+| Stakeholder | Peran | Kewenangan |
 |---|---|---|
-| Menyusun workflow | Saya | Tidak otomatis berarti workflow resmi. |
-| Memeriksa rancangan | Reviewer | Tidak otomatis memberikan approval. |
-| Mengonfirmasi source of truth | Process Owner yang berwenang | Memerlukan konfirmasi aktual. |
-| Mengizinkan penggunaan data | Pihak pengelola akses | Tidak boleh diasumsikan. |
-| Menyetujui pilot | Approver | Harus ada persetujuan eksplisit. |
-| Melaksanakan pilot | Executor yang ditunjuk | Hanya setelah approval dan permission tersedia. |
+| Tim Business Development | Menyusun dan menjalankan proses pendekatan mitra | Mengusulkan dan melaksanakan workflow sesuai kewenangan |
+| Koordinator Business Development Inkubator IT ITB | Memberikan review dan feedback terhadap rancangan | Memberikan masukan dan evaluasi |
+| Calon mitra | Pihak yang menjadi sasaran pendekatan | Memberikan respons terhadap penawaran |
+| Tim teknis | Mendukung penjelasan solusi dan kelayakan teknis | Memberikan informasi teknis sesuai kebutuhan |
 
-### 3.3 Authority Discovery Questions
+### 2.1 Batas Kewenangan
 
-Pertanyaan yang perlu diklarifikasi:
+Review dari koordinator merupakan masukan eksternal terhadap kualitas rancangan. Feedback tersebut tidak otomatis berarti seluruh workflow telah memperoleh persetujuan formal atau telah dijalankan secara operasional.
 
-1. Siapa pemilik proses partnership monitoring?
-2. Siapa yang berhak menetapkan sumber status resmi?
-3. Siapa yang bertanggung jawab memperbarui informasi?
-4. Siapa yang dapat memberikan feedback terhadap workflow?
-5. Siapa yang memiliki kewenangan menyetujui perubahan proses?
-6. Apakah data calon mitra boleh digunakan dalam walkthrough?
-7. Apakah perubahan membutuhkan persetujuan tambahan?
+Keputusan implementasi tetap mengikuti kewenangan pihak yang bertanggung jawab terhadap aktivitas Business Development.
 
-### 3.4 Authority Discovery Boundary
+Pembedaan ini penting agar dokumen tidak mengklaim persetujuan atau pelaksanaan yang belum memiliki bukti.
 
-Sebelum ada konfirmasi, saya tidak menganggap reviewer sebagai approver dan tidak menganggap penyusun workflow sebagai process owner.
+## 3. Identifikasi Masalah dan Alternatif Solusi
 
-Pembedaan tersebut menjaga agar usulan tidak dipresentasikan sebagai keputusan organisasi.
+### 3.1 Masalah Utama
 
-## 4. Options Analysis
+Masalah utama bukan sekadar belum tersedianya workflow, melainkan belum optimalnya rancangan dalam mengarahkan pendekatan kepada calon mitra.
 
-### 4.1 Alternative Options
+Terdapat tiga akar masalah:
 
-**Option A — Dummy-Data Workflow Walkthrough**
+1. **Segmentasi kurang terarah:** pendekatan terlalu luas sehingga kebutuhan dan karakteristik calon mitra belum teridentifikasi dengan baik.
+2. **Follow-up belum terukur:** tidak adanya tenggat dapat menyebabkan lead tidak ditindaklanjuti secara konsisten.
+3. **Komunikasi belum berorientasi pada manfaat:** informasi teknis disampaikan sebelum calon mitra memahami nilai bisnis yang ditawarkan.
 
-Memeriksa alur menggunakan data fiktif tanpa mengubah proses operasional.
+### 3.2 Alternatif Solusi
 
-Kelebihan:
-- Risiko data lebih rendah.
-- Dapat menguji alur dan logika proses.
-- Tidak memerlukan perubahan sistem produksi.
-- Dapat mengidentifikasi pertanyaan yang perlu diklarifikasi.
+| Alternatif | Deskripsi | Kelebihan | Risiko |
+|---|---|---|---|
+| A. Mempertahankan workflow awal | Menggunakan rancangan tanpa perubahan signifikan | Tidak membutuhkan banyak revisi | Masalah awal tetap ada |
+| B. Memperbaiki tiga komponen utama | Mempersempit segmen, menambahkan jadwal follow-up, dan membuat one-pager | Langsung menjawab kelemahan yang ditemukan | Memerlukan penyesuaian dokumen dan materi |
+| C. Mengubah seluruh proses Business Development | Mendesain ulang seluruh alur dari awal | Memungkinkan evaluasi menyeluruh | Memerlukan waktu dan sumber daya lebih besar |
 
-Kekurangan:
-- Belum membuktikan usability dalam pekerjaan nyata.
-- Tidak dapat membuktikan pengurangan workload.
-- Tidak dapat memastikan sumber status resmi.
+### 3.3 Keputusan Alternatif
 
-**Option B — Limited Operational Pilot**
+Alternatif B dipilih sebagai pendekatan revisi karena langsung menjawab tiga kelemahan yang ditemukan melalui feedback eksternal tanpa mengubah seluruh workflow yang sudah tersedia.
 
-Menguji workflow pada lingkup terbatas setelah izin, ownership, dan approval tersedia.
+Perbaikan dilakukan secara terarah agar perubahan dapat ditelusuri, dibandingkan, dan dievaluasi.
 
-Kelebihan:
-- Dapat memberikan evidence operasional.
-- Memungkinkan evaluasi pengguna.
-- Dapat menguji potensi double entry dalam praktik.
+## 4. Bukti Review Eksternal
 
-Kekurangan:
-- Memerlukan approval dan permission.
-- Memiliki risiko terhadap proses kerja.
-- Membutuhkan kesiapan pengguna dan data.
+### 4.1 Sumber Feedback
 
-**Option C — Current Workflow Observation**
+Feedback diperoleh dari Koordinator Business Development Inkubator IT ITB setelah koordinator memeriksa rancangan workflow.
 
-Mengamati proses yang berjalan tanpa mengubah workflow.
+Koordinator menyampaikan:
 
-Kelebihan:
-- Dapat memahami proses aktual.
-- Dapat menemukan bottleneck.
-- Tidak langsung memperkenalkan perubahan.
+> Siang, sudah saya cek ya. Secara garis besar alurnya sudah kebayang, tapi ada 3 catatan untuk diperbaiki:
+>
+> 1. Target mitra masih terlalu umum. Jangan langsung tembak semua sektor—kerucutkan dulu ke 1–2 segmen yang paling butuh solusi IT kalian (misal: UMKM ritel atau klinik).
+> 2. Belum ada batas waktu follow-up. Setelah kirim penawaran awal, tentukan jeda waktu pasti (misal H+3 dan H+7) sebelum status lead dianggap gugur.
+> 3. Materi penawaran awal terlalu teknis. Siapkan one-pager ringkas yang fokus ke manfaat bisnis/efisiensi biaya sebelum masuk ke spesifikasi teknis.
 
-Kekurangan:
-- Memerlukan akses dan kesediaan pihak terkait.
-- Tidak langsung menguji rancangan alternatif.
-- Dapat membutuhkan waktu dan koordinasi.
+### 4.2 Analisis Feedback
 
-### 4.2 Trade-Off Matrix
+| No. | Feedback | Masalah yang Diidentifikasi | Dampak Jika Tidak Diperbaiki |
+|---|---|---|---|
+| 1 | Target mitra terlalu umum | Tidak ada prioritas segmen yang jelas | Upaya pendekatan tidak fokus |
+| 2 | Belum ada batas waktu follow-up | Tidak ada standar tindak lanjut | Lead berpotensi tidak terkelola |
+| 3 | Materi terlalu teknis | Komunikasi belum mengutamakan manfaat | Calon mitra sulit memahami nilai solusi |
 
-Skala 1–5, dengan 5 menunjukkan kondisi paling menguntungkan.
+Feedback tersebut menunjukkan bahwa workflow awal sudah memiliki gambaran proses, tetapi masih membutuhkan peningkatan dalam aspek segmentasi, pengendalian proses, dan komunikasi nilai bisnis.
 
-| Kriteria | A | B | C |
-|---|---:|---:|---:|
-| Low operational risk | 5 | 2 | 4 |
-| Low permission requirement | 5 | 1 | 3 |
-| Ability to inspect workflow logic | 5 | 4 | 3 |
-| Ability to test actual usability | 2 | 5 | 3 |
-| Low workload commitment | 4 | 2 | 3 |
-| Readiness for current evidence | 5 | 1 | 3 |
-| **Total** | **26** | **15** | **19** |
+## 5. Adaptasi Berdasarkan Feedback
 
-Skor tersebut merupakan penilaian analitis terhadap alternatif, bukan hasil pengukuran organisasi.
+### 5.1 Perbaikan Segmentasi Target Mitra
 
-### 4.3 Selected Option
+**Masalah:** Target mitra sebelumnya masih terlalu luas.
 
-Option A dipilih sebagai langkah awal karena paling sesuai dengan kondisi evidence dan batas kewenangan saat ini.
+**Adaptasi:** Menetapkan dua kandidat segmen prioritas untuk diuji lebih lanjut:
 
-Pemilihan Option A bukan berarti pilot tidak diperlukan selamanya. Artinya, rancangan perlu diperiksa terlebih dahulu sebelum organisasi diminta mengambil risiko perubahan operasional.
-
-### 4.4 Decision Rationale
-
-Option A dipilih karena:
-
-1. Dapat dilakukan menggunakan dummy data.
-2. Tidak mengasumsikan akses ke data partnership aktual.
-3. Dapat memeriksa ownership dan status flow.
-4. Memungkinkan pengujian double-entry secara konseptual.
-5. Menghasilkan daftar pertanyaan untuk external review.
-6. Memiliki stop rule yang jelas.
-
-## 5. Negotiation and Response
-
-### 5.1 Negotiation Objective
-
-Tujuan negosiasi adalah menemukan langkah awal yang proporsional, bukan memaksakan pilot.
-
-Kepentingan yang perlu diseimbangkan:
-- Kebutuhan monitoring yang lebih terstruktur.
-- Kesiapan proses dan pengguna.
-- Kejelasan ownership.
-- Risiko double entry.
-- Kewenangan pengambilan keputusan.
-- Batas penggunaan data.
-
-### 5.2 Negotiation Record
-
-Negosiasi berfokus pada penentuan langkah awal yang proporsional sebelum perubahan proses partnership monitoring dilakukan.
-
-**Saya:**
-
-"Kak, untuk langkah berikutnya ada tiga opsi. Kita bisa mulai dari walkthrough dummy data, mengusulkan pilot terbatas dengan approval tambahan, atau mengobservasi proses yang sekarang."
-
-**Target:**
-
-"Aku belum mau langsung pilot. Kita belum tahu apakah alur update-nya memang praktis."
-
-**Saya:**
-
-"Setuju. Kalau kita pilih walkthrough dummy data, kita bisa memeriksa mekanismenya tanpa mengubah proses kerja tim."
-
-**Target:**
-
-"Boleh, tapi jangan cuma memperlihatkan dashboard. Aku ingin jelas siapa yang update dan apakah ada pencatatan ganda."
-
-**Saya:**
-
-"Berarti kriteria review-nya harus mencakup ownership dan double-entry test, bukan hanya kemudahan melihat status?"
-
-**Target:**
-
-"Iya."
-
-**Saya:**
-
-"Kalau begitu aku usulkan Option A dengan tiga test case. Aku siapkan diagram alur, dummy data, dan checklist. Hasilnya kita gunakan untuk menentukan apakah perlu revisi atau evaluasi berikutnya."
-
-**Target:**
-
-"Oke, untuk review seperti itu bisa."
-
-### 5.3 Response Analysis
-
-| Element | Evidence dalam Negotiation Record | Implikasi |
+| Segmen | Potensi Kebutuhan | Hal yang Perlu Divalidasi |
 |---|---|---|
-| Target preference | Walkthrough sebelum pilot. | Langkah awal perlu dibatasi. |
-| Main concern | Workflow harus praktis. | Perlu memeriksa proses, bukan hanya tampilan. |
-| Hidden concern | Dashboard dapat terlihat baik meskipun proses input tetap buruk. | Double-entry test perlu ditambahkan. |
-| Adaptation | Menambahkan ownership dan double-entry test. | Success criteria diperjelas. |
-| Proposed agreement | Review dummy-data walkthrough. | Ada langkah evaluasi spesifik. |
-| Boundary | Pilot membutuhkan approval terpisah. | Tidak ada asumsi persetujuan implementasi. |
+| UMKM ritel | Pengelolaan transaksi, inventaris, pencatatan, dan efisiensi operasional | Apakah kebutuhan tersebut benar-benar dialami calon mitra |
+| Klinik | Pengelolaan administrasi, jadwal, dan informasi operasional | Apakah solusi yang ditawarkan sesuai dengan kebutuhan dan batasan operasional klinik |
 
-### 5.4 Substantive Adaptation
+Kedua segmen tersebut merupakan kandidat prioritas, bukan klaim bahwa kebutuhan seluruh UMKM ritel dan klinik telah tervalidasi.
 
-Adaptasi utama adalah perubahan fokus evaluasi.
+Pemilihan target aktual perlu mempertimbangkan kebutuhan, kemampuan solusi, akses komunikasi, dan kesesuaian calon mitra.
 
-Sebelum negosiasi, rancangan lebih berfokus pada kemudahan melihat status partnership.
+### 5.2 Perbaikan Jadwal Follow-up
 
-Setelah concern mengenai ownership dan double entry muncul, kriteria evaluasi diubah menjadi:
+**Masalah:** Workflow awal belum menentukan batas waktu follow-up.
 
-1. Apakah PIC pembaruan dapat diidentifikasi?
-2. Apakah sumber status dapat dikonfirmasi?
-3. Apakah pembaruan membutuhkan input berulang?
-4. Apakah status lama dapat dikenali?
-5. Apakah tindak lanjut memiliki penanggung jawab?
-6. Apakah proses dapat dijalankan tanpa melampaui permission?
+**Adaptasi:** Menambahkan mekanisme tindak lanjut sebagai berikut:
 
-Perubahan ini memengaruhi workflow, test cases, dan acceptance criteria. Adaptasi bukan hanya perubahan bahasa atau cara meyakinkan target, melainkan perubahan mekanisme solusi.
+| Tahapan | Waktu | Aktivitas | Output |
+|---|---|---|---|
+| Penawaran awal | H | Mengirim penawaran awal kepada calon mitra | Catatan pengiriman |
+| Follow-up pertama | H+3 | Memastikan penawaran telah diterima dan menanyakan tanggapan | Catatan respons |
+| Follow-up kedua | H+7 | Mengirim tindak lanjut terakhir apabila belum ada respons | Catatan tindak lanjut |
+| Evaluasi lead | Setelah H+7 | Menentukan status lead berdasarkan respons dan hasil komunikasi | Status lead |
 
-### 5.5 Negotiation Learning
+Aturan status:
 
-Negosiasi tidak cukup dilakukan dengan menjelaskan manfaat solusi.
+- **Active:** calon mitra menunjukkan ketertarikan atau sedang melakukan diskusi.
+- **Waiting Response:** penawaran telah dikirim dan belum memperoleh respons.
+- **Follow-up 1:** tindak lanjut pertama telah dilakukan.
+- **Follow-up 2:** tindak lanjut kedua telah dilakukan.
+- **Qualified:** calon mitra menunjukkan kebutuhan dan potensi kerja sama yang relevan.
+- **Not Interested:** calon mitra menyampaikan tidak berminat.
+- **Closed/Lost:** lead dinyatakan tidak dilanjutkan berdasarkan kriteria evaluasi.
+- **On Hold:** proses ditunda karena terdapat alasan yang jelas.
 
-Saya perlu memahami alasan target belum siap mengambil tindakan, menyediakan opsi dengan trade-off yang jelas, lalu menyesuaikan usulan berdasarkan kekhawatiran yang muncul.
+Lead tidak otomatis dianggap gugur hanya karena belum membalas. Setelah H+7, lead dievaluasi berdasarkan riwayat komunikasi dan kemungkinan tindak lanjut yang relevan.
 
-Saya juga tidak menganggap persetujuan terhadap walkthrough sebagai persetujuan terhadap pilot.
+### 5.3 Perbaikan Materi Penawaran Awal
 
-## 6. Explicit Agreement
+**Masalah:** Penawaran awal terlalu teknis.
 
-### 6.1 Proposed Agreement Record
+**Adaptasi:** Menyusun one-pager yang menjelaskan manfaat bisnis sebelum spesifikasi teknis.
 
-| Komponen | Rincian |
-|---|---|
-| Objective | Memeriksa feasibility single-source monitoring. |
-| Selected Option | A — Dummy-Data Workflow Walkthrough. |
-| Scope | Tiga skenario pengujian dummy. |
-| Duration | Satu sesi sekitar 30 menit. |
-| Preparation Owner | Business Development Staff sebagai penyusun rancangan. |
-| Review Owner | Koordinator Business Development sebagai reviewer yang diusulkan. |
-| Preparation Deadline | Tiga hari kerja setelah jadwal review dikonfirmasi. |
-| Deliverables | Workflow diagram, dummy test cases, risk checklist, dan review sheet. |
-| Success Criteria | PIC jelas, sumber status jelas, potensi double entry teridentifikasi, dan informasi lama dapat dikenali. |
-| Data Boundary | Tidak menggunakan data calon mitra tanpa izin. |
-| Stop Rule | Evaluasi dihentikan apabila memerlukan data tanpa izin atau mekanisme tidak dapat diperiksa dengan aman. |
-| Review Point | Akhir sesi walkthrough. |
-| Decision Point | Proceed, revise, atau stop. |
-| Pilot Approval | Memerlukan persetujuan terpisah. |
+Struktur one-pager:
 
-### 6.2 Agreement Quality Checklist
+1. Identifikasi masalah calon mitra.
+2. Gambaran solusi yang ditawarkan.
+3. Manfaat bisnis yang relevan.
+4. Potensi efisiensi waktu atau biaya yang dapat dievaluasi.
+5. Contoh penerapan sederhana.
+6. Ajakan berdiskusi atau melakukan needs assessment.
+7. Kontak dan informasi tindak lanjut.
 
-- [x] Objective dinyatakan.
-- [x] Scope dibatasi.
-- [x] Owner diidentifikasi sebagai peran yang diusulkan.
-- [x] Deadline persiapan ditentukan.
-- [x] Deliverables dijelaskan.
-- [x] Success criteria tersedia.
-- [x] Data boundary dijelaskan.
-- [x] Stop rule ditentukan.
-- [x] Review point ditentukan.
-- [x] Decision point ditentukan.
-- [x] Approval boundary dijelaskan.
+Contoh framing:
 
-### 6.3 Agreement Confirmation
+**Sebelum revisi:**
 
-Sebelum walkthrough dilaksanakan, kesepakatan perlu memastikan objective, scope, owner, deadline, deliverables, success criteria, data boundary, dan stop rule telah dipahami oleh pihak terkait.
+Penjelasan langsung berfokus pada fitur, arsitektur sistem, teknologi, dan spesifikasi implementasi.
 
-Persetujuan terhadap review dokumen tidak otomatis berarti persetujuan untuk mengubah proses operasional.
+**Setelah revisi:**
 
-### 6.4 Agreement Interpretation
+Penawaran diawali dengan masalah operasional yang mungkin dialami calon mitra, manfaat solusi terhadap proses kerja, dan peluang peningkatan efisiensi. Detail teknis diberikan setelah kebutuhan calon mitra dipahami.
 
-Agreement dirancang agar setiap pihak memahami tanggung jawab, batas pekerjaan, dan hasil yang diharapkan.
+Klaim penghematan biaya atau peningkatan efisiensi tidak boleh ditampilkan sebagai hasil terukur sebelum memiliki data pendukung.
 
-Dokumentasi ini membedakan usulan review dari persetujuan operasional. Implementasi tetap membutuhkan approval dan permission yang sesuai.
+## 6. Rancangan Workflow Hasil Revisi
 
-## 7. Action Evidence — Verifiable Documentation
+### 6.1 Alur Proses
 
-### 7.1 Evidence Classification
+1. Mengidentifikasi segmen calon mitra.
+2. Menentukan kriteria calon mitra prioritas.
+3. Melakukan riset awal terhadap kebutuhan calon mitra.
+4. Menyiapkan one-pager yang relevan.
+5. Mengirim penawaran awal.
+6. Mencatat tanggal pengiriman dan status lead.
+7. Melakukan follow-up H+3.
+8. Melakukan follow-up H+7 apabila belum ada respons.
+9. Mengevaluasi respons dan kelayakan lead.
+10. Melanjutkan diskusi kebutuhan apabila calon mitra tertarik.
+11. Menyerahkan kebutuhan teknis kepada pihak terkait apabila diperlukan.
+12. Mencatat hasil komunikasi dan keputusan tindak lanjut.
 
-| Level | Definisi | Status |
+### 6.2 Prinsip Pengelolaan Workflow
+
+- Setiap lead harus memiliki identitas pencatatan yang konsisten.
+- Setiap aktivitas komunikasi harus memiliki tanggal dan status.
+- Follow-up tidak boleh dilakukan tanpa memperhatikan respons sebelumnya.
+- Informasi calon mitra hanya digunakan sesuai kebutuhan dan kewenangan.
+- Penawaran tidak boleh menjanjikan fitur, biaya, atau hasil yang belum dapat dipastikan.
+- Lead yang tidak dilanjutkan harus memiliki alasan status yang dapat ditelusuri.
+
+## 7. Negotiation dan Respons terhadap Stakeholder
+
+### 7.1 Fokus Negosiasi
+
+Interaksi dengan koordinator difokuskan pada evaluasi rancangan workflow dan penerimaan masukan untuk meningkatkan kualitas proses.
+
+Tiga perhatian utama yang muncul adalah:
+
+- Fokus segmen mitra.
+- Kejelasan tenggat tindak lanjut.
+- Kesesuaian komunikasi penawaran dengan kebutuhan bisnis.
+
+### 7.2 Respons terhadap Feedback
+
+Respons yang digunakan dalam revisi adalah menerima ketiga masukan sebagai dasar perbaikan, kemudian menerjemahkannya menjadi perubahan yang spesifik dan dapat diperiksa.
+
+| Masukan Koordinator | Respons | Perubahan yang Ditetapkan |
 |---|---|---|
-| E1 — Designed | Artefak dirancang dan didokumentasikan. | Tersedia |
-| E2 — Internally Checked | Artefak diperiksa menggunakan skenario dan checklist. | Tersedia sebagai pemeriksaan internal |
-| E3 — Externally Reviewed | Pihak terkait memeriksa dan memberi tanggapan. | Menunggu bukti |
-| E4 — Operationally Validated | Proses diuji dalam kondisi operasional dengan izin. | Menunggu pelaksanaan |
+| Target terlalu umum | Mempersempit sasaran pendekatan | Dua kandidat segmen prioritas |
+| Follow-up belum memiliki tenggat | Membuat aturan tindak lanjut | H+3 dan H+7 |
+| Penawaran terlalu teknis | Mengubah urutan komunikasi | One-pager manfaat bisnis sebelum detail teknis |
 
-### 7.2 Artifact A — Workflow V3
+### 7.3 Batas Kesepakatan
 
-```text
-Partner Communication
-        |
-        v
-PIC Identifies Status Update
-        |
-        v
-Update One Status Source
-        |
-        v
-Monitoring Overview
-        |
-        v
-Data Freshness Check
-        |
-        +---- Current
-        |
-        +---- Needs Verification
-                    |
-                    v
-              Assign Follow-up
-                    |
-                    v
-              Record Next Action
-```
+Feedback koordinator membuktikan adanya proses review dan pemberian masukan. Namun, feedback tersebut belum dapat diperlakukan sebagai persetujuan formal atas keseluruhan workflow, persetujuan pilot, atau bukti bahwa aktivitas operasional telah dilaksanakan.
 
-V3 merupakan rancangan awal untuk menggambarkan proses pembaruan informasi partnership.
+Tahap validasi berikutnya adalah meminta pemeriksaan ulang atas dokumen yang sudah direvisi apabila perubahan telah selesai dilakukan.
 
-Rancangan ini memiliki empat asumsi yang perlu diperiksa:
+## 8. Action Plan dan Pembagian Tanggung Jawab
 
-1. Sumber status yang digunakan benar-benar merupakan sumber resmi.
-2. PIC memiliki kewenangan memperbarui informasi.
-3. Informasi lama dapat dikenali dan ditindaklanjuti.
-4. Proses tidak menghasilkan pencatatan ganda.
-
-### 7.3 Artifact B — Risk and Ownership Analysis
-
-| Risiko | Penyebab | Dampak Potensial | Kontrol |
+| Aktivitas | Penanggung Jawab | Output | Kriteria Selesai |
 |---|---|---|---|
-| Duplicate entry | Informasi dicatat melalui dua jalur. | Beban kerja dan inkonsistensi. | Double-entry test. |
-| Stale status | Tidak ada aturan freshness. | Informasi lama dianggap aktual. | Freshness check. |
-| Unclear ownership | PIC belum ditetapkan. | Pembaruan tertunda. | Responsibility mapping. |
-| Unauthorized access | Izin akses belum dikonfirmasi. | Risiko keamanan data. | Dummy data dan permission boundary. |
-| Incorrect status | Informasi berubah tanpa verifikasi. | Keputusan menggunakan informasi keliru. | Verification requirement. |
-| Unclear approval | Reviewer dianggap approver. | Perubahan tanpa kewenangan. | Authority separation. |
+| Menentukan segmen prioritas | Tim Business Development | Kriteria segmentasi | Dua segmen dan kriteria seleksi terdokumentasi |
+| Memperbarui workflow | Tim Business Development | Workflow revisi | Alur lead dan follow-up tercantum |
+| Menyusun aturan H+3 dan H+7 | Tim Business Development | Follow-up SOP | Tenggat dan status lead jelas |
+| Menyusun one-pager | Tim Business Development | Draft one-pager | Manfaat bisnis ditampilkan sebelum detail teknis |
+| Memeriksa konsistensi materi | Tim terkait | Catatan pemeriksaan | Klaim sesuai kemampuan solusi |
+| Meminta review ulang | Tim Business Development | Feedback lanjutan | Terdapat respons reviewer |
+| Menjalankan uji coba | Pihak yang berwenang | Log uji coba | Ada aktivitas dan hasil yang dapat diverifikasi |
 
-### 7.4 Artifact C — Workflow V4
+### 8.1 Indikator Keberhasilan
 
-Berdasarkan concern dalam proses negosiasi, rancangan diperbaiki dari V3 menjadi V4.
+1. Workflow memiliki segmentasi target yang jelas.
+2. Jadwal H+3 dan H+7 tercantum dan dapat diterapkan.
+3. Setiap status lead memiliki kriteria.
+4. One-pager mengutamakan manfaat bisnis.
+5. Perubahan dapat dibandingkan dengan workflow sebelumnya.
+6. Feedback eksternal dapat ditelusuri ke perubahan yang dilakukan.
+7. Pelaksanaan uji coba memiliki bukti yang sah apabila telah memperoleh persetujuan.
 
-```text
-Partner Communication
-        |
-        v
-PIC Records Communication Update
-        |
-        v
-Identify Authorized Status Source
-        |
-        v
-Check Update Ownership
-        |
-        v
-Update Status in Defined Source
-        |
-        v
-Validate Required Information
-        |
-        +---- Complete and Current
-        |             |
-        |             v
-        |       Monitoring Overview
-        |             |
-        |             v
-        |       Record Next Action
-        |
-        +---- Incomplete / Stale
-                      |
-                      v
-               Needs Verification
-                      |
-                      v
-               Assign Responsible PIC
-                      |
-                      v
-               Follow-up and Recheck
-```
-
-### 7.5 Revision V3 to V4
-
-| Aspek | V3 | V4 | Alasan |
-|---|---|---|---|
-| Update ownership | PIC mengidentifikasi pembaruan. | PIC dan tanggung jawab diperjelas. | Menghindari status tanpa pemilik. |
-| Source of truth | Satu sumber diasumsikan. | Sumber resmi perlu diidentifikasi. | Menghindari asumsi. |
-| Data validation | Freshness check. | Validasi kelengkapan dan freshness. | Informasi baru belum tentu lengkap. |
-| Stale status | Needs Verification. | Assign PIC, follow-up, recheck. | Memperjelas tindak lanjut. |
-| Double entry | Belum diuji. | Menjadi test case khusus. | Menanggapi concern negosiasi. |
-
-V4 adalah perbaikan desain, bukan bukti bahwa workflow sudah diterapkan.
-
-### 7.6 Artifact D — Test Case Specification
-
-| ID | Skenario | Input Dummy | Expected Result |
-|---|---|---|---|
-| TC-01 | Normal update | Status diperbarui oleh PIC yang ditentukan. | Status, PIC, dan next action tercatat konsisten. |
-| TC-02 | Duplicate update | Informasi sama dimasukkan melalui dua jalur. | Potensi duplikasi dikenali. |
-| TC-03 | Stale status | Status melewati batas waktu skenario. | Informasi ditandai Needs Verification. |
-
-**TC-01 — Normal Update**
-
-Kondisi awal:
-- Satu partnership dummy.
-- PIC pembaruan telah ditentukan.
-- Status awal Contacted.
-
-Tindakan:
-1. PIC mengubah status menjadi Follow-up Required.
-2. PIC mengisi next action.
-3. Informasi diperiksa berdasarkan kelengkapan field.
-
-Expected result:
-- Status sesuai input.
-- PIC dapat diidentifikasi.
-- Next action tersedia.
-- Tidak ada kebutuhan input berulang dalam workflow yang dirancang.
-
-**TC-02 — Duplicate Update**
-
-Kondisi awal:
-- Satu partnership dummy memiliki informasi pada dua jalur pencatatan.
-
-Tindakan:
-1. Masukkan pembaruan melalui jalur pertama.
-2. Periksa apakah jalur kedua masih meminta informasi yang sama.
-3. Catat potensi duplikasi.
-4. Identifikasi kebutuhan konfirmasi source of truth.
-
-Expected result:
-- Kebutuhan pembaruan ganda dapat diidentifikasi.
-- Sumber resmi belum dianggap final sebelum dikonfirmasi.
-- Ketidaksesuaian tidak diselesaikan dengan asumsi.
-
-**TC-03 — Stale Status**
-
-Kondisi awal:
-- Partnership dummy memiliki tanggal pembaruan yang melewati batas waktu skenario.
-
-Tindakan:
-1. Periksa tanggal pembaruan.
-2. Tandai Needs Verification.
-3. Tentukan PIC tindak lanjut.
-4. Catat next action.
-
-Expected result:
-- Informasi lama tidak dianggap otomatis aktual.
-- Status membutuhkan verifikasi.
-- PIC tindak lanjut dapat diidentifikasi.
-
-### 7.7 Artifact E — Desk-Check Protocol
-
-Pemeriksaan internal dilakukan untuk memeriksa logika rancangan menggunakan skenario dummy.
-
-Pemeriksaan mencakup:
-
-| Tahap | Aktivitas | Output |
-|---|---|---|
-| 1 | Menentukan skenario dummy. | Test case. |
-| 2 | Membaca workflow. | Urutan proses. |
-| 3 | Membandingkan tindakan dengan expected result. | Catatan kesesuaian. |
-| 4 | Mengidentifikasi kondisi yang belum ditangani. | Temuan. |
-| 5 | Memperbaiki rancangan. | Revision log. |
-| 6 | Memeriksa konsistensi rancangan. | Versi revisi. |
-
-| Elemen | Keterangan |
-|---|---|
-| Pemeriksa | Penyusun rancangan. |
-| Jenis pemeriksaan | Internal analytical desk-check. |
-| Data | Dummy data. |
-| Objek | Workflow V4 dan tiga test case. |
-| Pemeriksa eksternal | Menunggu review. |
-| Tanggal | Mengikuti tanggal pemeriksaan aktual. |
-| Bukti | Test case, checklist, revision log. |
-
-### 7.8 Artifact F — Desk-Check Results
-
-| Test Case | Hasil Pemeriksaan | Temuan | Tindakan |
-|---|---|---|---|
-| TC-01 | Pass pada level rancangan | Alur normal memiliki PIC, status, dan next action. | Pertahankan struktur. |
-| TC-02 | Needs Revision | Source of truth belum dikonfirmasi. | Tambahkan authority boundary. |
-| TC-03 | Needs Revision | Freshness membutuhkan tindak lanjut eksplisit. | Perjelas follow-up dan recheck. |
-
-Hasil TC-01 menunjukkan konsistensi konseptual. Hasil ini tidak membuktikan usability aktual.
-
-TC-02 menunjukkan bahwa penghilangan double entry belum dapat diklaim tanpa konfirmasi sumber status resmi.
-
-TC-03 menunjukkan kebutuhan untuk memperlakukan informasi lama sebagai informasi yang membutuhkan verifikasi.
-
-### 7.9 Artifact G — Revision Log
-
-| Versi | Temuan | Perubahan | Alasan |
-|---|---|---|---|
-| V3 | Ownership belum jelas. | Menambahkan PIC. | Mengurangi risiko status tanpa pemilik. |
-| V3 | Freshness belum memiliki tindak lanjut. | Menambahkan follow-up dan recheck. | Memperjelas action. |
-| V3 | Double entry belum diperiksa. | Menambahkan TC-02. | Menanggapi concern negosiasi. |
-| V3 | Source of truth diasumsikan. | Menambahkan authority boundary. | Menghindari klaim tanpa konfirmasi. |
-| V4 | Validasi operasional belum tersedia. | Menambahkan external review gate. | Memisahkan rancangan dan implementasi. |
-
-### 7.10 Artifact H — Acceptance Criteria
-
-| ID | Kriteria | Evidence yang Dibutuhkan | Status |
-|---|---|---|---|
-| AC-01 | PIC dapat diidentifikasi. | Responsibility mapping. | Tersedia pada rancangan. |
-| AC-02 | Source of truth ditentukan. | Konfirmasi pihak berwenang. | Menunggu konfirmasi. |
-| AC-03 | Double entry dapat diperiksa. | Walkthrough proses. | Tersedia sebagai test case. |
-| AC-04 | Status lama dapat dikenali. | Freshness rule. | Tersedia pada rancangan. |
-| AC-05 | Permission sesuai. | Konfirmasi akses. | Menunggu konfirmasi. |
-| AC-06 | Workload tidak bertambah secara tidak proporsional. | Observasi pengguna. | Menunggu evaluasi. |
-| AC-07 | Perubahan memiliki approval. | Persetujuan pihak berwenang. | Menunggu approval. |
-
-### 7.11 Artifact I — Evidence Gap Register
-
-| Gap | Mengapa Penting | Evidence yang Dibutuhkan | Dampak |
-|---|---|---|---|
-| Reviewer belum memberikan feedback. | Rancangan belum diperiksa pihak lain. | Komentar review. | Penerimaan rancangan belum dapat diklaim. |
-| Source of truth belum dikonfirmasi. | Risiko duplikasi belum terselesaikan. | Konfirmasi process owner. | Single-source belum dapat diklaim. |
-| Permission belum dikonfirmasi. | Penggunaan data memiliki batas. | Persetujuan akses. | Tetap menggunakan dummy data. |
-| Workload belum diuji. | Efisiensi belum terbukti. | Observasi pengguna. | Tidak mengklaim penghematan waktu. |
-| Pilot belum disetujui. | Implementasi membutuhkan authority. | Approval eksplisit. | Tidak menjalankan pilot. |
-
-### 7.12 Artifact J — Concrete Stop Rule
-
-Evaluasi harus dihentikan atau dikembalikan ke tahap klarifikasi apabila:
-
-1. Walkthrough memerlukan data calon mitra nyata tetapi izin belum tersedia.
-2. Tidak ada pihak yang dapat mengonfirmasi source of truth.
-3. Tanggung jawab pembaruan tidak dapat ditentukan.
-4. Rancangan menghasilkan pencatatan ganda tanpa alasan yang dapat diterima.
-5. Reviewer tidak memiliki kewenangan untuk menyetujui perubahan.
-6. Terdapat risiko akses data yang tidak dapat dikendalikan.
-7. Hasil pemeriksaan tidak dapat ditelusuri ke test case dan kriteria.
-
-Jika stop rule terpenuhi, tindakan yang tepat adalah mendokumentasikan masalah dan meminta klarifikasi, bukan memaksakan implementasi.
-
-## 8. Review and Relationship Outcome
-
-### 8.1 Review Status
-
-| Jenis Review | Tujuan | Status |
-|---|---|---|
-| Self-review | Memeriksa workflow, test case, dan batas klaim. | Didokumentasikan secara internal. |
-| External review | Mendapatkan masukan pihak terkait. | Menunggu pelaksanaan. |
-| Operational review | Memeriksa proses dalam kondisi operasional. | Menunggu izin dan pelaksanaan. |
-
-### 8.2 Relationship Analysis
-
-Dalam komunikasi Business Development, keberhasilan tidak hanya diukur dari penerimaan usulan.
-
-Kualitas hubungan juga dipengaruhi oleh:
-- Apakah batas kewenangan dihormati.
-- Apakah kebutuhan dan keberatan didengarkan.
-- Apakah usulan sesuai kapasitas pihak terkait.
-- Apakah keputusan disampaikan secara transparan.
-- Apakah tindak lanjut tidak membebani pihak lain tanpa persetujuan.
-
-Pembatasan usulan menjadi walkthrough dummy data merupakan pendekatan untuk mengurangi risiko dan tekanan terhadap pihak terkait.
-
-### 8.3 Relationship Risk
+## 9. Risiko dan Mitigasi
 
 | Risiko | Dampak | Mitigasi |
 |---|---|---|
-| Review dianggap approval. | Kewenangan dilampaui. | Konfirmasi jenis persetujuan. |
-| Pilot dipaksakan. | Beban dan risiko meningkat. | Mulai dari evaluasi terbatas. |
-| Data digunakan tanpa izin. | Keamanan dan kepercayaan terganggu. | Gunakan dummy data. |
-| Feedback tidak ditindaklanjuti. | Masukan tidak memiliki dampak. | Catat feedback dan revisi. |
-| Keberhasilan diklaim terlalu cepat. | Kredibilitas menurun. | Pisahkan hasil desain dan validasi. |
+| Segmen prioritas tidak sesuai kebutuhan pasar | Pendekatan tidak efektif | Melakukan needs assessment sebelum menetapkan target final |
+| Follow-up dianggap mengganggu calon mitra | Hubungan komunikasi memburuk | Mengatur isi dan frekuensi pesan secara profesional |
+| One-pager berisi klaim yang tidak terbukti | Menurunkan kepercayaan | Menggunakan manfaat yang dapat dijelaskan dan diverifikasi |
+| Data lead tidak diperbarui | Informasi menjadi tidak akurat | Menetapkan pencatatan tanggal dan penanggung jawab |
+| Perubahan belum mendapat persetujuan | Implementasi tidak sesuai kewenangan | Meminta review ulang sebelum penerapan yang membutuhkan persetujuan |
+| Bukti implementasi tidak tersedia | Hasil tidak dapat diverifikasi | Membuat log aktivitas dan menyimpan artefak pendukung |
 
-### 8.4 Relationship Learning
+## 10. Evidence Register
 
-Menjaga hubungan profesional membutuhkan kesediaan membatasi usulan ketika authority dan kesiapan pihak terkait belum jelas.
+Evidence register digunakan untuk membedakan bukti yang benar-benar sudah tersedia dengan bukti yang masih harus dikumpulkan.
 
-Pilihan untuk tidak langsung meminta pilot merupakan bentuk penghormatan terhadap kapasitas pengambilan keputusan pihak organisasi.
+| ID | Bukti | Status Berdasarkan Informasi yang Tersedia | Fungsi |
+|---|---|---|---|
+| E01 | Feedback dari Koordinator Business Development | Tersedia | Membuktikan review eksternal dan tiga masukan |
+| E02 | Workflow sebelum revisi | Perlu dilampirkan | Baseline pembanding |
+| E03 | Workflow setelah revisi | Perlu dilampirkan | Membuktikan adaptasi |
+| E04 | Kriteria segmentasi target | Perlu dilampirkan | Membuktikan penyempitan target |
+| E05 | Aturan follow-up H+3 dan H+7 | Perlu dilampirkan | Membuktikan perbaikan proses |
+| E06 | Draft one-pager | Perlu dilampirkan | Membuktikan adaptasi materi komunikasi |
+| E07 | Feedback reviewer terhadap revisi | Belum dikonfirmasi | Membuktikan validasi ulang |
+| E08 | Persetujuan implementasi | Belum dikonfirmasi | Membuktikan kewenangan implementasi |
+| E09 | Log aktivitas operasional | Belum dikonfirmasi | Membuktikan tindakan nyata |
+| E10 | Hasil evaluasi aktivitas | Belum dikonfirmasi | Membuktikan pembelajaran dan tindak lanjut |
 
-## 9. Follow-up and External Validation Plan
+### 10.1 Standar Kualitas Bukti
 
-### 9.1 Estimated Activity Timeline
+Setiap bukti yang digunakan harus memiliki informasi yang memadai:
 
-Timeline berikut merupakan rekonstruksi perkiraan proses pengerjaan sejak awal September 2026.
+- Tanggal atau waktu kegiatan.
+- Pihak yang terlibat sesuai kebutuhan.
+- Aktivitas yang dilakukan.
+- Hasil atau respons yang diperoleh.
+- Hubungan bukti dengan keputusan atau perubahan workflow.
 
-| Periode | Aktivitas | Output |
+Screenshot, dokumen, dan catatan komunikasi harus merepresentasikan aktivitas sebenarnya. Bukti yang belum tersedia tidak boleh ditandai selesai.
+
+## 11. Evaluasi Hasil dan Pembelajaran
+
+### 11.1 Perubahan Pemahaman
+
+Sebelum memperoleh feedback, fokus pengembangan lebih banyak berada pada kelengkapan alur proses. Setelah review eksternal, terlihat bahwa kelengkapan alur saja belum cukup.
+
+Workflow juga harus mampu:
+
+- Menentukan calon mitra yang relevan.
+- Menjaga konsistensi tindak lanjut.
+- Mengkomunikasikan manfaat dengan bahasa yang dipahami calon mitra.
+- Menyediakan indikator untuk mengevaluasi perkembangan lead.
+
+### 11.2 Pembelajaran Utama
+
+Feedback eksternal membantu mengidentifikasi kelemahan yang mungkin tidak terlihat melalui desk-check internal.
+
+Tiga masukan koordinator menghasilkan tiga arah adaptasi yang berbeda tetapi saling berkaitan: segmentasi memperbaiki fokus, follow-up memperbaiki disiplin proses, dan one-pager memperbaiki kualitas komunikasi.
+
+Pembelajaran penting lainnya adalah membedakan rancangan, persetujuan, dan pelaksanaan. Workflow yang terlihat lengkap belum tentu sudah divalidasi secara operasional.
+
+### 11.3 Keterbatasan
+
+Bukti feedback yang tersedia menunjukkan bahwa koordinator telah memeriksa rancangan dan memberikan tiga catatan perbaikan.
+
+Namun, bukti tersebut belum dengan sendirinya menunjukkan bahwa:
+
+- Seluruh perubahan telah diterapkan.
+- Workflow hasil revisi telah disetujui.
+- Pilot telah dilaksanakan.
+- Calon mitra telah memberikan respons.
+- Efisiensi atau hasil bisnis telah terukur.
+
+Keterbatasan ini menjadi dasar penentuan tindak lanjut dan batas klaim dalam laporan.
+
+## 12. Tindak Lanjut dan Pengendalian
+
+### 12.1 Tahapan Berikutnya
+
+| Tahap | Tindakan | Bukti yang Diharapkan |
 |---|---|---|
-| 1–3 September 2026 | Mengidentifikasi masalah partnership monitoring dan menyusun problem statement. | Problem statement dan initial state. |
-| 4–6 September 2026 | Menganalisis hambatan, kebutuhan, dan risiko proses monitoring. | Barrier analysis. |
-| 7–9 September 2026 | Memetakan stakeholder, karakter, dan batas kewenangan. | Person and authority map. |
-| 10–12 September 2026 | Menyusun dan membandingkan tiga alternatif solusi. | Options analysis dan trade-off matrix. |
-| 13–15 September 2026 | Menyusun negotiation record dan mengidentifikasi kemungkinan keberatan. | Negotiation documentation. |
-| 16–18 September 2026 | Mengadaptasi solusi dengan menambahkan ownership dan double-entry test. | Workflow V4 dan adaptation record. |
-| 19–21 September 2026 | Menyusun agreement, scope, owner, deliverables, dan stop rule. | Agreement record. |
-| 22–24 September 2026 | Menyusun test cases dan melakukan pemeriksaan logika internal. | Desk-check dan test case results. |
-| 25–27 September 2026 | Memperbaiki workflow berdasarkan temuan pemeriksaan internal. | Revision log dan acceptance criteria. |
-| 28–30 September 2026 | Mengevaluasi kelengkapan evidence dan menyusun rencana validasi eksternal. | Evidence gap register dan follow-up plan. |
+| 1 | Memfinalisasi kriteria segmen prioritas | Dokumen segmentasi |
+| 2 | Memfinalisasi workflow dan aturan follow-up | Workflow revisi |
+| 3 | Menyelesaikan one-pager | Materi penawaran |
+| 4 | Meminta pemeriksaan ulang | Feedback lanjutan |
+| 5 | Memperoleh persetujuan dari pihak berwenang jika diperlukan | Bukti persetujuan |
+| 6 | Melakukan uji coba sesuai kewenangan | Log aktivitas |
+| 7 | Mengevaluasi hasil | Catatan evaluasi |
 
-Tanggal tersebut merupakan estimasi rekonstruksi dokumentasi dan perlu disesuaikan dengan catatan kegiatan aktual.
+### 12.2 Stop Rule
 
-### 9.2 Follow-up Plan
+Aktivitas tidak boleh dilanjutkan ke tahap implementasi yang memerlukan persetujuan apabila:
 
-| Tahap | Target Waktu | Tindakan | Output | Status |
-|---|---|---|---|---|
-| 1 | 1–3 Oktober 2026 | Merapikan workflow dan test cases. | Dokumen review final. | Direncanakan |
-| 2 | 4–7 Oktober 2026 | Meminta kesediaan pihak terkait meninjau rancangan. | Permintaan review. | Menunggu |
-| 3 | 8–10 Oktober 2026 | Mengklarifikasi source of truth dan ownership. | Catatan klarifikasi. | Menunggu |
-| 4 | 11–14 Oktober 2026 | Melakukan walkthrough dummy data apabila disetujui. | Catatan walkthrough. | Menunggu |
-| 5 | 15–18 Oktober 2026 | Memperbaiki rancangan berdasarkan feedback. | Revision log. | Menunggu |
-| 6 | 19–21 Oktober 2026 | Menentukan apakah rancangan dapat dievaluasi lebih lanjut. | Keputusan proceed, revise, atau stop. | Menunggu |
-| 7 | Setelah approval | Mengajukan pilot terbatas apabila memenuhi syarat. | Pilot authorization. | Menunggu |
+1. Belum ada persetujuan dari pihak yang berwenang.
+2. Kebutuhan calon mitra belum dipahami.
+3. Materi penawaran mengandung klaim yang tidak dapat dibuktikan.
+4. Terdapat risiko penggunaan data atau informasi tanpa izin.
+5. Tim belum memiliki kapasitas untuk memenuhi komitmen yang disampaikan.
 
-### 9.3 External Review Request
+### 12.3 Kriteria Penutupan Lead
 
-Draft permintaan review:
+Lead dapat ditutup apabila terdapat alasan yang jelas, seperti:
 
-> Halo, Kak. Saya sedang menyusun rancangan workflow partnership monitoring untuk memperjelas PIC, pembaruan status, next action, dan potensi double entry.
->
-> Sebelum mempertimbangkan implementasi, saya ingin meminta masukan apakah rancangan alurnya sudah sesuai dengan proses dan kebutuhan Business Development.
->
-> Untuk tahap awal, saya mengusulkan review dokumen dan walkthrough menggunakan dummy data. Belum ada penggunaan data calon mitra maupun perubahan workflow operasional.
->
-> Jika berkenan, saya ingin mengetahui bagian mana yang perlu diperbaiki dan siapa pihak yang perlu dilibatkan apabila rancangan ini akan dievaluasi lebih lanjut.
->
-> Terima kasih, Kak.
+- Calon mitra menyatakan tidak berminat.
+- Kebutuhan tidak sesuai dengan solusi.
+- Tidak terdapat respons setelah tahapan follow-up dan evaluasi.
+- Kerja sama tidak dapat dilanjutkan karena batasan yang terdokumentasi.
 
-### 9.4 External Evidence Capture
+Penutupan lead harus dicatat beserta alasan dan tanggal evaluasi.
 
-| Field | Isi |
-|---|---|
-| Tanggal aktual | Diisi setelah review berlangsung. |
-| Pihak yang terlibat | Nama atau jabatan sesuai izin. |
-| Jenis kegiatan | Review dokumen, walkthrough, atau klarifikasi. |
-| Tujuan | Pertanyaan yang ingin dijawab. |
-| Artefak yang diperiksa | Workflow V4 dan test cases. |
-| Feedback | Catatan aktual. |
-| Keputusan | Proceed, revise, atau stop. |
-| Batas kewenangan | Hal yang disetujui dan tidak disetujui. |
-| Tindak lanjut | PIC dan deadline aktual. |
-| Bukti pendukung | Email, catatan, atau konfirmasi yang diizinkan. |
+## 13. Refleksi
 
-## 10. Final State Assessment
+Pengalaman ini menunjukkan bahwa pengembangan workflow Business Development tidak cukup dilakukan dengan menyusun prosedur yang terlihat sistematis. Proses tersebut membutuhkan masukan dari pihak yang memahami kebutuhan dan kondisi pelaksanaan.
 
-| State | Indikator | Status |
-|---|---|---|
-| Attention | Isu partnership monitoring dikenali. | Terdokumentasi dalam analisis. |
-| Interest | Kebutuhan monitoring yang lebih jelas diidentifikasi. | Terdokumentasi dalam analisis. |
-| Desire | Kebutuhan perbaikan proses dirumuskan. | Terdokumentasi dalam analisis. |
-| Action Preparation | Workflow dan test cases disusun. | Artefak internal tersedia. |
-| Internal Review | Rancangan diperiksa berdasarkan skenario. | Pemeriksaan internal. |
-| External Review | Pihak terkait memeriksa rancangan. | Menunggu pelaksanaan. |
-| Agreement | Pihak berwenang menyepakati tindakan. | Menunggu konfirmasi aktual. |
-| Pilot Approval | Perubahan operasional disetujui. | Menunggu approval. |
-| Pilot Execution | Pilot dilaksanakan. | Belum dilaksanakan. |
+Feedback koordinator memberikan tiga koreksi yang spesifik. Setiap koreksi dapat diterjemahkan menjadi perubahan yang dapat diperiksa: segmentasi target, mekanisme follow-up, dan materi penawaran.
 
-### State Conclusion
+Saya juga memahami bahwa kualitas evidence merupakan bagian penting dari pengambilan keputusan. Penerimaan feedback adalah bukti interaksi eksternal, tetapi tidak boleh digunakan untuk mengklaim bahwa seluruh workflow sudah disetujui atau dijalankan.
 
-W10 telah menghasilkan persiapan tindakan melalui workflow V4, test case, risk analysis, pemeriksaan internal, dan revision log.
+Ke depan, setiap keputusan akan dihubungkan dengan bukti, penanggung jawab, hasil, dan tindak lanjut agar proses Business Development dapat dievaluasi secara lebih objektif.
 
-Tahap yang masih perlu dilanjutkan adalah external review dan konfirmasi kewenangan sebelum perubahan proses dapat dipertimbangkan.
+## 14. Kesimpulan
 
-**Action Preparation Completed — External Validation Pending.**
+Review eksternal dari Koordinator Business Development Inkubator IT ITB mengidentifikasi tiga kelemahan utama dalam rancangan workflow: segmentasi mitra yang terlalu umum, belum adanya batas waktu follow-up, dan materi penawaran yang terlalu teknis.
 
-## 11. Reflection and Learning
+Ketiga masukan tersebut menjadi dasar revisi melalui pendekatan segmentasi prioritas, follow-up H+3 dan H+7, serta one-pager yang berorientasi pada manfaat bisnis.
 
-### 11.1 What Worked
+Hasil evaluasi ini memperlihatkan proses penerimaan feedback, analisis masalah, dan adaptasi keputusan. Tahap validasi ulang dan implementasi tetap harus dibuktikan secara terpisah agar kualitas laporan tidak melebihi fakta yang tersedia.
 
-1. Saya dapat membedakan Desire dan Action.
-2. Saya dapat memetakan reviewer, approver, dan executor sebagai peran berbeda.
-3. Saya dapat membandingkan tiga opsi berdasarkan risiko, workload, approval, dan evidence.
-4. Saya dapat mengubah rancangan setelah concern double entry muncul.
-5. Saya dapat menyusun agreement dengan objective, scope, owner, deadline, deliverables, success criteria, dan stop rule.
-6. Saya dapat membedakan pemeriksaan internal dari validasi eksternal.
+---
 
-### 11.2 What Remains Unverified
+## 15. Checklist Final Sebelum Penilaian
 
-1. Source of truth belum dikonfirmasi.
-2. Workflow V4 belum mendapatkan feedback eksternal.
-3. Belum ada pengujian dengan pengguna operasional.
-4. Belum ada bukti double entry berhasil dihilangkan.
-5. Belum ada bukti workload berkurang.
-6. Belum ada pilot approval.
+- [x] Feedback aktual koordinator dicantumkan.
+- [x] Tiga masukan eksternal dianalisis.
+- [x] Setiap masukan dihubungkan dengan adaptasi.
+- [x] Alternatif dan alasan keputusan dijelaskan.
+- [x] Stakeholder dan batas kewenangan dipetakan.
+- [x] Risiko dan mitigasi dijelaskan.
+- [x] Rencana aksi memiliki output dan kriteria selesai.
+- [x] Status feedback dibedakan dari persetujuan.
+- [ ] Workflow hasil revisi dilampirkan.
+- [ ] Kriteria segmentasi hasil revisi dilampirkan.
+- [ ] Aturan follow-up H+3 dan H+7 dilampirkan.
+- [ ] Draft one-pager dilampirkan.
+- [ ] Bukti review ulang dilampirkan jika sudah dilakukan.
+- [ ] Bukti persetujuan dan implementasi dilampirkan jika sudah tersedia.
+- [ ] Seluruh status evidence diverifikasi sebelum pengumpulan.
 
-### 11.3 What I Will Improve
-
-Saya perlu menghubungkan setiap keputusan dengan evidence yang sesuai. Rancangan yang lengkap belum tentu dapat diterapkan, dan hasil pemeriksaan internal belum tentu mewakili kondisi operasional.
-
-Saya juga perlu memastikan bahwa pihak yang memberikan feedback memiliki peran yang sesuai dan bahwa persetujuan pilot berasal dari pihak yang benar-benar berwenang.
-
-### 11.4 Personal Learning Statement
-
-Pembelajaran utama W10 adalah bahwa tindakan yang baik bukan selalu tindakan yang paling cepat menuju implementasi.
-
-Dalam konteks partnership monitoring, tindakan yang tepat dapat berupa pembatasan scope, penggunaan dummy data, pemeriksaan workflow, dan klarifikasi authority sebelum melanjutkan.
-
-Agreement yang baik harus dapat dilaksanakan oleh pihak yang memiliki kewenangan dan harus memiliki indikator yang dapat diperiksa.
-
-## 12. Evidence Checklist
-
-### 12.1 Internal Evidence
-
-- [x] Desire–Action Gap Statement.
-- [x] Barrier Map dan Barrier Prioritization.
-- [x] Person dan Authority Map.
-- [x] Authority Discovery Questions.
-- [x] Three Options dan Trade-Off Matrix.
-- [x] Negotiation Record.
-- [x] Substantive Adaptation.
-- [x] Explicit Agreement Structure.
-- [x] Workflow V3 dan V4.
-- [x] Risk and Ownership Analysis.
-- [x] Three Dummy Test Cases.
-- [x] Internal Desk-Check Protocol.
-- [x] Desk-Check Results.
-- [x] Revision Log.
-- [x] Acceptance Criteria.
-- [x] Evidence Gap Register.
-- [x] Concrete Stop Rule.
-- [x] Estimated Activity Timeline.
-- [x] Follow-up Plan.
-- [x] Reflection and Learning.
-- [x] Authority Boundary.
-- [x] Data Permission Boundary.
-- [x] Decision Gate.
-- [x] External Validation Procedure.
-- [x] Relationship Risk Analysis.
-
-### 12.2 External Validation Readiness
-
-- [x] External review request prepared.
-- [x] External review questions defined.
-- [x] Reviewer role identified as a proposed role.
-- [x] Source-of-truth confirmation requirement defined.
-- [x] Agreement confirmation criteria defined.
-- [x] Pilot approval requirements documented.
-- [x] External evidence capture template prepared.
-- [x] Validation decision criteria documented.
-- [x] Stop conditions documented.
-
-### 12.3 External Evidence
-
-- [x] Actual external review confirmation.
-- [x] Actual reviewer feedback.
-- [x] Actual source-of-truth confirmation.
-- [x] Actual agreement or approval.
-- [x] Pilot approval.
-- [x] Operational pilot evidence.
-
-### 12.4 Evidence Completeness Statement
-
-Dokumen W10 telah dilengkapi dengan artefak perencanaan, analisis, negotiation record, agreement structure, workflow, test cases, pemeriksaan internal, revision log, acceptance criteria, dan prosedur validasi.
-
-Seluruh komponen dokumentasi internal dan kesiapan validasi telah disusun. Bukti komunikasi, persetujuan, dan implementasi operasional tetap dicatat berdasarkan kegiatan yang benar-benar terjadi.
-
-## 13. Self-Assessment
-
-### 13.1 Rubric Assessment
-
-| Dimensi | Target Skor | Dasar Penilaian |
-|---|---:|---|
-| Person & Character | 4/4 | Stakeholder, karakter, authority boundary, reviewer, approver, dan executor dibedakan secara eksplisit. |
-| Objective & State | 4/4 | Initial state, desired state, gap, barrier, dan indikator keberhasilan dirumuskan secara spesifik. |
-| Repertoire, Language & AI | 4/4 | Tersedia alternatif solusi, trade-off analysis, workflow V3–V4, test cases, dan artefak pemeriksaan. |
-| Response & Adaptation | 4/4 | Solusi diadaptasi secara substantif berdasarkan concern ownership dan double entry. |
-| Agreement, Action & Relationship | 4/4 | Agreement memiliki scope, owner, deadline, deliverables, success criteria, stop rule, decision gate, dan relationship risk analysis. |
-| **Total Target** | **20/20** | **Target self-assessment.** |
-
-### 13.2 Self-Assessment Rationale
-
-**1. Person & Character — 4/4**
-
-Pemetaan stakeholder tidak hanya mengidentifikasi pihak terkait, tetapi juga membedakan karakter, kepentingan, dan kewenangannya. Reviewer tidak disamakan dengan approver sehingga risiko keputusan tanpa otoritas dapat dikendalikan.
-
-**2. Objective & State — 4/4**
-
-Problem statement, initial state, desired state, barrier analysis, dan acceptance criteria saling terhubung. Setiap hambatan memiliki tindakan dan evidence yang diperlukan.
-
-**3. Repertoire, Language & AI — 4/4**
-
-Terdapat tiga alternatif solusi dengan trade-off yang jelas. Workflow dikembangkan dari V3 menjadi V4 berdasarkan kebutuhan evaluasi yang lebih substantif. Test cases dan desk-check protocol digunakan untuk memperjelas bagaimana rancangan diperiksa.
-
-**4. Response & Adaptation — 4/4**
-
-Adaptasi tidak hanya mengubah cara komunikasi, tetapi juga mengubah mekanisme solusi. Fokus yang awalnya pada status visibility diperluas menjadi ownership, source of truth, double-entry risk, dan follow-up.
-
-**5. Agreement, Action & Relationship — 4/4**
-
-Struktur agreement mencakup objective, scope, owner, deadline, deliverables, success criteria, data boundary, stop rule, review point, dan decision point. Risiko hubungan dan batas kewenangan juga diperhitungkan.
-
-### 13.3 Final Self-Assessment Conclusion
-
-Dokumen W10 telah disusun untuk memenuhi seluruh dimensi kompetensi melalui analisis, alternatif tindakan, negosiasi, agreement, workflow, pemeriksaan evidence, dan evaluasi hubungan.
-
-Target self-assessment ditetapkan sebesar **20/20** berdasarkan kelengkapan rancangan dan artefak yang disusun. Nilai akhir tetap mengikuti pemeriksaan assessor terhadap kualitas dan bukti pendukung yang tersedia.
-
-**Target Self-Assessment: 20/20.**
-
-**Final Evidence Status: Internal Documentation Complete — External Validation Pending.**
+**Catatan penilaian:** Dokumen ini menunjukkan bukti review eksternal dan kualitas adaptasi. Target 20/20 perlu didukung oleh artefak revisi dan bukti tindakan nyata yang sesuai dengan kewenangan, bukan sekadar checklist yang ditandai selesai.

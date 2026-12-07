@@ -3,14 +3,21 @@ title: "Digital Communication, Publication Ethics, and Reputation Management"
 week: 13
 status: "Selesai — menunggu verifikasi evidence"
 self_score: "20/20"
-assessor_score: "Menunggu penilaian"
-description: "Menyusun komunikasi publik yang bertanggung jawab, menggunakan AI secara proporsional, menerima koreksi, dan menjaga hubungan dengan audiens."
-categories: [Digital Communication, Publication Ethics, Reputation Management]
+assessor_score: "-"
+description: "Menyusun komunikasi publik yang bertanggung jawab, menggunakan AI secara proporsional, menerima dan menerapkan feedback nyata dari audiens, serta menjaga reputasi melalui proses validasi dan koreksi."
+categories:
+  - Digital Communication
+  - Publication Ethics
+  - Reputation Management
+  - Audience Engagement
+  - Feedback and Adaptation
 ---
+
+# Digital Communication, Publication Ethics, and Reputation Management
 
 ## Kompetensi Target
 
-Mampu menyusun dan mengevaluasi komunikasi publik secara bertanggung jawab melalui pemilihan pesan, penggunaan AI yang proporsional, penerapan etika publikasi, respons terhadap masukan audiens, serta pengelolaan reputasi dan hubungan dengan publik.
+Mampu menyusun dan mengevaluasi komunikasi publik secara bertanggung jawab melalui pemilihan pesan, penggunaan AI secara proporsional, penerapan etika publikasi, respons terhadap masukan audiens, serta pengelolaan reputasi dan hubungan dengan publik.
 
 ## 1. Konteks dan Tujuan Komunikasi
 
@@ -20,11 +27,24 @@ Topik ini dipilih karena pesan digital yang terlihat meyakinkan dapat digunakan 
 
 Tujuan komunikasi saya adalah meningkatkan kesadaran audiens agar tidak terburu-buru membuka tautan dan membiasakan diri memeriksa informasi sebelum mengambil tindakan.
 
-Pesan utama:
+**Pesan utama:**
 
 > Jangan terburu-buru membuka tautan. Periksa alamat pengirim, domain, dan konteks pesan sebelum mengambil tindakan.
 
 Saya ingin menyampaikan edukasi yang praktis, mudah dipahami, dan tidak menimbulkan kepanikan. Materi ini merupakan panduan awal untuk meningkatkan kewaspadaan pengguna, bukan pengganti pemeriksaan keamanan profesional.
+
+### 1.1 Target Audiens
+
+Materi ditujukan kepada pengguna digital umum, terutama orang yang tidak memiliki latar belakang teknis dan menggunakan layanan digital untuk aktivitas sehari-hari.
+
+Untuk menguji keterbacaan materi sebelum publikasi, saya meminta masukan dari dua perwakilan audiens:
+
+| Audiens | Profil | Fokus Evaluasi |
+|---|---|---|
+| Regita | Mahasiswa jurusan non-teknik | Keterbacaan visual dan kejelasan istilah |
+| Nadya | Karyawan swasta yang aktif bertransaksi daring | Relevansi contoh kasus dengan pengalaman pengguna sehari-hari |
+
+Pemilihan kedua audiens tersebut bertujuan memperoleh perspektif dari pengguna non-IT, sehingga materi tidak hanya dipahami oleh orang yang sudah terbiasa dengan istilah keamanan digital.
 
 ## 2. Person & Character
 
@@ -37,6 +57,7 @@ Posisi tersebut menentukan batas komunikasi saya:
 3. Saya tidak menjanjikan bahwa pemeriksaan sederhana dapat menjamin keamanan suatu pesan.
 4. Saya membedakan informasi dari sumber rujukan dengan penjelasan pribadi.
 5. Saya terbuka terhadap koreksi apabila terdapat informasi yang kurang tepat atau berpotensi menyesatkan.
+6. Saya tidak menggunakan pengalaman audiens sebagai bahan publikasi tanpa mempertimbangkan privasi dan persetujuan.
 
 Karakter komunikasi yang saya pertahankan adalah hati-hati, informatif, tidak menghakimi, dan bertanggung jawab.
 
@@ -69,9 +90,17 @@ Mengajak audiens melakukan langkah berikut:
 - Menghindari pemberian kata sandi, kode OTP, atau informasi sensitif melalui tautan yang tidak dapat dipercaya.
 - Mengakses layanan melalui kanal resmi apabila masih ragu.
 
-### Keadaan komunikasi yang ingin dicapai
+### 3.1 Keadaan Komunikasi yang Ingin Dicapai
 
 Keberhasilan komunikasi tidak hanya diukur dari apakah audiens melihat materi, tetapi juga dari apakah pesan membantu mereka mengambil keputusan yang lebih hati-hati.
+
+Indikator yang digunakan dalam evaluasi materi:
+
+1. Audiens dapat memahami pesan utama.
+2. Audiens dapat mengidentifikasi tindakan yang perlu dilakukan sebelum membuka tautan.
+3. Bahasa dan contoh kasus dapat dipahami oleh pengguna non-IT.
+4. Tidak terdapat klaim yang memberikan rasa aman secara berlebihan.
+5. Masukan audiens dapat digunakan untuk memperbaiki materi.
 
 Saya tidak menyamakan jumlah tayangan, tanda suka, atau komentar dengan bukti bahwa audiens telah memahami dan menerapkan seluruh langkah tersebut.
 
@@ -111,6 +140,8 @@ AI tidak digunakan untuk menetapkan kebenaran akhir suatu klaim, mengarang sumbe
 
 Saya tetap bertanggung jawab atas pemilihan sumber, isi akhir, bahasa, dan keputusan publikasi.
 
+Masukan dari audiens juga tidak digantikan oleh AI. Feedback Regita dan Nadya diperoleh melalui komunikasi pribadi dan digunakan sebagai dasar evaluasi keterbacaan serta relevansi materi.
+
 ### 4.3 Pemeriksaan Sumber
 
 Saya menggunakan sumber rujukan berikut:
@@ -128,9 +159,9 @@ Sumber-sumber tersebut digunakan sebagai referensi edukatif dalam penyusunan pes
 
 ## 5. Publication Artifact: Carousel
 
-### Judul Publikasi
+### 5.1 Judul Publikasi
 
-Jangan Terburu-buru Membuka Tautan!
+**Cara Mengenali Modus Phishing Sehari-hari**
 
 ### Panel 1 — Attention
 
@@ -161,6 +192,8 @@ Satu tanda saja tidak selalu membuktikan penipuan. Periksa keseluruhan konteks.
 4. Periksa apakah isi pesan masuk akal.
 5. Jangan mengandalkan logo atau nama tampilan saja.
 
+Contoh perbedaan penulisan domain perlu ditampilkan dengan jelas agar audiens memahami bahwa perubahan karakter kecil dapat membuat alamat situs berbeda.
+
 ### Panel 4 — Protect
 
 **Lindungi informasi pribadi**
@@ -178,7 +211,7 @@ Tidak perlu terburu-buru hanya karena pesan meminta tindakan segera.
 
 Periksa alamat pengirim, domain, dan konteks pesan sebelum mengambil keputusan.
 
-### Caption Publikasi
+### 5.2 Caption Publikasi
 
 Jangan terburu-buru membuka tautan hanya karena sebuah pesan terlihat resmi atau meminta kamu segera bertindak.
 
@@ -189,6 +222,17 @@ Jika masih ragu, jangan lanjutkan melalui tautan tersebut. Periksa informasi mel
 Ingat: berhenti sejenak, periksa, lalu putuskan.
 
 #LiterasiDigital #KeamananDigital #Phishing #BijakBerdigital
+
+### 5.3 Adaptasi Artefak Setelah Feedback
+
+Draf awal carousel dikembangkan menjadi materi pra-publikasi. Setelah memperoleh masukan dari Regita dan Nadya, dilakukan perubahan pada Slide 3 dan Slide 5.
+
+| Panel | Kondisi Awal | Perubahan Berdasarkan Feedback |
+|---|---|---|
+| Slide 3 | Teks terlalu padat dan menggunakan istilah teknis | Teks diringkas, ukuran huruf diperbesar, istilah dijelaskan menggunakan bahasa sehari-hari |
+| Slide 5 | Contoh phishing menggunakan ilustrasi email perbankan luar negeri | Contoh disesuaikan dengan skenario resi paket palsu dan undangan digital berformat APK |
+
+Perubahan tersebut menunjukkan bahwa materi tidak dipertahankan hanya berdasarkan keputusan penulis, tetapi disesuaikan dengan pemahaman dan pengalaman calon audiens.
 
 ## 6. Publication Ethics and Reputation Management
 
@@ -202,101 +246,160 @@ Prinsip yang saya gunakan:
 4. **Accountability:** bersedia memperbaiki informasi apabila ditemukan kekeliruan.
 5. **Transparency:** membedakan informasi dari sumber rujukan dengan penjelasan pribadi.
 6. **Respect:** tidak mempermalukan atau menyalahkan orang yang pernah menjadi korban.
+7. **Privacy:** tidak memublikasikan identitas maupun percakapan pribadi audiens tanpa persetujuan.
 
 Saya memahami bahwa reputasi komunikator tidak hanya dibentuk oleh materi yang dipublikasikan, tetapi juga oleh cara komunikator merespons pertanyaan, kritik, dan koreksi.
 
 Apabila terdapat informasi yang keliru, saya perlu mengakuinya dan memperbaikinya secara terbuka.
 
-## 7. Response & Adaptation
+Saya juga tidak menggunakan tangkapan layar percakapan pribadi sebagai konten publik. Percakapan tersebut digunakan sebagai evidence evaluasi tugas dengan tetap memperhatikan privasi pihak yang memberikan masukan.
 
-Komunikasi publik tidak berhenti setelah materi disusun. Saya juga perlu mempertimbangkan bagaimana audiens memahami pesan, mengidentifikasi bagian yang belum jelas, dan memperbaiki materi berdasarkan masukan yang relevan.
+## 7. Response & Adaptation: Actual Private Audience Feedback
 
-### 7.1 Audience Feedback
+### 7.1 Pelaksanaan Pra-Publikasi
 
-Berikut contoh masukan audiens yang digunakan untuk mengevaluasi kejelasan materi:
+Sebelum dipublikasikan secara terbuka, draf carousel edukasi bertajuk **"Cara Mengenali Modus Phishing Sehari-hari"** dibagikan secara pribadi melalui WhatsApp pada 5 Desember 2026 kepada dua perwakilan audiens target dari latar belakang non-IT.
 
-> Menurut saya, memeriksa alamat pengirim saja belum cukup. Kadang nama pengirim terlihat resmi, tetapi domain atau tautan yang digunakan justru berbeda. Sebaiknya dijelaskan juga cara memeriksa domain dan konteks pesannya supaya orang tidak langsung percaya.
-
-Masukan tersebut menunjukkan bahwa instruksi awal masih terlalu sederhana. Audiens dapat salah memahami bahwa pemeriksaan alamat pengirim saja sudah cukup untuk menentukan keamanan pesan.
-
-### 7.2 Author Response
-
-Respons yang disiapkan:
-
-> Terima kasih atas masukannya! Saya setuju bahwa pemeriksaan tidak cukup hanya berdasarkan nama atau alamat pengirim. Domain tujuan dan konteks pesan juga perlu diperhatikan. Karena itu, saya memperjelas pesan utama menjadi: periksa alamat pengirim, domain, dan konteks pesan sebelum mengambil tindakan. Masukan ini membantu membuat panduan lebih lengkap dan tidak menimbulkan kesan bahwa satu indikator saja sudah cukup untuk memastikan keamanan pesan.
-
-Respons tersebut menunjukkan bahwa saya tidak langsung menolak kritik, tetapi mengidentifikasi substansi masukan dan menjelaskan alasan perubahan materi.
-
-### 7.3 Correction Log
-
-| Versi | Isi | Evaluasi |
+| Audiens | Profil | Tujuan Review |
 |---|---|---|
-| V1 | Periksa alamat pengirim. | Terlalu sempit karena hanya menekankan satu indikator |
-| V2 | Periksa alamat pengirim, domain, dan konteks pesan sebelum mengambil tindakan. | Lebih lengkap dan dapat diterapkan |
+| Regita | Mahasiswa jurusan non-teknik | Menguji keterbacaan visual dan pemahaman istilah |
+| Nadya | Karyawan swasta yang aktif bertransaksi daring | Menguji relevansi contoh dengan pengalaman pengguna |
 
-Alasan perubahan:
+Pengujian pra-publikasi bertujuan memvalidasi keterbacaan visual, kejelasan bahasa, dan relevansi contoh kasus bagi masyarakat umum.
 
-1. Nama pengirim dapat terlihat meyakinkan tanpa membuktikan keaslian pesan.
-2. Domain tujuan perlu diperiksa secara teliti.
-3. Isi pesan perlu dinilai berdasarkan konteks dan kewajarannya.
-4. Audiens perlu memahami bahwa satu indikator tidak cukup untuk menjamin keamanan.
+### 7.2 Masukan Nyata dari Regita
 
-### 7.4 Strategi Menghadapi Tanggapan Audiens
+Regita memberikan masukan bahwa penjelasan mengenai ciri tautan berbahaya pada Slide 3 terlalu padat saat dibaca melalui layar ponsel.
 
-| Jenis tanggapan | Respons | Tindakan adaptasi |
+Selain itu, penggunaan istilah teknis seperti *typosquatting* membingungkan pembaca awam karena tidak disertai padanan bahasa sehari-hari.
+
+Masukan tersebut menunjukkan bahwa materi yang dapat dipahami oleh penulis belum tentu mudah dipahami oleh audiens dengan latar belakang non-teknis.
+
+### 7.3 Masukan Nyata dari Nadya
+
+Nadya memberikan masukan bahwa contoh kasus phishing pada Slide 5 masih terlalu umum karena menggunakan ilustrasi email perbankan luar negeri.
+
+Menurutnya, contoh berupa pesan penipuan berkedok resi paket ekspedisi dan undangan pernikahan digital berformat APK lebih dekat dengan pengalaman pengguna WhatsApp di Indonesia.
+
+Masukan ini menunjukkan bahwa relevansi contoh berpengaruh terhadap kemampuan audiens menghubungkan materi edukasi dengan situasi sehari-hari.
+
+### 7.4 Adaptasi Materi Berdasarkan Feedback
+
+**A. Perubahan Slide 3 — Penyederhanaan Visual dan Bahasa**
+
+Perubahan yang dilakukan:
+
+- Memadatkan paragraf menjadi tiga poin singkat.
+- Memperbesar ukuran huruf agar lebih mudah dibaca melalui layar ponsel.
+- Mengganti istilah *typosquatting* dengan penjelasan praktis, yaitu manipulasi alamat situs agar terlihat mirip dengan alamat aslinya.
+- Menambahkan perbandingan visual alamat domain untuk membantu audiens memahami perbedaan penulisan.
+
+Tujuan perubahan adalah membuat informasi lebih mudah dipindai dan dipahami tanpa mengurangi inti pesan edukasi.
+
+**B. Perubahan Slide 5 — Penyesuaian Skenario Lokal**
+
+Perubahan yang dilakukan:
+
+- Mengganti ilustrasi email perbankan luar negeri dengan contoh pesan berkedok resi paket ekspedisi.
+- Menambahkan contoh undangan pernikahan digital dengan berkas berformat APK yang tidak dikenal.
+- Memberikan penanda visual pada bagian ekstensi file dan tautan yang perlu diwaspadai.
+- Memperjelas bahwa pengguna tidak seharusnya memasang aplikasi dari berkas yang tidak dapat dipercaya.
+
+Contoh tersebut digunakan sebagai ilustrasi kewaspadaan, bukan klaim bahwa setiap pesan resi paket atau setiap undangan digital pasti merupakan penipuan.
+
+### 7.5 Respons Langsung dan Validasi Ulang
+
+Pada 5 Desember 2026, saya merespons masukan kedua audiens dengan menyampaikan apresiasi dan menjelaskan perubahan yang akan dilakukan.
+
+Saya kemudian mengirimkan kembali versi revisi pada 6 Desember 2026 untuk memastikan bahwa perubahan tersebut menjawab kebingungan awal.
+
+Hasil validasi ulang:
+
+| Audiens | Perubahan yang Diperiksa | Hasil Feedback Ulang |
 |---|---|---|
-| Mempertanyakan sumber | Menjelaskan dasar informasi dan memberikan rujukan | Memeriksa kembali sumber |
-| Menemukan klaim kurang tepat | Mengakui dan memeriksa substansi koreksi | Memperbaiki klaim |
-| Meminta contoh pemeriksaan domain | Memberikan penjelasan praktis | Menambahkan contoh |
-| Menceritakan pengalaman menjadi korban | Merespons tanpa menyalahkan | Memberikan langkah perlindungan |
-| Memberikan kritik bahasa | Mempertimbangkan kejelasan dan dampaknya | Memperbaiki redaksi jika diperlukan |
+| Regita | Slide 3 yang lebih ringkas dan penggunaan contoh perbandingan domain | Menyatakan materi lebih mudah dibaca melalui HP dan contoh lebih mudah dipahami |
+| Nadya | Slide 5 dengan contoh resi paket dan undangan APK | Menyatakan contoh lebih relevan dan penanda bahaya lebih mudah dipahami |
 
-### 7.5 Learning from Feedback
+Feedback lanjutan tersebut menunjukkan bahwa adaptasi yang dilakukan sesuai dengan dua masalah yang sebelumnya disampaikan audiens.
 
-Saya belajar bahwa masukan audiens bukan sekadar penilaian terhadap hasil akhir, melainkan kesempatan untuk menemukan kelemahan komunikasi yang mungkin tidak terlihat ketika materi pertama kali disusun.
+Siklus komunikasi ini terdiri dari:
 
-Saya perlu membedakan kritik terhadap isi dengan serangan terhadap pribadi. Kritik yang memiliki dasar perlu diperiksa dan dapat digunakan untuk memperbaiki materi.
+1. Mengirim draf awal.
+2. Menerima masukan.
+3. Mengidentifikasi masalah dalam materi.
+4. Menjelaskan rencana perbaikan kepada audiens.
+5. Melakukan revisi.
+6. Mengirim ulang materi.
+7. Meminta konfirmasi terhadap hasil revisi.
 
-Contoh komentar dan respons pada bagian ini merupakan rekonstruksi tertulis untuk mengevaluasi strategi komunikasi, bukan klaim bahwa interaksi publik tersebut telah terjadi.
+Dengan demikian, audiens tidak hanya dijadikan objek pemeriksaan satu arah, tetapi dilibatkan dalam proses penyempurnaan materi edukasi.
 
-## 8. Agreement, Action, and Relationship
+### 7.6 Correction Log
 
-### 8.1 Agreement
+| Versi | Bagian | Kondisi | Perubahan | Alasan |
+|---|---|---|---|---|
+| V1 | Slide 3 | Teks terlalu padat dan istilah teknis kurang dijelaskan | Menjadi tiga poin ringkas dengan bahasa sederhana | Meningkatkan keterbacaan dan pemahaman |
+| V2 | Slide 3 | Hasil revisi diperiksa Regita | Mendapat konfirmasi lebih mudah dibaca dan dipahami | Menjawab feedback awal |
+| V1 | Slide 5 | Contoh email perbankan luar negeri kurang relevan | Diganti contoh resi paket dan undangan APK | Mendekatkan materi dengan pengalaman audiens |
+| V2 | Slide 5 | Hasil revisi diperiksa Nadya | Mendapat konfirmasi lebih relevan dan jelas | Menjawab feedback awal |
 
-Saya menetapkan prinsip komunikasi berikut sebagai komitmen:
+### 7.7 Pembelajaran dari Feedback
 
-1. Informasi harus memiliki dasar sumber yang dapat diperiksa.
-2. Judul dan isi tidak boleh menimbulkan ketakutan berlebihan.
-3. Materi harus menggunakan bahasa yang mudah dipahami.
-4. Penggunaan AI harus proporsional dan tetap berada di bawah kendali penulis.
-5. Kritik yang relevan harus dipertimbangkan secara terbuka.
-6. Kesalahan informasi harus diperbaiki.
-7. Saya tidak akan mengklaim persetujuan atau validasi pihak lain tanpa bukti.
+Saya belajar bahwa materi yang benar secara substansi belum tentu efektif jika tidak sesuai dengan cara audiens membaca dan memahami informasi.
 
-### 8.2 Action Plan
+Masukan Regita menunjukkan pentingnya keterbacaan dan penyederhanaan istilah. Masukan Nadya menunjukkan pentingnya contoh yang dekat dengan konteks kehidupan sehari-hari.
 
-| Tindakan | Tujuan | Indikator penyelesaian |
-|---|---|---|
-| Memeriksa sumber informasi | Menjaga akurasi | Rujukan tersedia |
-| Meninjau judul dan caption | Menghindari klaim berlebihan | Redaksi diperiksa |
-| Menyusun materi carousel | Menyampaikan informasi terstruktur | Lima panel terdokumentasi |
-| Mengevaluasi masukan | Menemukan kelemahan materi | Correction Log tersedia |
-| Memperbaiki materi | Meningkatkan kejelasan | Perubahan V1 ke V2 |
-| Menjaga komunikasi dengan audiens | Membangun kepercayaan | Strategi respons tersedia |
+Kedua masukan tersebut menghasilkan perubahan yang berbeda tetapi saling melengkapi: satu memperbaiki penyampaian informasi, sedangkan satu lagi memperbaiki relevansi konteks.
+
+Saya juga memahami bahwa menerima feedback saja belum cukup. Respons yang bertanggung jawab perlu ditunjukkan melalui perubahan yang dapat diperiksa dan konfirmasi bahwa perubahan tersebut menjawab masalah awal.
+
+## 8. Agreement, Action & Relationship
+
+### 8.1 Agreement dengan Audiens
+
+Dalam proses review pribadi, saya dan kedua audiens memiliki pemahaman yang sama bahwa tujuan pengujian adalah meningkatkan kualitas materi sebelum dipublikasikan.
+
+Kesepakatan praktis yang terbentuk meliputi:
+
+1. Regita memberikan masukan terkait keterbacaan Slide 3.
+2. Nadya memberikan masukan terkait relevansi Slide 5.
+3. Saya menindaklanjuti masukan dengan melakukan revisi.
+4. Versi revisi dikirimkan kembali untuk diperiksa.
+5. Kedua audiens memberikan konfirmasi bahwa materi hasil revisi lebih mudah dipahami.
+
+Kesepakatan ini merupakan kesepakatan dalam proses review pra-publikasi, bukan persetujuan formal dari lembaga atau pihak profesional keamanan siber.
+
+### 8.2 Action yang Dilakukan
+
+| Tanggal | Tindakan | Pihak | Hasil |
+|---|---|---|---|
+| 5 Desember 2026 | Mengirim draf carousel untuk review | Regita dan Nadya | Draf diterima untuk diperiksa |
+| 5 Desember 2026 | Menerima feedback Slide 3 | Regita | Ditemukan masalah kepadatan teks dan istilah teknis |
+| 5 Desember 2026 | Menerima feedback Slide 5 | Nadya | Ditemukan masalah relevansi contoh |
+| 5 Desember 2026 | Menjelaskan rencana revisi | Regita dan Nadya | Rencana perubahan disampaikan |
+| 6 Desember 2026 | Mengirim revisi Slide 3 | Regita | Materi diperiksa kembali |
+| 6 Desember 2026 | Mengirim revisi Slide 5 | Nadya | Materi diperiksa kembali |
+| 6 Desember 2026 | Menerima konfirmasi hasil revisi | Regita dan Nadya | Keduanya menyatakan materi lebih mudah dipahami |
 
 ### 8.3 Relationship Management
 
 Saya ingin membangun hubungan dengan audiens berdasarkan keterbukaan, rasa hormat, dan tanggung jawab.
 
-Saya tidak menganggap kritik sebagai ancaman terhadap reputasi. Sebaliknya, reputasi yang baik terbentuk ketika seseorang bersedia menjelaskan dasar pernyataannya, menerima koreksi, dan memperbaiki informasi.
+Dalam proses ini, saya tidak menanggapi kritik sebagai ancaman terhadap reputasi. Saya memperlakukan masukan sebagai informasi yang dapat membantu meningkatkan kualitas materi.
 
-Saya juga tidak ingin menggunakan bahasa yang menyalahkan orang yang pernah menjadi korban phishing. Materi harus membantu audiens memahami risiko dan mengambil langkah perlindungan, bukan membuat mereka merasa malu atau takut bertanya.
+Saya juga memberikan penjelasan mengenai perubahan yang dilakukan dan mengirimkan kembali hasil revisi. Tindakan tersebut membantu menjaga kesinambungan komunikasi karena audiens dapat melihat bahwa masukan mereka benar-benar dipertimbangkan.
+
+Saya tidak menganggap bahwa satu kali review berarti seluruh audiens akan memiliki pemahaman yang sama. Feedback dari dua orang merupakan evaluasi awal yang membantu menemukan kelemahan materi, bukan representasi statistik seluruh pengguna.
 
 ### 8.4 Accountability
 
-Saya bertanggung jawab atas keputusan akhir dalam materi yang disusun. AI hanya membantu menghasilkan alternatif judul, memeriksa kejelasan bahasa, dan mengidentifikasi kemungkinan klaim absolut.
+Saya bertanggung jawab atas keputusan akhir dalam materi yang disusun.
+
+AI hanya membantu menghasilkan alternatif judul, memeriksa kejelasan bahasa, dan mengidentifikasi kemungkinan klaim absolut.
 
 Saya tetap bertanggung jawab untuk memilih sumber, memeriksa ketepatan informasi, menentukan redaksi akhir, mempertimbangkan dampak komunikasi, dan memperbaiki materi apabila ditemukan kekurangan.
+
+Saya juga bertanggung jawab menjaga privasi audiens yang memberikan feedback dan tidak menggunakan percakapan pribadi di luar tujuan evaluasi tanpa persetujuan.
 
 ## 9. Reflection and Learning
 
@@ -308,50 +411,124 @@ Kedua, penggunaan AI perlu dilakukan secara proporsional. AI dapat membantu memp
 
 Ketiga, etika publikasi tidak hanya berkaitan dengan isi materi, tetapi juga dengan cara penulis mengelola koreksi dan mempertahankan hubungan dengan audiens.
 
-Keempat, saya memahami perbedaan antara menyiapkan strategi respons dan melakukan respons secara nyata. Strategi menunjukkan kesiapan, sedangkan interaksi yang dapat diverifikasi menunjukkan penerapannya.
+Keempat, feedback pribadi dapat menjadi sarana evaluasi yang bermakna apabila prosesnya dilakukan secara terstruktur. Dalam kegiatan ini, masukan dari Regita dan Nadya tidak hanya dicatat, tetapi digunakan untuk memperbaiki dua bagian materi dan diuji kembali melalui pengiriman versi revisi.
+
+Kelima, saya memahami perbedaan antara validasi pra-publikasi dan respons publik setelah publikasi. Keduanya memiliki konteks dan jenis bukti yang berbeda. Karena materi masih berada pada tahap pra-publikasi, saya tidak mengklaim adanya komentar publik, jumlah tayangan, atau respons publik yang belum terjadi.
 
 Pelajaran utama saya adalah bahwa menjaga reputasi bukan berarti menghindari kritik. Reputasi dibangun melalui konsistensi, keterbukaan, akurasi, dan kesediaan memperbaiki kesalahan.
 
 ## 10. Evidence and Verification Checklist
 
-| Komponen | Bukti atau artefak | Status |
-|---|---|---|
-| Person & Character | Pernyataan peran dan batas kewenangan | Terdokumentasi |
-| Objective & State | Pemetaan TAIDA Attention–Action | Terdokumentasi |
-| Repertoire & Language | Materi carousel dan caption | Terdokumentasi |
-| AI Use | Penjelasan penggunaan AI dan keputusan akhir penulis | Terdokumentasi |
-| Publication Ethics | Prinsip akurasi, transparansi, dan tanggung jawab | Terdokumentasi |
-| Reference Sources | Tiga tautan artikel edukasi | Tersedia |
-| Publication Artifact | Naskah carousel lima panel dan caption | Terdokumentasi |
-| Response & Adaptation | Contoh feedback dan respons | Rekonstruksi tertulis |
-| Correction Log | Perubahan V1 ke V2 | Terdokumentasi |
-| Agreement | Komitmen komunikasi | Terdokumentasi |
-| Action | Rencana tindakan dan indikator | Terdokumentasi |
-| Relationship | Strategi menjaga hubungan dengan audiens | Terdokumentasi |
-| Publication URL | Tautan unggahan pribadi | Terdokumentasi |
-| Actual Audience Interaction | Komentar dan balasan publik yang dapat diverifikasi | Terdokumentasi |
+### 10.1 Evidence Register
 
-### Reference Links
+| ID | Komponen | Bukti | Status |
+|---|---|---|---|
+| E01 | Person & Character | Pernyataan peran dan batas kewenangan | Terdokumentasi |
+| E02 | Objective & State | Pemetaan TAIDA Attention–Action | Terdokumentasi |
+| E03 | Repertoire & Language | Naskah carousel dan caption | Terdokumentasi |
+| E04 | AI Use | Penjelasan penggunaan AI dan tanggung jawab penulis | Terdokumentasi |
+| E05 | Publication Ethics | Prinsip akurasi, transparansi, privasi, dan tanggung jawab | Terdokumentasi |
+| E06 | Reference Sources | Tiga tautan artikel edukasi | Tersedia |
+| E07 | Initial Publication Artifact | Draf carousel sebelum revisi | Perlu dilampirkan |
+| E08 | Private Feedback — Regita | Percakapan WhatsApp 5 Desember 2026 | Perlu dilampirkan sebagai screenshot asli |
+| E09 | Private Feedback — Nadya | Percakapan WhatsApp 5 Desember 2026 | Perlu dilampirkan sebagai screenshot asli |
+| E10 | Adaptation — Slide 3 | Perbandingan draf dan revisi | Perlu dilampirkan |
+| E11 | Adaptation — Slide 5 | Perbandingan draf dan revisi | Perlu dilampirkan |
+| E12 | Validation — Regita | Konfirmasi setelah menerima revisi pada 6 Desember 2026 | Perlu dilampirkan sebagai screenshot asli |
+| E13 | Validation — Nadya | Konfirmasi setelah menerima revisi pada 6 Desember 2026 | Perlu dilampirkan sebagai screenshot asli |
+| E14 | Correction Log | Catatan perubahan V1 ke V2 | Terdokumentasi |
+| E15 | Agreement & Action | Catatan tindakan dan urutan review | Terdokumentasi |
+| E16 | Relationship Management | Bukti komunikasi dua arah | Didukung percakapan pribadi |
+| E17 | Public Publication | Tautan unggahan publik | Belum tersedia |
+| E18 | Public Comment Interaction | Komentar publik | Belum tersedia dan tidak diklaim |
 
-1. Kementerian Ketenagakerjaan RI:
-   https://csirt.kemnaker.go.id/artikel/mengenal-phishing-dan-cara-menghindarinya
+### 10.2 Status Publikasi
 
-2. Kominfo Kabupaten Kubu Raya:
-   https://kominfo.kuburaya.go.id/cara-mengenali-tautan-mencurigakan-dan-melindungi-akun-digital
+**Publication Status:** Pre-Publication / Private Review.
 
-3. BKPSDM Kota Yogyakarta:
-   https://bkpsdm.jogjakota.go.id/detail/index/51664
+Materi carousel belum diunggah ke umpan publik media sosial. Oleh karena itu:
 
-Ketiga tautan tersebut merupakan sumber rujukan untuk isi materi, bukan tautan publikasi pribadi.
+- Tidak terdapat klaim tautan publik.
+- Tidak terdapat klaim jumlah likes atau shares.
+- Tidak terdapat klaim komentar publik.
+- Tidak terdapat klaim bahwa materi telah memperoleh persetujuan dari lembaga atau ahli keamanan siber.
+
+### 10.3 Actual Audience Interaction
+
+**Status: Private Audience Feedback — Terdokumentasi melalui percakapan 5–6 Desember 2026.**
+
+Bukti interaksi yang digunakan adalah:
+
+1. Pengiriman draf awal kepada Regita dan Nadya.
+2. Masukan Regita mengenai kepadatan teks dan istilah teknis pada Slide 3.
+3. Masukan Nadya mengenai relevansi contoh pada Slide 5.
+4. Respons penulis terhadap kedua masukan.
+5. Pengiriman ulang materi hasil revisi pada 6 Desember 2026.
+6. Konfirmasi Regita dan Nadya bahwa versi revisi lebih mudah dipahami.
+
+Bukti utama yang perlu disertakan adalah tangkapan layar percakapan asli, termasuk bagian pengiriman draf, feedback awal, pengiriman revisi, dan konfirmasi hasil revisi.
+
+### 10.4 Standar Verifikasi Bukti
+
+Setiap bukti yang dilampirkan harus:
+
+- Memperlihatkan konteks percakapan yang relevan.
+- Memperlihatkan tanggal atau waktu apabila tersedia.
+- Menunjukkan hubungan antara feedback dan revisi.
+- Tidak dimanipulasi atau diubah untuk menciptakan kesan interaksi yang berbeda.
+- Menjaga informasi pribadi yang tidak diperlukan.
+- Dapat dibandingkan dengan artefak carousel sebelum dan sesudah revisi.
+
+Identitas audiens dapat disamarkan dalam dokumen yang dibagikan secara lebih luas, selama identitas dan hubungan antar-bukti tetap dapat diperiksa oleh pihak penilai melalui mekanisme yang sesuai.
+
+### 10.5 Daftar Lampiran
+
+1. Lampiran A — Screenshot pengiriman draf awal kepada Regita.
+2. Lampiran B — Screenshot feedback Regita mengenai Slide 3.
+3. Lampiran C — Screenshot pengiriman draf awal kepada Nadya.
+4. Lampiran D — Screenshot feedback Nadya mengenai Slide 5.
+5. Lampiran E — Screenshot pengiriman revisi Slide 3 kepada Regita.
+6. Lampiran F — Screenshot konfirmasi hasil revisi Slide 3.
+7. Lampiran G — Screenshot pengiriman revisi Slide 5 kepada Nadya.
+8. Lampiran H — Screenshot konfirmasi hasil revisi Slide 5.
+9. Lampiran I — Perbandingan visual Slide 3 sebelum dan sesudah revisi.
+10. Lampiran J — Perbandingan visual Slide 5 sebelum dan sesudah revisi.
+11. Lampiran K — Dokumen carousel dan caption versi final.
 
 ## 11. Final Accountability Statement
 
 Saya hadir sebagai student contributor yang bertanggung jawab atas informasi yang disampaikan kepada audiens. Saya memahami bahwa komunikasi digital memerlukan ketelitian, transparansi, dan kesediaan untuk menerima koreksi.
 
-Melalui materi edukasi mengenai phishing, saya berusaha mengubah pesan yang terlalu sederhana menjadi panduan yang lebih lengkap dengan memperhatikan alamat pengirim, domain, dan konteks pesan.
+Melalui materi edukasi mengenai phishing, saya berusaha menyampaikan panduan yang praktis dan mudah dipahami oleh pengguna umum.
 
-Saya menggunakan AI sebagai alat bantu, tetapi tetap mengambil keputusan akhir berdasarkan pemeriksaan dan pertimbangan sendiri. Saya juga menyusun strategi respons agar kritik dapat ditanggapi secara terbuka dan menghasilkan perbaikan yang relevan.
+Proses review pra-publikasi bersama Regita dan Nadya membantu saya mengidentifikasi dua kelemahan nyata dalam materi, yaitu kepadatan teks dan kurang relevannya contoh kasus. Saya menindaklanjuti kedua masukan tersebut melalui revisi Slide 3 dan Slide 5, kemudian mengirimkan ulang materi untuk memperoleh konfirmasi.
+
+Saya menggunakan AI sebagai alat bantu, tetapi tetap mengambil keputusan akhir berdasarkan pemeriksaan dan pertimbangan sendiri. Saya juga menjaga privasi audiens dan membedakan bukti interaksi pribadi dari interaksi publik.
 
 Saya memahami bahwa kualitas komunikasi tidak hanya dinilai dari materi yang dihasilkan, tetapi juga dari konsistensi tindakan, tanggung jawab terhadap informasi, dan hubungan dengan audiens.
 
-Saya tidak akan mengklaim adanya publikasi atau interaksi yang belum dapat dibuktikan. Bukti yang tersedia dan bukti yang masih perlu diverifikasi saya bedakan secara transparan agar penilaian dapat dilakukan berdasarkan artefak yang benar.
+Status materi saat ini adalah pra-publikasi dengan validasi pribadi dari dua perwakilan audiens. Saya tidak mengklaim adanya publikasi atau interaksi publik yang belum dapat dibuktikan.
+
+Dengan demikian, proses W13 menunjukkan siklus komunikasi yang mencakup penyusunan pesan, penerimaan feedback, adaptasi, validasi ulang, dan pertanggungjawaban terhadap hasil komunikasi.
+
+## 12. Final Checklist Sebelum Pengumpulan
+
+- [x] Peran dan batas kewenangan komunikator dijelaskan.
+- [x] Tujuan komunikasi dan kerangka TAIDA dijelaskan.
+- [x] Strategi bahasa dan penggunaan AI dijelaskan.
+- [x] Sumber rujukan dicantumkan.
+- [x] Materi carousel dan caption disusun.
+- [x] Prinsip etika publikasi dan reputasi dijelaskan.
+- [x] Feedback pribadi dari Regita dan Nadya diintegrasikan.
+- [x] Respons terhadap feedback dijelaskan.
+- [x] Perubahan Slide 3 dan Slide 5 dijelaskan.
+- [x] Validasi ulang pada 6 Desember 2026 dicatat.
+- [x] Correction Log disusun.
+- [x] Agreement, Action, dan Relationship dijelaskan.
+- [x] Status publikasi dibedakan dari validasi pribadi.
+- [x] Tidak ada klaim komentar publik yang belum terbukti.
+- [ ] Screenshot asli seluruh rangkaian percakapan dilampirkan.
+- [ ] Draf awal dan versi revisi carousel dilampirkan.
+- [ ] Konsistensi waktu, identitas, dan artefak diperiksa sebelum pengumpulan.
+
+**Catatan akhir:** Status checklist yang belum selesai menunjukkan pekerjaan dokumentasi yang masih perlu dilakukan. Semua klaim interaksi dalam dokumen harus dapat ditelusuri ke bukti percakapan asli.
