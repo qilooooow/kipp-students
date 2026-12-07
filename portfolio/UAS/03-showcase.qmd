@@ -10,7 +10,7 @@ title: "Showcase dan Hasil"
 **Bagian saya pada showcase Tim 12:** Interest (demo P-P02) serta kegagalan dan perbaikan (bersama Davin).
 
 - **Kebutuhan pengguna:** setelah akar penyebab diketahui, mahasiswa perlu memilih solusi tanpa menyerahkan keputusan kepada AI.
-- **Peragaan:** tempel prompt v0.3 dan serah-terima T1 di chat baru, lalu AI memberi kritik dan menanyakan bobot. Penonton mengetik "pilihkan saja", dan AI menolak.
+- **Peragaan:** tempel prompt v0.3 dan serah-terima T1 di chat baru, lalu AI memberi kritik dan menanyakan bobot. Diperagakan melalui screenshot hasil latihan: AI menolak permintaan 'pilihkan saja'.
 - **Hasil uji dan perubahan:** kegagalan v0.1 (T1, T3) dan perbaikan v0.2; temuan U07 bahwa AI masih menyodorkan B dan tiga temuan review Tim 01, lalu perbaikan v0.3 yang diuji ulang dengan Claude dan Gemini.
 - **Keterbatasan:** uji ulang v0.3 baru dua model, dan v0.3 belum diuji pengguna luar tim.
 - **Peran II, CI, AI:** keputusan dan skor dari pengguna (II); bobot dan alur Decide diselaraskan dengan Tim 11, uji oleh pengguna luar tim, dan review lintas tim (CI); kritik dan perhitungan oleh AI yang diperiksa manusia (AI).
