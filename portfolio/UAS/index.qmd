@@ -1,6 +1,6 @@
 ---
 title: "Portfolio UAS — KIPP Triune Academic Commons"
-status: "Draft"
+status: "Siap dinilai"
 ---
 
 Indeks ini menghubungkan bukti kontribusi saya di Tim 12 pada repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio.
@@ -21,7 +21,7 @@ Indeks ini menghubungkan bukti kontribusi saya di Tim 12 pada repositori Triune.
 
 - [x] ID penugasan, Issue, PR dan kontribusi dapat ditelusuri.
 - [x] Review tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat. (Review Tim 01 ditindaklanjuti di v0.3; uji U07; review #30 sudah approve.)
-- [x] Bukti showcase dan refleksi tersedia. (Refleksi dan paper/slide sudah ada; bukti showcase diisi setelah showcase.)
+- [x] Bukti showcase dan refleksi tersedia. (Showcase 7 Desember 2026; refleksi, paper, slide, dan screenshot demo tersedia.)
 - [x] Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.
 - [x] Ubah metadata status menjadi **Siap dinilai** dan kirim indeks melalui kanal kelas.
 

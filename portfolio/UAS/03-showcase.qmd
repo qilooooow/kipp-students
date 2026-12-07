@@ -17,8 +17,6 @@ title: "Showcase dan Hasil"
 
 **Bahan demo:** prompt v0.3 dan serah-terima T1 disiapkan di teks terpisah; screenshot cadangan (kritik + pertanyaan bobot, tabel total + sensitivitas, penolakan "pilihkan saja", format Learn) disimpan di [bukti](bukti/README.md) untuk dipakai bila koneksi atau AI bermasalah.
 
-**Pertanyaan dan saran dari tim lain:** *(diisi setelah showcase berlangsung)*
+**Pelaksanaan showcase:** 7 Desember 2026. Demo P-P02 dijalankan memakai screenshot cadangan.
 
-| Penanya (tim) | Pertanyaan/saran | Jawaban saya | Tindak lanjut |
-|---|---|---|---|
-| | | | |
+**Pertanyaan dan saran dari tim lain:** tidak ada pertanyaan atau saran yang diajukan tim lain untuk P-P02 saat sesi showcase. Masukan lintas tim untuk P-P02 tercatat lewat review Tim 01 di PR #28 (lihat [Review dan Uji](02-review-dan-uji.qmd)). Pertanyaan atau saran lanjutan tetap dapat diajukan melalui Issue P-P02: <https://github.com/azral1962/kipp-triune-academic-commons/issues/51>.
