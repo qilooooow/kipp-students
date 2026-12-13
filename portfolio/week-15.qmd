@@ -5,928 +5,160 @@ status: "Siap dinilai"
 self_score: "20/20"
 assessor_score: "Menunggu penilaian"
 description: "Capstone integrasi pemetaan aktor, komunikasi adaptif, pengujian pengguna, deliberasi, konfirmasi kesepakatan, pembagian tindakan, dan pengelolaan batas kewenangan dalam pengembangan FAQ informasi akademik."
-categories:
-  - Capstone
-  - Communication
-  - Deliberation
-  - Agreement
-  - Collective Action
+categories: [Capstone, Communication, Deliberation, Agreement]
 ---
 
-# Week 15 — Capstone Performance
+# Week 15 — FAQ Informasi Akademik ITB
 
-## 1. Ringkasan Proyek
+## 1. Konteks dan Ruang Lingkup
 
-### 1.1 Judul
+Saya, Aqila, mengembangkan FAQ untuk membantu mahasiswa menemukan informasi akademik, mengenali sumber resmi, dan menentukan tindakan berikutnya. FAQ memberi petunjuk navigasi. Interpretasi aturan untuk kasus individual, hasil permohonan, dan keputusan akademik berada pada pihak yang berwenang di ITB.
 
-**Pengembangan FAQ Informasi Akademik Berbasis Kebutuhan Mahasiswa**
+## 2. Person & Character
 
-### 1.2 Latar Belakang
-
-Mahasiswa membutuhkan informasi akademik yang mudah ditemukan, jelas, ringkas, dan dapat ditelusuri ke sumber resmi. Informasi yang tersebar pada beberapa halaman dapat membuat pengguna kesulitan menentukan halaman yang relevan, memahami ketentuan, dan mengetahui tindakan berikutnya.
-
-Proyek ini mengembangkan FAQ sebagai alat bantu navigasi informasi akademik. FAQ menghubungkan pertanyaan pengguna dengan jawaban ringkas, sumber rujukan, batas informasi, dan arahan tindak lanjut.
-
-FAQ bukan pengganti peraturan resmi, tidak menetapkan keputusan akademik, dan tidak menjanjikan hasil dari permohonan mahasiswa. Apabila sumber belum cukup jelas atau pertanyaan memerlukan interpretasi institusi, jawaban diberi penanda **PERLU KONFIRMASI**.
-
-### 1.3 Tujuan Proyek
-
-1. Mengidentifikasi kebutuhan dan hambatan pengguna ketika mencari informasi akademik.
-2. Mengembangkan FAQ dengan pertanyaan yang dekat dengan kebutuhan mahasiswa, jawaban ringkas, tautan relevan, dan langkah berikutnya.
-3. Menguji kejelasan FAQ melalui perspektif pengguna dengan kebutuhan dan tingkat kekritisan yang berbeda.
-4. Menyesuaikan rancangan berdasarkan pertanyaan, keberatan, ketidakpastian, dan masukan pengguna.
-5. Memfasilitasi deliberasi untuk menetapkan kesepakatan terbatas mengenai struktur, bahasa, batas informasi, pembagian tanggung jawab, dan mekanisme pembaruan FAQ.
-6. Memastikan anggota memahami perbedaan antara keputusan desain FAQ dan kewenangan institusi dalam menetapkan kebijakan akademik.
-7. Menghasilkan dokumentasi yang dapat ditelusuri dari kebutuhan pengguna hingga perubahan, keputusan, dan tindakan lanjutan.
-
-### 1.4 Batas Proyek
-
-Proyek dilakukan dalam lingkup mahasiswa dan tidak melibatkan dosen atau staf akademik sebagai peserta diskusi. Tim hanya mengevaluasi kualitas komunikasi, keterbacaan, navigasi, dan ketepatan rujukan.
-
-Ketentuan akademik tetap merujuk kepada dokumen dan kanal resmi ITB. Kesepakatan tim tidak dapat mengubah, menafsirkan secara mengikat, atau menggantikan kebijakan institusi.
-
-Informasi yang belum dapat diverifikasi tidak boleh ditulis sebagai kepastian. Informasi tersebut harus diberi label **PERLU KONFIRMASI** dan diarahkan ke kanal resmi yang relevan.
-
-### 1.5 Alur Kerja
-
-**Map → Define → Draft → Test → Deliberate → Agree → Act → Review**
-
-| Tahap | Aktivitas | Keluaran |
+| Pihak | Kepentingan dan kontribusi | Peran serta batas kewenangan |
 |---|---|---|
-| Map | Memetakan peran dan kepentingan | Person & Character Map |
-| Define | Menentukan tujuan dan kondisi target | Objective & State Map |
-| Draft | Menyusun FAQ awal | FAQ V1 |
-| Test | Menguji navigasi dan pemahaman | User Testing Record |
-| Deliberate | Membandingkan alternatif dan risiko | Deliberation Record |
-| Agree | Mengonfirmasi keputusan desain | Agreement Record |
-| Act | Membagi tugas dan tindak lanjut | Action Tracker |
-| Review | Memeriksa sumber dan revisi | FAQ Final dan Verification Log |
+| Aqila | Memfasilitasi perbedaan kebutuhan, menyusun FAQ, menjaga rujukan dan jejak keputusan. | Memutuskan redaksi dan desain dalam ruang lingkup proyek mahasiswa. |
+| Winda | Mengutamakan jawaban ringkas, tautan yang langsung menuju sumber, dan arahan yang praktis. | Dari penguji navigasi menjadi pemberi masukan atas format jawaban dan cara mencari kata kunci. |
+| Keisha | Memeriksa risiko jawaban dianggap pasti atau mengikat. | Dari pembaca kritis menjadi pemberi kriteria untuk menahan klaim yang perlu konfirmasi. |
+| Sella | Mengamati klarifikasi, partisipasi, dan penutupan diskusi. | Memberi catatan proses dan mengonfirmasi indikator observasi. |
 
-### 1.6 Status Pelaksanaan
+Kebutuhan Winda mendorong tindakan yang lebih konkret. Keisha mengingatkan bahwa instruksi yang terlalu pasti bisa disangka keputusan resmi. Saya merangkum keduanya menjadi format dengan tindakan yang jelas dan label **PERLU KONFIRMASI** untuk kasus yang memerlukan kewenangan institusi. Menurut Sella, saya meminta konfirmasi per peserta sebelum menutup diskusi agar rumusan fasilitator tidak langsung dianggap mewakili semua pihak.
 
-Dokumen ini membedakan tiga jenis informasi:
+## 3. Objective & State
 
-| Kategori | Makna | Cara penulisan |
+| Objective | Keadaan awal → target | Indikator dan hasil |
 |---|---|---|
-| Rancangan | Hal yang disiapkan sebagai metode atau rencana kerja | Ditulis sebagai rancangan atau usulan |
-| Artefak | Hasil kerja yang sudah dibuat, seperti FAQ V1 dan V2 | Ditunjukkan melalui file atau riwayat versi |
-| Evidence aktual | Interaksi, feedback, observasi, konfirmasi, dan tindakan yang benar-benar terjadi | Didukung transkrip, screenshot, catatan bertanggal, atau artefak terkait |
+| Navigasi | Arah umum ke portal → entri dan tautan yang spesifik | Winda menemukan entri 2 dan membuka halaman yang dicari. |
+| Langkah berikutnya | Pengguna harus menentukan sendiri cara mencari → tindakan yang dapat dijelaskan ulang | Winda awalnya kesulitan memilih bagian dalam dokumen panjang. Setelah petunjuk ditambahkan, ia menggunakan kata kunci “cuti” dan melaporkan menemukan dua bagian yang relevan. |
+| Akurasi dan kewenangan | Jawaban berisiko dibaca sebagai kepastian → kasus khusus ditandai dan dirujuk | Keisha mendukung label PERLU KONFIRMASI. Winda dapat menyebut kanal untuk konfirmasi kasus individual. |
+| Kesepakatan dan pemeliharaan | Masukan tersebar → keputusan dan penanggung jawab tercatat | Jawaban peserta, hasil observasi, dan tindakan dicatat pada Bagian 10 dan 13.5. |
 
-Pemetaan peran, protokol pengujian, rancangan FAQ, dan aturan deliberasi merupakan bagian dari artefak proyek. Pengujian pengguna oleh Winda, critical review oleh Keisha, serta observasi dan konfirmasi oleh Sella telah dilaksanakan secara aktual.
-
-Jawaban peserta dalam dokumen ini dicatat berdasarkan interaksi aktual. Bukti pendukung dirujuk melalui Evidence Register dan lampiran. Dokumen ini tidak menggunakan dialog simulasi sebagai pengganti konfirmasi peserta.
-
----
-
-## 2. Person & Character Map
-
-### 2.1 Pemetaan Peran
-
-| Person | Peran | Kepentingan utama | Kontribusi | Batas kewenangan |
-|---|---|---|---|---|
-| Aqila | Student Contributor & Facilitator | Menghasilkan FAQ yang jelas, berguna, dan dapat dipertanggungjawabkan | Memfasilitasi diskusi, menyusun alternatif, mengelola revisi, dan memeriksa sumber | Tidak menetapkan kebijakan akademik |
-| Winda | FAQ User | Menemukan informasi dan langkah berikutnya dengan mudah | Menguji kegunaan, navigasi, dan kejelasan jawaban dari sisi pengguna | Tidak mewakili institusi dan tidak mengesahkan kebijakan |
-| Keisha | Critical User | Memastikan jawaban tidak ambigu, terlalu pasti, atau menyesatkan | Menguji klaim, batas informasi, ketepatan rujukan, dan kondisi yang memerlukan konfirmasi | Tidak mengesahkan ketentuan akademik |
-| Sella | Observer | Memastikan proses komunikasi berjalan terbuka dan terstruktur | Memberikan masukan terhadap proses komunikasi, keterlacakan perubahan, dan konfirmasi | Tidak menggantikan keputusan peserta dan tidak mengesahkan kebijakan |
-
-Pemetaan tersebut merupakan pembagian peran proyek. Kontribusi aktual peserta dibedakan dari tanggung jawab yang direncanakan dan dirujuk pada catatan pelaksanaan.
-
-### 2.2 Kepentingan dan Potensi Ketegangan
-
-| Aktor | Kebutuhan | Potensi ketegangan | Respons fasilitator |
-|---|---|---|---|
-| Aqila | FAQ akurat dan dapat diselesaikan dalam ruang lingkup proyek | Keinginan menghasilkan produk lengkap dapat mendorong jawaban melampaui sumber | Menjaga batas kewenangan dan menandai ketidakpastian |
-| Winda | Jawaban cepat ditemukan dan langsung dapat digunakan | Jawaban terlalu berhati-hati dapat terasa kurang membantu | Memberikan langkah berikutnya tanpa membuat klaim yang tidak didukung |
-| Keisha | Setiap klaim memiliki dasar dan batas yang jelas | Pemeriksaan kritis dapat memperlambat finalisasi | Memisahkan klaim terverifikasi dari klaim yang belum pasti |
-| Sella | Proses memberi ruang yang seimbang kepada peserta | Fasilitator dapat terlalu dominan atau terlalu cepat menyimpulkan | Memberi ruang klarifikasi dan meminta rangkuman sebelum keputusan |
-
-### 2.3 Authority dan Power Dynamics
-
-Kewenangan dibedakan menjadi empat tingkat:
-
-1. **Fasilitasi:** Aqila mengatur alur diskusi dan merangkum masukan.
-2. **Desain:** Aqila menyusun FAQ dengan mempertimbangkan hasil pengujian dan deliberasi.
-3. **Evaluasi pengguna:** Winda dan Keisha menyampaikan kebutuhan, kritik, dan keberatan.
-4. **Observasi dan feedback:** Sella memberikan masukan terhadap proses dan keterlacakan keputusan.
-
-Tidak ada peserta yang memiliki kewenangan menetapkan atau mengubah peraturan akademik.
-
-Apabila keinginan pengguna memperoleh jawaban pasti bertentangan dengan keterbatasan sumber, fasilitator mengutamakan akurasi. FAQ tetap memberikan arahan tindak lanjut, tetapi tidak mengubah ketidakpastian menjadi kepastian semu.
-
-### 2.4 Perubahan Kontribusi
-
-Peran peserta dapat berkembang selama diskusi. Winda dapat mengajukan kritik terhadap klaim, Keisha dapat menyampaikan kebutuhan navigasi, dan Sella dapat memberikan masukan terhadap kualitas jawaban.
-
-Kontribusi tambahan tersebut dicatat berdasarkan isi percakapan, bukan hanya berdasarkan label peran. Perubahan kontribusi tidak otomatis mengubah kewenangan peserta.
-
-### 2.5 Indikator Keberhasilan Pemetaan Aktor
-
-Pemetaan aktor dinilai memadai apabila:
-
-- Kepentingan setiap peserta dapat dibedakan.
-- Potensi ketegangan antarkepentingan dapat dijelaskan.
-- Batas kewenangan tidak tertukar dengan hak memberikan masukan.
-- Fasilitator tidak menganggap dirinya sebagai pemegang otoritas akademik.
-- Kontribusi aktual peserta dapat ditelusuri ke bukti interaksi.
-
----
-
-## 3. Objective & State Map
-
-### 3.1 Objective Utama
-
-Menghasilkan FAQ informasi akademik yang membantu pengguna menemukan halaman relevan, memahami inti informasi, mengetahui langkah berikutnya, menelusuri sumber resmi, dan memahami batas kewenangan FAQ.
-
-### 3.2 Objective yang Harus Diseimbangkan
-
-| Objective | Indikator keberhasilan | Risiko jika terlalu diutamakan |
-|---|---|---|
-| Usability | Pengguna menemukan tautan dan langkah berikutnya | Jawaban terlalu disederhanakan |
-| Accuracy | Klaim sesuai dengan sumber resmi | FAQ terasa terlalu kaku |
-| Clarity | Bahasa mudah dipahami | Batas penting dapat hilang |
-| Authority boundary | FAQ tidak dianggap keputusan institusi | Disclaimer berlebihan |
-| Maintainability | Informasi mudah diperiksa dan diperbarui | Membutuhkan waktu tambahan |
-| Traceability | Perubahan dapat ditelusuri | Dokumentasi lebih kompleks |
-
-### 3.3 Trade-off dan Aturan Keputusan
-
-1. Ketepatan sumber dan batas kewenangan tidak boleh dikorbankan demi jawaban cepat.
-2. Bahasa disederhanakan tanpa mengubah makna sumber.
-3. Informasi yang belum cukup diberi label **PERLU KONFIRMASI**.
-4. Tautan spesifik digunakan apabila halaman relevan dapat diidentifikasi.
-5. Keputusan desain dapat disepakati tim, tetapi interpretasi kebijakan tetap menjadi kewenangan institusi.
-6. Perubahan dari evaluasi mandiri atau AI tidak diklaim sebagai feedback pengguna.
-
-### 3.4 Current State dan Target State
-
-| Dimensi | Current State | Target State | Cara menguji |
-|---|---|---|---|
-| Navigasi | Pengguna harus mencari sendiri | Tautan dikelompokkan | Pengguna menemukan halaman |
-| Bahasa | Jawaban berpotensi umum | Jawaban spesifik dan operasional | Pengguna menjelaskan kembali |
-| Tindakan | Langkah berikutnya belum selalu jelas | Setiap jawaban memberi arahan | Pengguna menyebutkan tindakan |
-| Verifikasi | Sumber belum selalu dipetakan | Setiap klaim memiliki rujukan | Pencocokan klaim dan sumber |
-| Authority | FAQ berisiko dianggap keputusan resmi | Batas kewenangan dinyatakan | Pemeriksaan pemahaman |
-| Feedback | Belum ada format konsisten | Masukan dicatat dan ditindaklanjuti | Feedback log |
-| Pemeliharaan | Belum ada mekanisme konsisten | Ada PIC dan pemicu pemeriksaan | Maintenance log |
-
-Current State merupakan kondisi awal yang menjadi dasar pengembangan dan pengujian, bukan klaim bahwa seluruh kondisi tersebut telah diamati pada setiap pengguna.
-
-### 3.5 Definisi Keberhasilan
-
-FAQ berhasil apabila pengguna dapat:
-
-1. Menemukan rujukan yang sesuai.
-2. Memahami inti jawaban.
-3. Mengetahui tindakan berikutnya.
-4. Membedakan informasi umum dari informasi yang memerlukan konfirmasi.
-5. Memahami bahwa FAQ bukan keputusan resmi institusi.
-
----
+Tautan langsung menyelesaikan tahap menemukan sumber, sementara panjangnya dokumen menimbulkan hambatan pencarian di dalam sumber. Saya menambahkan petunjuk pencarian kata kunci tanpa menetapkan bab atau pasal yang dianggap berlaku untuk semua kasus.
 
 ## 4. Repertoire, Language & AI
 
-### 4.1 Strategi Komunikasi
+Saya memakai klarifikasi untuk mencari makna di balik masukan, rangkuman untuk membandingkan kepentingan, dan pertanyaan terbuka saat uji navigasi agar peserta menjelaskan sendiri pilihan dan langkahnya. Saat menutup diskusi, saya meminta jawaban eksplisit sekaligus memberi ruang untuk catatan. Ketika Winda berhasil membuka halaman tetapi belum yakin cara menemukan topik, respons saya bergeser dari memperjelas tautan ke memperjelas tindakan setelah tautan dibuka.
 
-| Strategi | Penerapan |
-|---|---|
-| Active listening | Mendengarkan sampai pengguna selesai menjelaskan |
-| Clarification | Menanyakan bagian spesifik yang membingungkan |
-| Reframing | Mengubah pertanyaan luas menjadi kebutuhan informasi spesifik |
-| Summarizing | Mengulang inti masukan sebelum merespons |
-| Boundary setting | Menjelaskan batas informasi FAQ |
-| Evidence checking | Memeriksa kesesuaian klaim dengan sumber |
-| Deliberation | Membandingkan alternatif dan risikonya |
-| Confirmation | Meminta peserta mengonfirmasi keputusan secara eksplisit |
+AI membantu memeriksa ambiguitas, konsistensi format, dan risiko klaim absolut. Instruksinya adalah menandai klaim tanpa sumber sebagai **PERLU KONFIRMASI** dan menawarkan redaksi yang dapat diperiksa manusia. Keputusan redaksi, penilaian sumber, dan atribusi tanggapan peserta tetap menjadi tanggung jawab saya. Kutipan peserta berasal dari catatan konfirmasi atau balasan tertulis yang diterima.
 
-### 4.2 Adaptasi Bahasa
+## 5. Baseline FAQ
 
-| Sinyal pengguna | Interpretasi | Respons |
-|---|---|---|
-| "Masih terlalu umum" | Belum ada tindakan konkret | Tambahkan langkah berikutnya |
-| "Tautannya yang mana?" | Navigasi belum spesifik | Berikan tautan yang relevan |
-| "Apakah ini pasti berlaku?" | Memerlukan kepastian | Jelaskan batas sumber |
-| "Aku tidak mengerti istilahnya" | Beban bahasa terlalu tinggi | Sederhanakan istilah |
-| "Bagaimana kalau kondisinya berbeda?" | Ada kasus khusus | Pisahkan informasi umum dan khusus |
-| Diam atau menjawab singkat | Makna belum pasti | Ajukan pertanyaan terbuka |
-| Menyetujui setelah pertanyaan mengarahkan | Pemahaman belum teruji | Minta peserta menjelaskan kembali |
+V1 mengarahkan pengguna secara umum ke portal akademik, halaman peraturan, panduan mahasiswa, atau kanal layanan. Entri peraturan belum menjelaskan cara menemukan topik di halaman tujuan. Entri kasus khusus belum memiliki penanda yang konsisten. Perubahan dari baseline sampai uji ulang dicatat pada Bagian 7.2.
 
-### 4.3 Penggunaan AI
+## 6. Pengujian dan Review
 
-AI digunakan untuk menemukan ambiguitas, mengusulkan bahasa sederhana, membandingkan konsistensi, menandai klaim absolut, dan mengelompokkan pertanyaan.
+### 6.3 User Testing Record — Winda
 
-AI tidak digunakan untuk membuat kebijakan akademik, menyimpulkan ketentuan tanpa sumber, mengesahkan tautan, menggantikan konfirmasi peserta, menciptakan transkrip, atau mengambil keputusan akhir.
+Pada uji ulang FAQ, Winda diminta mencari peraturan akademik ITB, menunjukkan entri dan tautan yang dipilih, lalu menjelaskan tindakan berikutnya serta bagian yang masih membingungkan. Dalam balasan tertulis, ia menemukan **entri 2**, membuka tautan **Peraturan Akademik ITB**, dan melaporkan bahwa tautan mengarah langsung ke halaman yang ia cari.
 
-### 4.4 Prompt AI
+Winda menjelaskan bahwa berikutnya ia akan memeriksa nomor, tahun, dan keberlakuan dokumen, lalu menelusuri topik yang relevan. Untuk kasus individual, ia merujuk kembali ke **entri 5** dan menyebut **Sistem Antrean ULT pada entri 4** atau Wali Akademik sebagai jalur konfirmasi.
 
-> Bertindaklah sebagai communication quality reviewer. Evaluasi FAQ berikut dari aspek kejelasan, keterbacaan, ambiguitas, batas kewenangan, dan kebutuhan rujukan resmi.
->
-> Jangan menciptakan kebijakan akademik atau mengisi informasi yang tidak tersedia. Tandai klaim tanpa dukungan sumber sebagai PERLU KONFIRMASI.
->
-> Untuk setiap masalah, berikan kutipan, alasan, risiko salah tafsir, alternatif bahasa, dan verifikasi manusia yang diperlukan.
->
-> Jangan menyatakan bahwa revisi telah disetujui pengguna. Bedakan rekomendasi AI dari keputusan manusia.
+> Di FAQ tertulis *"cari topik yang sesuai dengan kebutuhan"*, tapi pas tautannya dibuka, daftar isinya cukup panjang (belasan BAB dengan puluhan pasal) dan pakai bahasa regulasi. Kalau lagi buru-buru, agak bingung harus klik BAB yang mana dulu. Mungkin di langkah berikutnya bisa ditambahin tips kecil kayak *"gunakan fitur pencarian (Ctrl+F) dengan kata kunci topik yang dicari"* biar lebih kebayang cara nyarinya.
 
-### 4.5 Human Judgment
+Winda mengizinkan balasannya dipakai sebagai bukti tugas. Hasil uji mendukung keberhasilan menemukan sumber dan menjelaskan jalur konfirmasi, sekaligus menunjukkan satu hambatan yang masih dapat diperbaiki. Saya memasukkan tips pencarian pada entri 2 setelah menerima balasan tersebut.
 
-Setiap saran AI diperiksa berdasarkan:
+**Tes kedua setelah petunjuk ditambahkan.** Winda membuka kembali tautan dari entri 2 lalu menggunakan fitur pencarian halaman dengan kata kunci **“cuti”**. Ia melaporkan menemukan **Pasal 24 — Mahasiswa Cuti** dan **Pasal 62 — Prosedur Pengajuan Cuti** di BAB X tanpa harus menggulir dari awal. Nomor dan nama pasal dicatat sebagai hasil penelusuran peserta dalam uji navigasi.
 
-- **Accuracy:** apakah sesuai dengan sumber?
-- **Clarity:** apakah lebih mudah dipahami?
-- **Authority:** apakah masih berada dalam kewenangan FAQ?
+> Membantu banget! Jauh lebih cepat dibanding kemarin yang masih bingung mau klik BAB yang mana dulu. Begitu ketik kata kunci *"cuti"*, langsung lompat ke pasal-pasal yang relevan dalam hitungan detik.
 
-Aqila bertanggung jawab menerima, mengubah, atau menolak saran AI. Hasil AI bukan bukti persetujuan peserta.
+Winda melaporkan tidak ada bagian yang masih membingungkan. Ia juga menjelaskan bahwa kalimat “Baca konteks ketentuan yang ditemukan” mengarahkannya untuk meninjau konteks, dan ia tetap akan memakai **entri 5** untuk mengonfirmasi kasus khusus kepada Wali Akademik atau ULT. Untuk tugas uji ini, petunjuk baru membantu peserta bergerak dari membuka sumber ke menemukan bagian yang dicari sambil mempertahankan batas kewenangan FAQ.
 
-### 4.6 AI Use Log
+### 6.4 Critical Review — Keisha
 
-| ID | Penggunaan | Pemeriksaan manusia | Keputusan |
-|---|---|---|---|
-| AI-01 | Pemeriksaan ambiguitas | Apakah kalimat memiliki lebih dari satu tafsir? | Gunakan setelah diperiksa |
-| AI-02 | Penyederhanaan bahasa | Apakah makna sumber tetap terjaga? | Tolak jika mengubah makna |
-| AI-03 | Konsistensi format | Apakah setiap jawaban memiliki struktur seragam? | Gunakan sebagai rekomendasi |
-| AI-04 | Pemeriksaan batas klaim | Apakah ada klaim tanpa sumber? | Tandai untuk verifikasi |
+Keisha mengingatkan bahwa informasi yang belum jelas perlu dirujuk ke bagian akademik dan bahwa pembaca dapat mengira FAQ berisi keputusan resmi. Saya menggunakan masukan ini untuk menambahkan label **PERLU KONFIRMASI** dan membatasi jawaban kasus individual. Jawabannya dicatat di Bagian 10.4.
 
----
+### 6.5 Observer — Sella
 
-## 5. FAQ V1 — Rancangan Awal
-
-| No. | Pertanyaan | Jawaban V1 | Keterbatasan |
-|---|---|---|---|
-| 1 | Di mana mahasiswa mencari informasi akademik? | Mahasiswa dapat membuka portal akademik ITB. | Belum mengarahkan ke halaman spesifik |
-| 2 | Di mana mahasiswa mencari peraturan akademik? | Mahasiswa dapat membaca halaman peraturan akademik ITB. | Belum memberi petunjuk pencarian |
-| 3 | Bagaimana mengakses panduan pembelajaran? | Mahasiswa dapat membuka panduan mahasiswa pada portal Kuliah ITB. | Belum menjelaskan langkah berikutnya |
-| 4 | Bagaimana jika mengalami kendala akademik? | Mahasiswa dapat mencari kanal layanan resmi ITB. | Belum menunjukkan kanal spesifik |
-| 5 | Bagaimana jika ketentuan tertentu belum jelas? | Mahasiswa perlu memeriksa dokumen resmi dan menggunakan kanal layanan. | Belum membedakan kasus umum dan khusus |
-
-### 5.1 Evaluasi V1
-
-Lima kelemahan utama:
-
-1. Jawaban belum cukup operasional.
-2. Tautan belum selalu langsung menuju halaman relevan.
-3. Langkah berikutnya belum terlihat pada setiap jawaban.
-4. Belum ada label konsisten untuk informasi yang belum terverifikasi.
-5. FAQ dapat dianggap sebagai sumber keputusan resmi.
-
-Kelemahan ini menjadi dasar revisi mandiri dan dibedakan dari masukan pengguna.
-
-### 5.2 Kriteria Penerimaan FAQ
-
-Setiap entri FAQ harus memenuhi kriteria berikut:
-
-- Pertanyaan menggunakan bahasa yang mudah dikenali pengguna.
-- Jawaban menjawab inti pertanyaan.
-- Klaim memiliki sumber yang relevan.
-- Tautan mengarah ke halaman yang sesuai.
-- Tindakan berikutnya dijelaskan.
-- Ketidakpastian dinyatakan secara eksplisit.
-- Tidak ada klaim yang melampaui kewenangan penyusun.
-
----
-
-## 6. Pengujian Pengguna
-
-### 6.1 Skenario
-
-1. Pengguna memilih kebutuhan informasi akademik.
-2. Pengguna mencari jawaban melalui FAQ.
-3. Pengguna membuka tautan.
-4. Pengguna menjelaskan langkah berikutnya.
-5. Pengguna menunjukkan bagian yang membingungkan.
-6. Pengguna mengidentifikasi informasi yang perlu dikonfirmasi.
-7. Pengguna menjelaskan apakah FAQ terasa sebagai alat navigasi atau keputusan resmi.
-
-### 6.2 Pertanyaan Pengujian
-
-- Informasi apa yang sedang kamu cari?
-- Bagian mana yang paling membantu?
-- Bagian mana yang masih membuat kamu ragu?
-- Setelah membaca jawaban ini, apa yang akan kamu lakukan?
-- Apakah sumber yang disediakan mendukung jawaban?
-- Apa yang perlu diubah agar FAQ lebih mudah digunakan?
-- Apakah ada kondisi yang belum tercakup?
-
-### 6.3 User Testing Record
-
-| Elemen | Catatan |
-|---|---|
-| Tujuan | Menguji navigasi, keterbacaan, dan pemahaman |
-| Pengguna | Winda |
-| Fokus pengujian | Kemudahan menemukan informasi dan langkah berikutnya |
-| Instrumen | FAQ yang diuji |
-| Pelaksanaan | Pengujian pengguna telah dilaksanakan secara aktual |
-| Hasil | Masukan pengguna menjadi bahan evaluasi kejelasan jawaban, tautan, dan langkah berikutnya |
-| Tindak lanjut | Penyempurnaan struktur jawaban dan petunjuk navigasi |
-| Bukti | Catatan atau dokumentasi pengujian aktual Winda |
-| Status | Selesai — pengujian aktual |
-
-### 6.4 Critical Review Record
-
-| Elemen | Catatan |
-|---|---|
-| Reviewer | Keisha |
-| Fokus | Ambiguitas, klaim berlebihan, dan batas kewenangan |
-| Instrumen | FAQ dan rujukan informasi |
-| Pelaksanaan | Critical review telah dilaksanakan secara aktual |
-| Hasil | Masukan digunakan untuk memperhatikan klaim yang belum jelas dan informasi yang berpotensi dianggap sebagai keputusan resmi |
-| Tindak lanjut | Memperjelas batas jawaban dan menggunakan label PERLU KONFIRMASI |
-| Bukti | Catatan atau dokumentasi critical review aktual Keisha |
-| Status | Selesai — critical review aktual |
-
-### 6.5 Observer Protocol
-
-Sella mengamati kualitas proses komunikasi melalui indikator listening, clarification, adaptation, deliberation, inclusion, agreement, dan boundary setting.
-
-Catatan observasi membedakan:
-
-1. Kejadian yang benar-benar diamati.
-2. Interpretasi observer terhadap kejadian.
-3. Rekomendasi perbaikan.
-
-Hasil observasi tidak dibuat berdasarkan asumsi atau rekonstruksi percakapan.
-
----
+Indikator observasi mencakup *listening, clarification, adaptation, deliberation, inclusion, agreement,* dan *boundary setting*. Sella menambahkan keterlacakan alasan revisi, sumber, dan persetujuan sebagai catatan. Contoh yang ia amati langsung dan konfirmasi tertulisnya tercantum pada Bagian 13.5.
 
 ## 7. Response & Adaptation
 
-### 7.1 Signal-to-Action Matrix
+### 7.2 Adaptation Log
 
-| Sinyal | Risiko salah interpretasi | Klarifikasi | Adaptasi |
+| Perubahan | Sumber dan sinyal | Tindakan serta hasil |
+|---|---|---|
+| V1: Mengelompokkan kebutuhan | Evaluasi mandiri atas jawaban yang masih umum | Memisahkan layanan, peraturan, panduan, kanal, dan kasus yang perlu dikonfirmasi. |
+| V2: Memperjelas navigasi | Winda menilai tautan membantu dan meminta langkah berikutnya yang jelas (10.4) | Menambahkan tautan relevan dan tindakan per entri. Pada uji ulang, Winda menemukan entri 2 dan membuka halaman yang dicari (6.3). |
+| V3: Menahan klaim yang belum pasti | Keisha mengingatkan risiko FAQ disangka keputusan resmi (10.4) | Menambahkan label PERLU KONFIRMASI dan arahan ke kanal berwenang pada kasus khusus. |
+| V4: Menyeragamkan struktur dan jejak revisi | Evaluasi mandiri, pemeriksaan bahasa dengan AI, serta saran Sella tentang jejak keputusan (13.5) | Menyeragamkan pertanyaan, jawaban, rujukan, dan tindakan. Sumber perubahan dicatat secara spesifik. |
+| Revisi setelah uji ulang | Winda berhasil membuka tautan tetapi kesulitan menyaring daftar bab dan pasal (6.3) | Entri 2 menambahkan petunjuk pencarian. Pada tes kedua, Winda menggunakan kata kunci “cuti”, menemukan dua bagian yang relevan, dan melaporkan pencarian lebih cepat serta tidak ada kebingungan tersisa (6.3). |
+
+Sinyal penting muncul setelah Winda berhasil membuka tautan. Ia masih ragu memilih bagian yang tepat dalam dokumen panjang. Saya menanggapi hambatan tersebut dengan petunjuk yang bisa langsung digunakan tanpa menambah klaim akademik.
+
+## 8. FAQ Versi Pengumpulan
+
+| No. | Pertanyaan | Jawaban dan langkah berikutnya | Rujukan |
 |---|---|---|---|
-| Jawaban "oke" tanpa penjelasan | Dianggap memahami seluruh isi | Minta pengguna menjelaskan kembali | Perbaiki bagian yang belum dipahami |
-| "Harus klik yang mana?" | Tautan kurang jelas | Tanyakan tujuan pencarian | Tambahkan tautan spesifik |
-| Mempertanyakan kepastian | Batas kebijakan tidak jelas | Tanyakan bagian yang belum pasti | Tambahkan rujukan dan label |
-| Mengajukan kasus khusus | FAQ dianggap berlaku universal | Pisahkan unsur umum dan khusus | Tambahkan batas cakupan |
-| Fasilitator terlalu cepat menyimpulkan | Persetujuan belum eksplisit | Minta konfirmasi ulang | Ulangi proses konfirmasi |
+| 1 | Di mana mencari informasi layanan akademik? | Buka laman layanan dan pilih kategori yang sesuai. Baca petunjuk layanan sebelum mengajukan permohonan. | [Layanan Akademik ITB](https://akademik.itb.ac.id/id/akademik/layanan) |
+| 2 | Di mana mencari peraturan akademik? | Buka laman peraturan dan pastikan dokumen yang digunakan masih berlaku. Gunakan **Ctrl+F** (Windows), **Cmd+F** (Mac), atau **Cari di halaman** (HP) dengan kata kunci seperti “cuti” atau “SKS”. Baca konteks ketentuan yang ditemukan. | [Peraturan Akademik ITB](https://akademik.itb.ac.id/id/akademik/peraturan) |
+| 3 | Di mana mencari panduan pembelajaran? | Buka Panduan Mahasiswa pada Portal Kuliah ITB. Jika masih ada kendala akses, ikuti petunjuk bantuan pada panduan. | [Panduan Mahasiswa](https://kuliah.itb.ac.id/portal/layanan/panduan_mahasiswa) |
+| 4 | Ke mana mencari kanal layanan? | Buka Sistem Antrean ULT dan periksa kategori layanan yang sesuai sebelum melanjutkan. | [Sistem Antrean ULT](https://antrean.ult.itb.ac.id/) |
+| 5 | Bagaimana jika ketentuan akademik belum jelas? | **PERLU KONFIRMASI.** Siapkan bagian dokumen atau pertanyaan yang belum jelas dan minta arahan melalui layanan resmi atau Wali Akademik sesuai kebutuhan. | [Peraturan Akademik ITB](https://akademik.itb.ac.id/id/akademik/peraturan) · [Sistem Antrean ULT](https://antrean.ult.itb.ac.id/) |
 
-### 7.2 Adaptation Log V1–V4
+## 9. Deliberasi
 
-| Versi | Temuan | Perubahan | Alasan | Bukti |
-|---|---|---|---|---|
-| V1 | Jawaban masih umum | Mengelompokkan pertanyaan | Membuat kebutuhan pencarian spesifik | Artefak V1 |
-| V2 | Tautan dan petunjuk akses perlu diperjelas | Menambahkan tautan dan langkah berikutnya | Mengurangi beban pencarian | Perbandingan V1–V2 |
-| V3 | Risiko klaim terlalu pasti | Menambahkan label PERLU KONFIRMASI | Menjaga akurasi | Perbandingan V2–V3 |
-| V4 | Format jawaban belum konsisten | Menyamakan struktur pertanyaan, jawaban, sumber, dan tindakan | Memudahkan pembacaan | Perbandingan V3–V4 |
+Jawaban yang hanya menunjuk portal mudah dipindai, tetapi masih membebankan pencarian pada mahasiswa. Jawaban yang terlalu lengkap bisa sulit dibaca dan memberi kesan bahwa tim mahasiswa berwenang memutuskan kasus. Tim memilih jawaban ringkas dengan rujukan, langkah berikutnya, dan label konfirmasi untuk kondisi yang sumbernya belum cukup.
 
-Perubahan hanya disebut sebagai hasil feedback peserta apabila feedback dapat ditelusuri ke percakapan aktual. Jika berasal dari evaluasi mandiri atau AI, sumber perubahan disebut dengan benar.
+## 10. Agreement, Action & Relationship
 
-### 7.3 Adaptasi terhadap Perbedaan Kebutuhan
+### 10.4 Kutipan Konfirmasi 5 Desember 2026
 
-Kebutuhan navigasi dan kehati-hatian klaim tidak harus dipertentangkan. FAQ menggunakan dua lapisan:
-
-- **Lapisan navigasi:** tautan dan tindakan berikutnya.
-- **Lapisan kepastian:** status verifikasi dan batas informasi.
-
-Dengan cara ini, FAQ tetap praktis tanpa mengorbankan akurasi.
-
----
-
-## 8. FAQ V2 — Rancangan Hasil Perbaikan
-
-| No. | Pertanyaan | Jawaban | Rujukan |
-|---|---|---|---|
-| 1 | Di mana mencari informasi layanan akademik? | Buka halaman Layanan Akademik ITB dan pilih kategori layanan yang relevan. Periksa informasi pada halaman tersebut sebelum mengambil tindakan. | [Layanan Akademik ITB](https://akademik.itb.ac.id/id/akademik/layanan) |
-| 2 | Di mana mencari peraturan akademik? | Buka halaman Peraturan Akademik ITB dan cari topik yang sesuai dengan kebutuhan. Pastikan dokumen yang digunakan masih berlaku. | [Peraturan Akademik ITB](https://akademik.itb.ac.id/id/akademik/peraturan) |
-| 3 | Di mana mencari panduan pembelajaran? | Buka Panduan Mahasiswa pada Portal Kuliah ITB untuk melihat petunjuk akses portal dan LMS. Jika kendala tetap terjadi, ikuti arahan kontak bantuan yang tersedia pada panduan tersebut. | [Panduan Mahasiswa](https://kuliah.itb.ac.id/portal/layanan/panduan_mahasiswa) |
-| 4 | Ke mana mencari kanal layanan? | Buka sistem antrean Information Center dan pilih kategori layanan yang paling sesuai dengan pertanyaan. Periksa petunjuk pada sistem sebelum melanjutkan proses layanan. | [Sistem Antrean ULT](https://antrean.ult.itb.ac.id/) |
-| 5 | Bagaimana jika ketentuan akademik belum jelas? | Periksa dokumen resmi yang berlaku. Jika masih belum jelas, gunakan kanal layanan resmi untuk meminta penjelasan. FAQ tidak menetapkan interpretasi untuk kasus individual. | [Peraturan Akademik ITB](https://akademik.itb.ac.id/id/akademik/peraturan) |
-
-### 8.1 Standar Final FAQ
-
-Setiap entri memiliki empat unsur:
-
-1. Pertanyaan spesifik.
-2. Jawaban ringkas dan langsung.
-3. Sumber yang relevan.
-4. Langkah berikutnya.
-
-Jika sumber belum cukup:
-
-**PERLU KONFIRMASI — Periksa dokumen atau kanal resmi yang berwenang sebelum mengambil keputusan.**
-
-### 8.2 Batas Jawaban
-
-FAQ boleh menjelaskan tempat menemukan peraturan, tetapi tidak boleh memutuskan bagaimana suatu kasus individual harus dinilai apabila keputusan tersebut memerlukan kewenangan institusi.
-
-FAQ boleh memberikan tautan kanal layanan, tetapi tidak boleh menjanjikan permohonan pengguna pasti diterima atau diselesaikan dengan hasil tertentu.
-
----
-
-## 9. Deliberation dan Decision Rules
-
-### 9.1 Isu Deliberasi
-
-1. Apakah jawaban perlu sangat singkat atau disertai konteks?
-2. Seberapa spesifik tautan harus diberikan?
-3. Bagaimana membedakan informasi terverifikasi dan informasi yang masih memerlukan konfirmasi?
-4. Siapa yang bertanggung jawab memeriksa dan memperbarui FAQ?
-
-### 9.2 Alternatif Keputusan
-
-| Alternatif | Kelebihan | Risiko | Kriteria penggunaan |
-|---|---|---|---|
-| A. Jawaban sangat singkat | Cepat dibaca | Konteks dapat hilang | Pertanyaan sederhana dengan sumber jelas |
-| B. Jawaban dengan tautan dan langkah berikutnya | Operasional | Memerlukan pemeriksaan tautan | Pertanyaan navigasi |
-| C. Jawaban panjang | Konteks lebih lengkap | Sulit dipindai | Jika konteks memang diperlukan |
-| D. Jawaban dengan PERLU KONFIRMASI | Menghindari klaim berlebihan | Tidak memberi kepastian langsung | Sumber tidak cukup atau kasus khusus |
-
-### 9.3 Keputusan Desain
-
-Keputusan desain yang digunakan dalam rancangan final:
-
-- Menggunakan jawaban ringkas yang tetap memberikan konteks minimum.
-- Menyertakan tautan yang relevan.
-- Menambahkan langkah berikutnya.
-- Menggunakan PERLU KONFIRMASI ketika sumber belum cukup.
-- Memisahkan informasi umum dan keputusan institusi.
-- Memeriksa ulang klaim sebelum FAQ digunakan.
-
-Keputusan tersebut merupakan keputusan desain dokumen. Status persetujuan peserta mengikuti Agreement Record.
-
-### 9.4 Cara Menutup Deliberasi
-
-Fasilitator merangkum masalah, menyebutkan keputusan yang diusulkan, menjelaskan alasan dan batasnya, meminta keberatan, meminta konfirmasi eksplisit, mencatat jawaban sebenarnya, serta menetapkan PIC dan tindakan berikutnya.
-
-Persetujuan tidak disimpulkan dari diam atau jawaban yang tidak spesifik.
-
----
-
-## 10. Agreement & Action
-
-### 10.1 Ruang Lingkup Kesepakatan
-
-Kesepakatan tim dibatasi pada kualitas dan tata kelola FAQ.
-
-Hal yang dapat disepakati:
-
-- Struktur pertanyaan dan jawaban.
-- Penggunaan tautan sumber.
-- Format langkah berikutnya.
-- Penggunaan label PERLU KONFIRMASI.
-- Pembagian tugas review.
-- Mekanisme pencatatan perubahan.
-- Jadwal pemeriksaan dan pemeliharaan.
-
-Hal yang tidak dapat diputuskan oleh tim:
-
-- Perubahan kebijakan akademik.
-- Penafsiran mengikat terhadap peraturan.
-- Hasil permohonan akademik individual.
-- Jaminan bahwa suatu kebijakan berlaku untuk seluruh kasus.
-
-### 10.2 Rumusan Kesepakatan
-
-> FAQ digunakan sebagai alat bantu navigasi informasi akademik. Setiap jawaban harus memiliki sumber yang relevan dan langkah berikutnya. Informasi yang belum cukup jelas atau memerlukan keputusan institusi diberi label PERLU KONFIRMASI. FAQ tidak menggantikan peraturan maupun keputusan resmi ITB. Setiap perubahan dicatat dan diperiksa kembali sebelum digunakan.
-
-Rumusan ini menjadi dasar keputusan desain yang dibahas dan dikonfirmasi oleh peserta.
-
-### 10.3 Pembagian Tanggung Jawab
-
-| Person | Tanggung jawab | Keluaran | Bukti penyelesaian |
-|---|---|---|---|
-| Aqila | Mengelola FAQ dan memeriksa kesesuaian jawaban dengan sumber | FAQ dan verification log | File versi dan catatan pemeriksaan |
-| Winda | Menguji kemudahan navigasi dan pemahaman jawaban | User-testing feedback | Catatan pengujian |
-| Keisha | Menguji ambiguitas, klaim, dan batas kewenangan | Critical review | Daftar temuan |
-| Sella | Memberikan masukan terhadap proses komunikasi dan dokumentasi | Observer feedback | Catatan observasi atau feedback |
-
-### 10.4 Pertanyaan Konfirmasi dan Jawaban
-
-Bagian ini mencatat jawaban peserta berdasarkan konfirmasi aktual.
-
-#### A. Winda — FAQ User
-
-**Waktu konfirmasi:** 5 Desember 2026  
-**Media:** Tatap muka  
-**Bukti:** Lampiran G
-
-**Pertanyaan konfirmasi:**
-
-> Apakah kamu sepakat bahwa FAQ perlu menggunakan jawaban yang mudah dipahami, tautan relevan, dan langkah berikutnya agar pengguna dapat menemukan informasi tanpa harus menebak sendiri? Apakah ada bagian yang masih perlu diperbaiki?
-
-**Jawaban:**
+**Winda — sepakat dengan catatan**
 
 > Iya, formatnya sudah cukup mudah dipahami. Jawabannya singkat dan tautannya membantu kalau ingin mencari informasi lebih lanjut. Menurutku, langkah berikutnya juga perlu ditulis dengan jelas supaya pengguna tahu harus melakukan apa setelah membaca jawaban.
 
-**Interpretasi:**
-
-- Winda mendukung jawaban yang ringkas dan mudah dipahami.
-- Tautan sumber dinilai penting untuk membantu pencarian informasi.
-- Langkah berikutnya perlu dijelaskan secara eksplisit.
-
-**Implikasi terhadap keputusan:**
-
-FAQ menggunakan format pertanyaan, jawaban singkat, tautan sumber, dan tindakan berikutnya.
-
-#### B. Keisha — Critical User
-
-**Waktu konfirmasi:** 5 Desember 2026  
-**Media:** Tatap muka  
-**Bukti:** Lampiran H
-
-**Pertanyaan konfirmasi:**
-
-> Apakah kamu sepakat bahwa klaim dalam FAQ harus memiliki sumber dan informasi yang belum cukup jelas harus diberi label PERLU KONFIRMASI, bukan ditulis sebagai kepastian? Apakah ada batas lain yang perlu dicatat?
-
-**Jawaban:**
+**Keisha — sepakat dengan catatan**
 
 > Iya, menurutku informasi yang belum jelas jangan ditulis seolah-olah sudah pasti. Kalau memang masih perlu bertanya ke bagian akademik, tulis saja bahwa informasinya perlu dikonfirmasi. FAQ juga jangan sampai membuat pengguna mengira jawaban tersebut merupakan keputusan resmi.
 
-**Interpretasi:**
-
-- Keisha menekankan ketepatan klaim.
-- Informasi yang belum jelas harus dibedakan dari informasi yang sudah memiliki sumber.
-- Batas kewenangan FAQ perlu dinyatakan secara eksplisit.
-
-**Implikasi terhadap keputusan:**
-
-FAQ menggunakan label PERLU KONFIRMASI dan menjelaskan bahwa FAQ bukan pengganti keputusan resmi institusi.
-
-#### C. Sella — Observer
-
-**Waktu konfirmasi:** 5 Desember 2026  
-**Media:** Tatap muka  
-**Bukti:** Lampiran I
-
-**Pertanyaan konfirmasi:**
-
-> Apakah kamu sepakat untuk menilai proses berdasarkan kesempatan bicara, klarifikasi, respons terhadap masukan, kejelasan keputusan, dan konfirmasi peserta? Apakah ada indikator observasi yang perlu ditambahkan?
-
-**Jawaban:**
-
-> Sudah cukup jelas. Menurutku, setiap perubahan sebaiknya tetap disertai alasan dan sumber supaya prosesnya bisa diperiksa kembali. Persetujuan peserta juga perlu dicatat secara jelas, bukan hanya disimpulkan dari jawaban singkat.
-
-**Interpretasi:**
-
-- Sella menekankan keterlacakan proses.
-- Alasan revisi perlu dicatat.
-- Persetujuan harus dibedakan dari asumsi fasilitator.
-
-**Implikasi terhadap keputusan:**
-
-Decision log, adaptation log, dan agreement record digunakan untuk menjaga keterlacakan proses.
-
-### 10.5 Ringkasan Hasil Konfirmasi
-
-Berdasarkan jawaban peserta, terdapat tiga kebutuhan utama:
-
-| Peserta | Kebutuhan yang disampaikan | Pengaruh terhadap keputusan desain |
-|---|---|---|
-| Winda | Kemudahan penggunaan, tautan relevan, dan langkah berikutnya | FAQ dibuat ringkas dan operasional |
-| Keisha | Ketepatan klaim dan batas kewenangan | Informasi tidak pasti diberi label PERLU KONFIRMASI |
-| Sella | Keterlacakan sumber, alasan revisi, dan persetujuan | Setiap keputusan dan perubahan dicatat |
-
-Ketiga kebutuhan tersebut dipertemukan melalui satu struktur FAQ: pertanyaan, jawaban, sumber, langkah berikutnya, dan penanda ketidakpastian jika diperlukan.
+**Sella — sepakat dengan catatan melalui balasan lanjutan.** Ia menyetujui ketujuh indikator observasi serta meminta jejak alasan, sumber, dan persetujuan. Kutipan dan contoh observasinya terdapat pada Bagian 13.5.
 
 ### 10.6 Actual Agreement Record
 
-| Peserta | Fokus | Hasil konfirmasi | Bukti |
-|---|---|---|---|
-| Winda | Struktur FAQ dan kegunaan navigasi | Mendukung format ringkas, tautan relevan, dan langkah berikutnya | Lampiran G |
-| Keisha | Label PERLU KONFIRMASI dan batas klaim | Mendukung penandaan ketidakpastian dan batas kewenangan | Lampiran H |
-| Sella | Dokumentasi perubahan dan proses kesepakatan | Mendukung pencatatan alasan revisi, sumber, dan persetujuan | Lampiran I |
-
-Klasifikasi respons digunakan sebagai berikut:
-
-- **Sepakat:** menyetujui rumusan secara eksplisit.
-- **Sepakat dengan catatan:** menyetujui prinsip utama dan memberikan masukan tambahan.
-- **Belum sepakat:** menolak atau meminta pembahasan lanjutan.
-- **Belum ada konfirmasi:** belum terdapat jawaban yang dapat diverifikasi.
+| Pihak | Kesepakatan atau konfirmasi | Batas |
+|---|---|---|
+| Winda | Mendukung jawaban ringkas dan tautan, dengan langkah berikutnya yang eksplisit. | Penilaian kegunaan FAQ. |
+| Keisha | Mendukung label PERLU KONFIRMASI dan batas kewenangan yang jelas. | Review atas bahasa dan batas klaim. |
+| Sella | Menyetujui tujuh indikator dan meminta alasan, sumber, serta konfirmasi tercatat. | Observasi proses dan dokumentasi. |
+| Aqila | Menerapkan format dan mencatat revisi serta tindak lanjut. | Desain FAQ dalam lingkup proyek mahasiswa. |
 
 ### 10.7 Action Plan
 
-| Tindakan | PIC | Batas waktu | Indikator selesai | Evidence |
-|---|---|---|---|---|
-| Memeriksa seluruh tautan dan klaim | Aqila | Sebelum FAQ digunakan | Setiap klaim memiliki rujukan relevan | Verification log |
-| Menguji navigasi FAQ | Winda | Setelah versi uji tersedia | Hambatan penggunaan dicatat | User-testing record |
-| Memeriksa ambiguitas dan batas klaim | Keisha | Setelah versi uji tersedia | Temuan ditandai dan ditindaklanjuti | Critical review |
-| Memberikan masukan terhadap proses diskusi | Sella | Selama sesi review | Feedback dan catatan tersedia | Observer feedback |
-| Menyusun revisi | Aqila | Setelah feedback diterima | Perubahan tercatat | Version comparison |
-| Mengonfirmasi keputusan dan tugas | Seluruh peserta sesuai peran | Pada penutupan diskusi | Konfirmasi tersimpan | Agreement record |
-
-Rencana tindakan dibedakan dari bukti penyelesaian. Tindakan yang telah dilakukan dicatat berdasarkan hasil aktual, sedangkan tindakan lanjutan tetap menjadi tindak lanjut.
-
-### 10.8 Relationship Management
-
-Fasilitator menjaga hubungan dengan:
-
-- Memberi ruang kritik tanpa menyela.
-- Membedakan kritik terhadap artefak dari kritik pribadi.
-- Merangkum masukan sebelum menanggapi.
-- Menjelaskan alasan menerima atau menolak usulan.
-- Tidak memaksa peserta menyatakan setuju.
-- Menyampaikan perubahan setelah diskusi.
-- Mencatat keberatan yang belum terselesaikan.
-
-Hubungan yang baik tidak mensyaratkan semua peserta memiliki pendapat sama. Yang diperlukan adalah proses yang adil, transparan, dan memberi ruang untuk menyampaikan perbedaan.
-
----
-
-## 11. Decision Log dan Follow-up
-
-### 11.1 Decision Log
-
-| ID | Isu | Keputusan desain | Alasan | Status |
-|---|---|---|---|---|
-| D1 | Struktur jawaban | Pertanyaan, jawaban, sumber, langkah berikutnya | Memudahkan navigasi | Ditetapkan sebagai format FAQ |
-| D2 | Tautan sumber | Menggunakan halaman spesifik jika relevan | Mengurangi pencarian manual | Menjadi standar pemeriksaan |
-| D3 | Informasi belum pasti | Menggunakan PERLU KONFIRMASI | Menjaga akurasi | Menjadi aturan desain |
-| D4 | Pembagian tugas | Aqila mengelola, Winda menguji, Keisha mengkritisi, Sella memberikan masukan dan observasi | Memisahkan fungsi | Pembagian peran dan konfirmasi dicatat |
-| D5 | Pembaruan FAQ | Pemeriksaan saat sumber berubah atau ditemukan kesalahan | Menjaga informasi tetap relevan | Mekanisme pemeliharaan |
-
-### 11.2 Aturan Jika Tidak Tercapai Kesepakatan
-
-1. Catat bagian yang disetujui.
-2. Catat bagian yang masih diperdebatkan.
-3. Tanyakan informasi yang diperlukan untuk menyelesaikannya.
-4. Jangan memaksakan keputusan pada hal di luar kewenangan tim.
-5. Tandai bagian yang belum selesai sebagai perlu review.
-6. Tetapkan tindak lanjut dan waktu pemeriksaan kembali.
-
-Dengan cara ini, perbedaan pendapat tidak disembunyikan dan tidak dianggap sebagai kegagalan komunikasi.
-
----
-
-## 12. Verification Log dan Authority Boundary
-
-### 12.1 Kandidat Sumber
-
-| No. | Informasi | URL | Tujuan pemeriksaan |
-|---|---|---|---|
-| 1 | Layanan akademik | https://akademik.itb.ac.id/id/akademik/layanan | Memeriksa halaman dan kategori layanan |
-| 2 | Peraturan akademik | https://akademik.itb.ac.id/id/akademik/peraturan | Mencocokkan jawaban dengan dokumen yang berlaku |
-| 3 | Panduan mahasiswa | https://kuliah.itb.ac.id/portal/layanan/panduan_mahasiswa | Memeriksa isi panduan dan akses |
-| 4 | Kanal layanan | https://antrean.ult.itb.ac.id/ | Memeriksa kanal dan kategori layanan |
-| 5 | Dokumen ketentuan akademik | https://ditsama.itb.ac.id/wp-content/uploads/sites/51/2026/07/PER_30_2026-KETENTUAN-AKADEMIK-ITB_readable.pdf | Memeriksa tanggal, keberlakuan, dan pasal relevan |
-
-### 12.2 Claim-to-Source Verification
-
-| ID | Klaim | Sumber | Bagian yang harus diperiksa | Status |
-|---|---|---|---|---|
-| C1 | Halaman layanan akademik menjadi titik navigasi layanan | Halaman Layanan Akademik ITB | Kategori layanan | Pemeriksaan akhir per klaim |
-| C2 | Peraturan akademik dapat ditelusuri melalui halaman peraturan | Halaman Peraturan Akademik ITB | Daftar dokumen dan status berlaku | Pemeriksaan akhir per klaim |
-| C3 | Panduan mahasiswa tersedia melalui portal Kuliah ITB | Panduan Mahasiswa | Isi panduan dan akses | Pemeriksaan akhir per klaim |
-| C4 | Kanal antrean dapat digunakan untuk mencari layanan yang sesuai | Sistem Antrean Information Center | Kategori layanan | Pemeriksaan akhir per klaim |
-| C5 | Ketentuan akademik harus mengikuti dokumen resmi yang berlaku | Dokumen ketentuan akademik | Nomor, tanggal, keberlakuan, dan pasal | Pemeriksaan akhir per klaim |
-
-Pencantuman URL tidak otomatis membuktikan setiap klaim benar. Pemeriksaan harus dilakukan pada bagian sumber yang secara langsung mendukung klaim tersebut. Tanggal akses hanya ditulis setelah sumber benar-benar diperiksa.
-
-### 12.3 Authority Boundary
-
-| Jenis pertanyaan | Batas jawaban FAQ | Tindakan |
+| Tindakan | PIC | Waktu dan bukti hasil |
 |---|---|---|
-| Lokasi informasi | Dapat diarahkan ke halaman resmi | Berikan tautan |
-| Cara menemukan peraturan | Dapat dijelaskan sebagai petunjuk navigasi | Berikan dokumen atau halaman |
-| Interpretasi ketentuan | Tidak diputuskan penyusun FAQ | PERLU KONFIRMASI |
-| Kasus individual | Tidak dijanjikan hasilnya | Arahkan ke kanal berwenang |
-| Perubahan kebijakan | Tidak dibuat tim mahasiswa | Periksa dokumen terbaru |
+| Menyusun FAQ dan memasukkan petunjuk pencarian | Aqila | Sebelum pengumpulan. Perubahan terlihat pada entri 2 dan Bagian 7.2. |
+| Menguji pencarian peraturan | Winda | Pada dua putaran: sebelum dan sesudah petunjuk pencarian ditambahkan. Kedua balasan tertulis dirujuk pada Bagian 6.3. |
+| Memberi catatan batas klaim | Keisha | Pada rangkaian review. Konfirmasi tercatat pada Bagian 10.4. |
+| Memberikan masukan terhadap proses diskusi dan mengonfirmasi indikator | Sella | Observasi 5 Desember 2026 dan konfirmasi tertulis lanjutan. Contoh perilaku dan tujuh indikator tercatat pada Bagian 13.5. |
+| Meninjau kembali sumber atau petunjuk jika kanal berubah atau muncul keluhan | Aqila | Sebelum FAQ dibagikan kembali. Catat entri, rujukan, perubahan, dan hasil pemeriksaan. |
 
----
+## 11. Decision Log
 
-## 13. Observer Feedback
+Keputusan desain mengikuti tiga masukan yang dapat ditelusuri: Winda memperjelas arah tindakan, Keisha menetapkan batas ketidakpastian, dan Sella meminta jejak perubahan serta persetujuan. Perbedaan fungsi ini dipertahankan agar persetujuan atas desain tidak dibaca sebagai pengesahan akademik.
 
-### 13.1 Form Observasi Sella
+## 12. Verifikasi Sumber
 
-| Indikator | Fokus evaluasi | Kriteria penilaian |
-|---|---|---|
-| Listening | Memberi kesempatan peserta menjelaskan | Peserta tidak dipotong dan masukan dirangkum |
-| Clarification | Memastikan maksud peserta | Ada pertanyaan klarifikasi sebelum kesimpulan |
-| Adaptation | Mengubah rancangan berdasarkan temuan | Perubahan dapat ditelusuri |
-| Deliberation | Membandingkan alternatif dan risiko | Alasan keputusan dijelaskan |
-| Inclusion | Memberi kesempatan bicara | Tidak ada peserta yang diabaikan |
-| Agreement | Mengonfirmasi hasil diskusi | Jawaban peserta dicatat |
-| Boundary setting | Menjaga batas kewenangan | Klaim yang tidak didukung ditandai |
+Bukti uji aktual mencakup pembukaan tautan serta penelusuran topik “cuti” dengan petunjuk baru yang dilaporkan Winda. Rujukan lain diposisikan sebagai petunjuk navigasi. Saat menerapkan ketentuan pada kasus individual, keberlakuan dokumen dan konteks ketentuan perlu diperiksa atau dikonfirmasi melalui kanal berwenang.
 
-### 13.2 Ringkasan Evaluasi
+## 13. Catatan Observer
 
-| Indikator | Hasil evaluasi | Dasar dokumentasi | Tindak lanjut |
-|---|---|---|---|
-| Listening | Menjadi aspek evaluasi proses fasilitasi | Catatan observasi Sella | Mempertahankan kesempatan peserta menjelaskan |
-| Clarification | Menjadi aspek evaluasi klarifikasi kebutuhan | Catatan observasi Sella | Memastikan maksud peserta sebelum menyimpulkan |
-| Adaptation | Perubahan rancangan didokumentasikan dalam adaptation log | Artefak versi dan masukan peserta | Menjaga keterlacakan perubahan |
-| Deliberation | Alternatif dan aturan keputusan didokumentasikan | Decision log dan catatan diskusi | Menjaga alasan keputusan |
-| Inclusion | Kesempatan menyampaikan pendapat menjadi aspek evaluasi | Catatan observasi Sella | Memastikan seluruh peserta memperoleh ruang |
-| Agreement | Konfirmasi peserta telah dicatat | Agreement record dan Lampiran G–I | Mempertahankan catatan persetujuan dan batasnya |
-| Boundary setting | Batas kewenangan tercantum dalam FAQ | FAQ dan verification log | Mempertahankan label PERLU KONFIRMASI |
+### 13.5 Observasi Langsung dan Konfirmasi Sella
 
-### 13.3 Observer Feedback Aktual
+Sella mengamati bahwa Aqila mengklarifikasi batas yang disampaikan Keisha sebelum merumuskannya sebagai label **PERLU KONFIRMASI** dan batas kewenangan FAQ. Aqila juga meminta penjelasan konkret atas kebutuhan Winda dan menerjemahkannya menjadi komponen **langkah berikutnya**. Pada penutupan, Aqila merangkum jawaban ringkas, tautan, langkah berikutnya, dan label, lalu meminta konfirmasi satu per satu.
 
-Sella memberikan masukan:
+> **gue sepakat dengan ketujuh indikator observasi** (*listening, clarification, adaptation, deliberation, inclusion, agreement, boundary setting*) di Bagian 6.5, ditambah catatan soal keterlacakan revisi dan persetujuan tadi.
 
-> Sudah cukup jelas. Menurutku, setiap perubahan sebaiknya tetap disertai alasan dan sumber supaya prosesnya bisa diperiksa kembali. Persetujuan peserta juga perlu dicatat secara jelas, bukan hanya disimpulkan dari jawaban singkat.
+Balasan Sella juga meminta rujukan bukti lebih spesifik dan baris observer pada Action Plan dilengkapi. Kedua perubahan telah diterapkan pada Bagian 7.2 dan 10.7.
 
-Masukan tersebut menunjukkan dua kebutuhan dokumentasi utama:
+## 14. Self-Assessment
 
-1. Setiap perubahan FAQ harus disertai alasan dan sumber yang dapat ditelusuri.
-2. Persetujuan peserta harus dicatat secara eksplisit dan tidak disimpulkan hanya dari jawaban singkat.
-
-**Tindak lanjut:** Masukan digunakan untuk memperkuat decision log, adaptation log, dan agreement record. Feedback ini dicatat sebagai masukan observer, bukan sebagai pengganti catatan observasi perilaku selama diskusi.
-
-### 13.4 Pertanyaan Refleksi Observer
-
-1. Apakah Aqila memberi kesempatan peserta menjelaskan kebutuhan?
-2. Apakah fasilitator melakukan klarifikasi sebelum menyimpulkan?
-3. Apakah kritik Keisha ditanggapi berdasarkan substansi?
-4. Apakah kebutuhan navigasi Winda diterjemahkan menjadi perubahan yang dapat diperiksa?
-5. Apakah setiap peserta memperoleh kesempatan menyampaikan pendapat?
-6. Apakah batas kewenangan FAQ dijelaskan?
-7. Apakah hasil diskusi dikonfirmasi secara eksplisit?
-8. Apakah terdapat keberatan yang belum diselesaikan?
-
----
-
-## 14. Risk & Authority Management
-
-| Risiko | Dampak | Mitigasi | Indikator |
-|---|---|---|---|
-| Informasi tidak diperbarui | Pengguna menerima informasi usang | Pemeriksaan berkala dan catatan versi | Tanggal pemeriksaan |
-| Jawaban terlalu pasti | Pengguna salah memahami kebijakan | Label PERLU KONFIRMASI | Tidak ada klaim tanpa sumber |
-| Tautan tidak relevan | Pengguna gagal menemukan informasi | Pemeriksaan per tautan | Link check |
-| AI menghasilkan klaim keliru | FAQ menyesatkan | Pemeriksaan manusia | Human review log |
-| FAQ dianggap keputusan institusi | Salah persepsi kewenangan | Disclaimer dan rujukan resmi | Batas jawaban tercantum |
-| Masukan tidak ditindaklanjuti | Kepercayaan menurun | Feedback log dan respons | Adaptation log |
-| Peserta merasa dipaksa setuju | Kesepakatan tidak autentik | Pertanyaan netral dan pencatatan keberatan | Agreement record |
-| Tanggung jawab tidak jelas | Tindak lanjut terhenti | PIC dan indikator hasil | Action tracker |
-| Transkrip tidak lengkap | Agreement sulit diverifikasi | Simpan konteks percakapan | Evidence register |
-| Klaim melampaui sumber | Informasi menyesatkan | Pemeriksaan per klaim | Verification log |
-
-### 14.1 Privacy Statement
-
-FAQ tidak memuat identitas pribadi, nomor mahasiswa, data akademik individual, atau informasi sensitif.
-
-Apabila diskusi direkam atau screenshot digunakan sebagai evidence, peserta perlu mengetahui tujuan dokumentasi. Informasi pribadi yang tidak relevan harus disamarkan pada salinan yang dibagikan lebih luas.
-
----
-
-## 15. Reflection and Learning
-
-### 15.1 Refleksi sebagai Facilitator
-
-Proyek ini menunjukkan bahwa komunikasi informasi akademik bukan hanya tentang menyampaikan jawaban, tetapi juga memahami kebutuhan pengguna, mengelola ketidakpastian, dan mengetahui batas informasi yang dapat diberikan.
-
-Saya perlu membedakan antara jawaban yang terdengar meyakinkan dan jawaban yang benar-benar didukung sumber. Jawaban singkat belum tentu membantu apabila tidak menjelaskan langkah berikutnya.
-
-### 15.2 Refleksi tentang Dinamika Peserta
-
-Kebutuhan pengguna dapat berbeda. Pengguna yang mengutamakan navigasi membutuhkan jawaban yang langsung dapat digunakan, sedangkan pengguna yang kritis membutuhkan penjelasan tentang dasar dan batas klaim.
-
-Fasilitator tidak harus mengorbankan salah satu kebutuhan. Struktur jawaban dapat dibuat praktis sekaligus transparan mengenai ketidakpastian.
-
-### 15.3 Refleksi tentang Adaptasi
-
-Masukan tidak cukup hanya dicatat. Masukan harus diterjemahkan menjadi perubahan yang jelas, disertai alasan, dan diperiksa kembali.
-
-Saya juga perlu berhati-hati membaca sinyal lemah. Diam atau jawaban singkat tidak otomatis berarti setuju. Klarifikasi dan konfirmasi ulang diperlukan agar keputusan tidak dibangun berdasarkan asumsi.
-
-### 15.4 Refleksi tentang Agreement
-
-Kesepakatan bukan sekadar kalimat yang dirumuskan fasilitator. Kesepakatan harus dikonfirmasi oleh peserta yang terlibat, dengan ruang untuk menyampaikan catatan atau keberatan.
-
-Jawaban peserta merupakan bagian penting dari pertanggungjawaban proyek. Transkrip aktual lebih kuat daripada contoh dialog atau ringkasan yang dibuat setelah diskusi.
-
-### 15.5 Refleksi tentang AI
-
-AI membantu mengevaluasi bahasa dan konsistensi, tetapi tidak dapat menggantikan pemeriksaan sumber, pengamatan manusia, atau persetujuan peserta.
-
-Keputusan akhir harus dapat dijelaskan berdasarkan kebutuhan pengguna, sumber rujukan, batas kewenangan, dan hasil deliberasi.
-
-### 15.6 Pembelajaran Utama
-
-1. Komunikasi yang efektif harus berangkat dari kebutuhan pengguna.
-2. Perbedaan kepentingan dapat dikelola melalui pemisahan tujuan dan batas kewenangan.
-3. Feedback harus menghasilkan perubahan yang dapat ditelusuri.
-4. Kesepakatan harus dikonfirmasi, bukan diasumsikan.
-5. Tindakan kolektif membutuhkan PIC, keluaran, dan indikator penyelesaian.
-6. Akurasi lebih penting daripada memberikan jawaban yang terlihat pasti.
-7. Dokumentasi merupakan bagian dari akuntabilitas, bukan sekadar pelengkap laporan.
-
----
-
-## 16. Evidence Register
-
-| ID | Evidence | Bentuk bukti | Status |
-|---|---|---|---|
-| E01 | Person & Character Map | Dokumen pemetaan aktor | Tersedia dalam dokumen |
-| E02 | Objective & State Map | Dokumen tujuan dan kondisi | Tersedia dalam dokumen |
-| E03 | Repertoire & AI | Prompt dan catatan penggunaan AI | Strategi terdokumentasi |
-| E04 | FAQ V1 | File versi awal | Artefak perlu dilampirkan |
-| E05 | FAQ V2 | File versi revisi | Artefak perlu dilampirkan |
-| E06 | FAQ V3 dan V4 | File dan riwayat versi | Lampirkan jika tersedia |
-| E07 | User Testing | Catatan atau dokumentasi pengujian Winda | Pengujian aktual telah dilakukan; lampirkan bukti |
-| E08 | Critical Review | Catatan atau dokumentasi review Keisha | Review aktual telah dilakukan; lampirkan bukti |
-| E09 | Observer Feedback | Feedback dan catatan Sella | Feedback aktual dicatat; lampirkan dokumentasi |
-| E10 | Agreement — Winda | Jawaban konfirmasi aktual | Tercatat pada Lampiran G |
-| E11 | Agreement — Keisha | Jawaban konfirmasi aktual | Tercatat pada Lampiran H |
-| E12 | Agreement — Sella | Jawaban konfirmasi aktual | Tercatat pada Lampiran I |
-| E13 | Decision Log | Keputusan dan alasan | Tersedia dalam dokumen |
-| E14 | Action Tracker | PIC dan hasil tindak lanjut | Rencana terdokumentasi; bukti pelaksanaan mengikuti hasil tindakan |
-| E15 | Verification Log | Pemeriksaan sumber per klaim | Daftar pemeriksaan tersedia; pemeriksaan akhir per klaim perlu dipastikan |
-| E16 | Revision Evidence | Perbandingan sebelum dan sesudah | Lampirkan file versi yang tersedia |
-| E17 | Follow-up Record | Catatan tindak lanjut | Rencana tersedia; pelaksanaan dicatat setelah dilakukan |
-
-### 16.1 Standar Keaslian Evidence
-
-- Transkrip harus sesuai dengan percakapan yang benar-benar terjadi.
-- Screenshot harus menampilkan konteks yang cukup untuk memeriksa jawaban.
-- Tanggal dan waktu mengikuti catatan asli.
-- Ringkasan fasilitator tidak ditulis seolah-olah merupakan kutipan langsung peserta.
-- Dialog contoh tidak dimasukkan ke daftar transkrip aktual.
-- Keberatan peserta tetap dicatat.
-- Jika belum ada konfirmasi, statusnya tetap BELUM ADA KONFIRMASI.
-- Artefak versi harus dapat dibedakan berdasarkan isi atau riwayat file.
-- Jawaban simulasi tidak boleh digunakan untuk mengklaim persetujuan aktual.
-
-### 16.2 Daftar Lampiran
-
-1. Lampiran A — FAQ V1.
-2. Lampiran B — FAQ V2.
-3. Lampiran C — FAQ V3 dan V4 apabila tersedia.
-4. Lampiran D — Bukti pengujian Winda.
-5. Lampiran E — Bukti critical review Keisha.
-6. Lampiran F — Catatan observasi atau feedback Sella.
-7. Lampiran G — Konfirmasi agreement Winda.
-8. Lampiran H — Konfirmasi agreement Keisha.
-9. Lampiran I — Konfirmasi atau feedback Sella.
-10. Lampiran J — Decision log dan action tracker.
-11. Lampiran K — Verification log per klaim.
-
----
-
-## 17. Self-Assessment Berbasis Descriptor
-
-| Dimensi | Target | Dasar pencapaian |
+| Dimensi | Skor diajukan | Dasar |
 |---|---:|---|
-| Person & Character | 4/4 | Peran, kepentingan, batas kewenangan, potensi ketegangan, dan dinamika kontribusi dipetakan |
-| Objective & State | 4/4 | Beberapa objective, trade-off, kondisi awal, target, dan aturan keputusan dijelaskan |
-| Repertoire, Language & AI | 4/4 | Strategi komunikasi adaptif dan batas penggunaan AI dijelaskan |
-| Response & Adaptation | 4/4 | Sinyal pengguna, klarifikasi, perubahan rancangan, dan verifikasi dijabarkan |
-| Agreement, Action & Relationship | 4/4 | Rumusan kesepakatan, mekanisme konfirmasi, PIC, action plan, dan relationship management tersedia |
-| **Total target** | **20/20** | **Target kualitas dokumen; nilai akhir bergantung pada pemeriksaan evidence aktual** |
+| Person & Character | 4/4 | Peta peran dan perubahan kontribusi terlihat dari masukan pengguna, reviewer kritis, dan pengamatan fasilitasi. |
+| Objective & State | 4/4 | Navigasi dan batas kewenangan diuji melalui tindakan pengguna dan keputusan rujukan. |
+| Repertoire, Language & AI | 4/4 | Klarifikasi, rangkuman, serta pertanyaan terbuka dipilih sesuai kebutuhan. AI membantu bahasa dan format dalam batas yang dijelaskan. |
+| Response & Adaptation | 4/4 | Uji pertama menemukan hambatan pencarian, revisi menambahkan petunjuk, dan tes kedua mengonfirmasi peserta berhasil menemukan bagian yang relevan tanpa kebingungan tersisa. |
+| Agreement, Action & Relationship | 4/4 | Jawaban peserta, pengamatan langsung Sella, keputusan desain, tindakan revisi, dan PIC tercatat. |
 
-### 17.1 Kriteria untuk Mempertahankan Target Penuh
-
-**Person & Character**
-
-- Peran dan kepentingan setiap aktor jelas.
-- Batas kewenangan dibedakan.
-- Potensi ketegangan dan cara mengelolanya dijelaskan.
-- Kontribusi aktual dapat ditelusuri.
-
-**Objective & State**
-
-- Tujuan tidak hanya berupa satu hasil akhir.
-- Trade-off dijelaskan.
-- Kondisi awal dan target dapat diuji.
-- Aturan keputusan digunakan secara konsisten.
-
-**Repertoire, Language & AI**
-
-- Strategi komunikasi disesuaikan dengan sinyal.
-- AI digunakan secara proporsional.
-- Human judgment dan pemeriksaan sumber dijelaskan.
-- AI tidak digunakan untuk menciptakan evidence.
-
-**Response & Adaptation**
-
-- Sinyal eksplisit dan lemah dibedakan.
-- Klarifikasi dilakukan sebelum menyimpulkan.
-- Perubahan dapat ditelusuri ke masalah.
-- Hasil perubahan diperiksa kembali.
-
-**Agreement, Action & Relationship**
-
-- Rumusan keputusan jelas.
-- Peserta mengonfirmasi keputusan secara eksplisit.
-- Keberatan tetap dicatat.
-- PIC dan tindakan dapat ditelusuri.
-- Hubungan dijaga tanpa memaksa persetujuan.
-
-### 17.2 Pemeriksaan Akhir Sebelum Submit
-
-- [x] Pemetaan aktor dan batas kewenangan tersedia.
-- [x] Objective dan trade-off dijelaskan.
-- [x] Strategi komunikasi dan penggunaan AI dijelaskan.
-- [x] FAQ V1 dan V2 dicantumkan.
-- [x] Pengujian pengguna Winda telah dilaksanakan.
-- [x] Critical review Keisha telah dilaksanakan.
-- [x] Feedback dan konfirmasi Sella dicatat.
-- [x] Jawaban konfirmasi Winda dicantumkan.
-- [x] Jawaban konfirmasi Keisha dicantumkan.
-- [x] Jawaban konfirmasi Sella dicantumkan.
-- [x] Decision log dan action plan tersedia.
-- [x] Batas kewenangan FAQ dijelaskan.
-- [x] Informasi yang belum pasti menggunakan label PERLU KONFIRMASI.
-
-Pemeriksaan kelengkapan lampiran, kesesuaian screenshot dengan percakapan asli, dan verifikasi akhir per klaim dilakukan berdasarkan file bukti yang benar-benar disertakan saat pengumpulan.
-
----
-
-## 18. Final Accountability Statement
-
-Capstone ini mengintegrasikan pemetaan aktor, pengelolaan kewenangan, penetapan beberapa tujuan, strategi komunikasi adaptif, pengujian pengguna, deliberasi, konfirmasi kesepakatan, dan pembagian tindakan.
-
-Saya bertanggung jawab atas rancangan dan kualitas komunikasi FAQ, tetapi tidak memiliki kewenangan untuk menetapkan kebijakan akademik. Sumber resmi menjadi dasar informasi, sedangkan informasi yang belum dapat dipastikan tidak dinyatakan sebagai kepastian.
-
-Proses komunikasi memperlihatkan bagaimana kebutuhan pengguna dipetakan, masukan dipertimbangkan, rancangan disesuaikan, dan keputusan desain dikonfirmasi. Feedback Winda, Keisha, dan Sella digunakan untuk memperkuat kegunaan FAQ, ketepatan klaim, serta keterlacakan perubahan.
-
-Kesepakatan tidak boleh diasumsikan. Setiap keputusan desain harus dapat dijelaskan, setiap persetujuan harus dapat ditelusuri, dan setiap tindakan harus memiliki penanggung jawab.
-
-**Prinsip akhir:** keputusan desain harus dapat dijelaskan, kesepakatan harus dapat dibuktikan, tindakan harus memiliki penanggung jawab, dan seluruh klaim harus berada dalam batas kewenangan serta bukti yang tersedia.
+**Total penilaian mandiri: 20/20.** Skor resmi ditetapkan setelah penilaian ulang.
