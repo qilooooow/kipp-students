@@ -285,7 +285,7 @@ Review lanjutan telah diterima. Persetujuan prinsip dan tindakan setelah review 
 | E03 | Workflow revisi untuk review | Lampiran A memuat kriteria segmentasi, urutan tindakan, dan keputusan status. |
 | E04 | Draft one-pager | Lampiran B memuat materi siap ditinjau untuk segmen UMKM ritel. |
 | E05 | Log revisi dan pemeriksaan skenario | Lampiran C mencatat perubahan yang diterapkan pada dokumen dan hasil pemeriksaan menggunakan dummy data. |
-| E06 | Review lanjutan dan kewenangan |  Balasan reviewer, persetujuan prinsip dry-run, dan batas kewenangan tercantum pada Lampiran D. |
+| E06 | Review lanjutan dan persetujuan pilot |  Balasan reviewer dan persetujuan prinsip dry-run tercantum pada Lampiran D. Keputusan tertulis Pengelola atas pilot tercantum pada Lampiran G. |
 
 ## 11. Evaluasi Hasil dan Pembelajaran
 
@@ -359,7 +359,7 @@ Review eksternal dari Koordinator Business Development Inkubator IT ITB mengiden
 
 Ketiga masukan tersebut menjadi dasar revisi melalui pendekatan segmentasi prioritas, follow-up H+3 dan H+7, serta one-pager yang berorientasi pada manfaat bisnis.
 
-Hasil evaluasi ini memperlihatkan proses penerimaan feedback, analisis masalah, dan adaptasi keputusan. Review lanjutan menghasilkan persetujuan prinsip untuk dry-run setelah revisi minor. Saya memasukkan revisi dan memeriksa alur dengan kasus dummy. Koordinator telah meninjau hasil lima kasus dummy dan menyatakan workflow layak diajukan untuk pilot setelah detail log dilengkapi. Persetujuan pilot eksternal merupakan tahap berikutnya.
+Hasil evaluasi ini memperlihatkan proses penerimaan feedback, analisis masalah, dan adaptasi keputusan. Review lanjutan menghasilkan persetujuan prinsip untuk dry-run setelah revisi minor. Saya memasukkan revisi dan memeriksa alur dengan kasus dummy. Koordinator telah meninjau hasil lima kasus dummy dan menyatakan workflow layak diajukan untuk pilot setelah detail log dilengkapi. Pengelola kemudian menerbitkan persetujuan pilot eksternal bersyarat sebagaimana dicatat di Lampiran G.
 
 ---
 
@@ -456,6 +456,30 @@ Koordinator juga memeriksa H+3, H+7, dan batas 14 hari untuk On Hold. Saya melen
 | Batas data | Catat informasi kontak bisnis, status komunikasi, dan ringkasan kebutuhan yang relevan. Sesi awal tidak meminta data transaksi, informasi pelanggan, atau akses sistem. |
 | Kriteria evaluasi | Setiap lead memiliki PIC, kanal, tanggal, status, dan alasan keputusan. Follow-up dilakukan sesuai jadwal atau dihentikan jika respons lead menuntut perubahan. |
 
+## Lampiran G — Keputusan Tertulis Pengelola atas Pilot Eksternal
+
+Pengelola Inkubator IT ITB menyampaikan keputusan berikut setelah meninjau dokumen workflow, hasil pemeriksaan yang telah dikoordinasikan dengan Koordinator BD, pembagian peran, dan batas penggunaan data:
+
+> Usulan pelaksanaan **pilot terbatas workflow Business Development dinyatakan DISETUJUI DENGAN SYARAT**, dengan ketentuan lingkup sebagai berikut:
+
+| Aspek | Ketentuan yang disetujui |
+|---|---|
+| Target dan kuota | Maksimal tiga calon mitra UMKM ritel dengan 1–3 cabang, perputaran barang cepat, dan stok atau penjualan masih dicatat secara manual atau semi-digital. |
+| Periode | 14 hari kalender, 14–27 Desember 2026. |
+| PIC dan kewenangan | Tim BD mengirim penawaran, melakukan follow-up H+3/H+7, dan mencatat aktivitas. Tim Teknis mendampingi validasi kelayakan. Koordinator BD memantau dan mengevaluasi hasil. |
+| Batas data | Nama usaha, nama dan kontak bisnis PIC, serta riwayat komunikasi. Pada penawaran awal dan needs assessment 15 menit, tim tidak meminta atau mengumpulkan data transaksi maupun data operasional sensitif. |
+
+### Syarat pelaksanaan dan bukti yang dihasilkan
+
+| Ketentuan Pengelola | Tanggung jawab dan bukti |
+|---|---|
+| Konfirmasi batas solusi bersama Tim Teknis sebelum kontak pertama. | Tim BD dan Tim Teknis mendokumentasikan cakupan yang siap diuji dan batas klaim atau komitmen kepada calon mitra. |
+| Gunakan materi revisi yang disetujui dan kanal resmi. | Tim BD menggunakan one-pager revisi melalui WhatsApp Bisnis atau email resmi serta mencantumkan identitas Inkubator IT ITB. |
+| Catat aktivitas pada hari yang sama dan patuhi stop rule. | Tim BD mencatat setiap pengiriman pesan, follow-up, dan perubahan status di tracker. Jika calon mitra menyatakan tidak berminat, komunikasi dihentikan dan status Not Interested dicatat. |
+| Serahkan laporan evaluasi setelah periode uji. | Tim BD menyiapkan rekap komunikasi dan evaluasi setiap lead yang dihubungi dalam kuota pilot untuk Koordinator BD dan Pengelola. |
+
+Keputusan ini menunjukkan perubahan state dari **layak diajukan** pada review koordinator menjadi **disetujui dengan syarat** oleh Pengelola. Bukti pada tahap ini mencakup revisi workflow, pemeriksaan lima kasus dummy, review koordinator, dan otorisasi tertulis untuk pilot dalam lingkup yang ditetapkan. Penyelesaian persyaratan sebelum outreach, komunikasi dengan calon mitra, serta hasil pilot dicatat secara terpisah setelah pelaksanaan.
+
 ## Sintesis untuk Penilaian Ulang
 
 ### 1. Person & Character — 4/4
@@ -469,7 +493,7 @@ Saya memetakan kepentingan berdasarkan masukan dan fungsi tiap pihak. Pada revie
 | Review awal | Mendapat masukan yang dapat diterjemahkan menjadi perubahan dokumen. Minimum satu masukan spesifik. | Tercapai. Koordinator memberi tiga catatan tentang segmen, follow-up, dan bahasa penawaran. |
 | Review lanjutan | Meminta keputusan atas ketiga revisi dan memperjelas kewenangan. Target lanjutan adalah izin uji terbatas. | Tercapai pada lingkup persetujuan prinsip setelah pemolesan minor. Lampiran D mencatat tanggapan per aspek, pembagian peran, dan batas kewenangan. |
 | Pemeriksaan internal | Memeriksa pilihan status dan tindakan berikutnya pada lima kasus dummy, termasuk respons cepat, respons terlambat, penundaan, tanpa respons, dan penolakan. | Kelima kasus menghasilkan status dan tindakan yang selaras dengan workflow. Pemeriksaan ini menguji aturan keputusan pada naskah. |
-| Gerbang menuju pilot | Mengajukan hasil uji untuk review koordinator dan pemeriksaan kelayakan oleh Tim Teknis, lalu meminta keputusan kepada pihak berwenang. | Persetujuan prinsip yang tersedia mencakup dry-run. Kesediaan calon mitra dan keputusan pilot belum menjadi hasil kegiatan ini. |
+| Gerbang menuju pilot | Mengajukan hasil uji untuk review koordinator dan pemeriksaan kelayakan oleh Tim Teknis, lalu meminta keputusan kepada pihak berwenang. | Setelah dry-run ditinjau, Pengelola memberikan persetujuan tertulis bersyarat untuk pilot eksternal. Kesediaan calon mitra dan hasil pelaksanaan belum dicatat. |
 
 ### 3. Repertoire, Language & AI — 4/4
 
@@ -483,6 +507,6 @@ Masukan awal mengubah tiga bagian rancangan, yaitu fokus segmen, tenggat follow-
 
 ### 5. Agreement, Action & Relationship — 4/4
 
-Bukti persetujuan adalah balasan tertulis koordinator bahwa dry-run dengan dummy data pada prinsipnya disetujui setelah pemolesan minor. Tim BD memiliki tanggung jawab menyiapkan alur, materi, dan log. Koordinator meninjau hasil, sedangkan Tim Teknis mendampingi apabila skenario memasuki eskalasi. Tindakan yang sudah tercatat meliputi revisi minor pada kedua artefak dan pemeriksaan internal lima kasus dengan status serta langkah berikutnya. Hasil pemeriksaan tersebut menjadi bahan review koordinator. Pilot eksternal memerlukan persetujuan Koordinator BD bersama Pengelola/Pimpinan Inkubator IT ITB dan validasi kelayakan Tim Teknis.
+Bukti persetujuan adalah balasan tertulis koordinator bahwa dry-run dengan dummy data pada prinsipnya disetujui setelah pemolesan minor. Tim BD memiliki tanggung jawab menyiapkan alur, materi, dan log. Koordinator meninjau hasil, sedangkan Tim Teknis mendampingi apabila skenario memasuki eskalasi. Tindakan yang sudah tercatat meliputi revisi minor pada kedua artefak dan pemeriksaan internal lima kasus dengan status serta langkah berikutnya. Hasil pemeriksaan tersebut menjadi bahan review koordinator. Koordinator telah mereview hasil uji dan merekomendasikan pengajuan pilot. Pengelola telah menyetujui pilot dengan syarat, termasuk konfirmasi batas solusi dengan Tim Teknis sebelum outreach.
 
-**Total penilaian mandiri yang diajukan: 20/20.** Pengajuan ini didasarkan pada review tertulis, artefak yang direvisi, persetujuan prinsip dalam lingkup yang jelas, log pemeriksaan dummy, serta review tertulis koordinator yang menyatakan workflow layak diajukan untuk persetujuan pilot setelah log dilengkapi. Skor resmi ditetapkan oleh assessor.
+**Total penilaian mandiri yang diajukan: 20/20.** Pengajuan ini didasarkan pada review tertulis, artefak yang direvisi, persetujuan prinsip dalam lingkup yang jelas, log pemeriksaan dummy, review tertulis koordinator, dan persetujuan formal bersyarat dari Pengelola untuk pilot eksternal pada Lampiran G. Skor resmi ditetapkan oleh assessor.
