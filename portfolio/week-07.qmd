@@ -1,524 +1,143 @@
-
 ---
 title: "Problem–Solution Interest Pitch"
 week: 7
-status: "Selesai"
+status: "Siap dinilai"
 self_score: "4"
 assessor_score: "—"
-description: "Evidence-based problem–solution fit, prototype demonstration, Interest signal, hidden concern, response adaptation, dan measurable agreement."
+description: "Interest pitch, demonstrasi prototype, walkthrough peserta, adaptasi mekanisme, dan komitmen review ulang."
 categories: [TAIDA, Interest]
 ---
 
-## Kompetensi Target
+## 1. Continuity dari Week 6
 
-Menghubungkan solution mechanism dengan problem, expected benefit, dan value yang relevan bagi target. Kompetensi ini dibuktikan melalui evidence tahap Attention, demonstrasi solusi, analisis response, identifikasi hidden concern, adaptation terhadap mekanisme solusi, serta assessment perubahan state dari Attention menuju Interest.
+Pada Week 6, saya memetakan potensi kesulitan memantau calon mitra ketika informasi follow-up tersebar di beberapa kanal. Dalam skenario awal, koordinator terbuka untuk memeriksa lima riwayat follow-up, tetapi masih mempertanyakan apakah keterlambatan berasal dari koordinasi internal atau dari respons calon mitra. Ia juga mempertimbangkan risiko bertambahnya beban administrasi.
 
-::: {.callout-note title="Konteks dan Batasan Evidence"}
-Portofolio ini merupakan rancangan role-play berdasarkan konteks Business Development di Inkubator IT ITB. Seluruh dialog target, hasil demonstrasi, dan agreement merupakan skenario simulasi, bukan klaim interaksi nyata. Prototype menggunakan dummy data dan belum diuji pada operasional organisasi.
-:::
+Saya menilai state awal sebagai **Attention**. Target sudah melihat relevansi isu, sementara manfaat tracker masih perlu ditunjukkan. Pemeriksaan lima riwayat merupakan rencana validasi awal. Walkthrough Week 7 menggunakan dummy data untuk menguji cara kerja prototype.
 
-## 1. Attention Evidence dan Continuity dari Minggu 6
+## 2. Person & Character
 
-Pada Minggu 6, saya mengidentifikasi potensi kurangnya visibilitas status follow-up calon mitra ketika informasi komunikasi tersebar di beberapa kanal.
+Target yang saya petakan adalah **Koordinator Business Development**. Ia berperan dalam memantau progres calon mitra, membagi tanggung jawab, dan menilai apakah suatu mekanisme layak dipertimbangkan untuk dipakai tim.
 
-Saya memilih Koordinator Business Development sebagai target karena memiliki relevance terhadap koordinasi calon mitra serta authority untuk mengevaluasi mekanisme kerja internal.
+Sebagai pengusul, saya perlu menunjukkan manfaat monitoring dan mempertimbangkan effort staf yang akan mengisi tracker. Asumsi awal saya adalah concern utama target berupa tambahan pekerjaan. Pertanyaan klarifikasi dalam latihan pitch membantu saya memetakan concern yang lebih spesifik, yaitu apakah informasi masih bisa dipercaya jika staf lupa memperbaruinya dan siapa yang bertanggung jawab mengonfirmasi statusnya.
 
-Pada tahap Attention, target dalam skenario menyampaikan dua keberatan utama:
+Untuk menguji prototype, seorang rekan mengambil sudut pandang koordinator dalam walkthrough. Perannya adalah mencoba alur, memberi feedback, dan menilai revisi. Keputusan untuk menyetujui pilot operasional tetap berada pada pihak yang berwenang.
 
-1. Koordinasi melalui chat masih dianggap cukup efektif.
-2. Penambahan tracker berpotensi meningkatkan beban administrasi anggota.
+## 3. Objective & State
 
-Target juga mengemukakan hipotesis alternatif bahwa keterlambatan follow-up dapat berasal dari respons calon mitra, bukan koordinasi internal.
-
-Saya kemudian mengadaptasi pendekatan dari menawarkan perbaikan menjadi mengusulkan validasi proses.
-
-Dalam skenario Minggu 6, target bersedia mempertimbangkan pemeriksaan lima riwayat follow-up tanpa langsung mengubah mekanisme kerja.
-
-**Evidence Attention:** Target bersedia mempertimbangkan evaluasi proses, tetapi belum menunjukkan ketertarikan terhadap solusi tertentu.
-
-**State akhir Minggu 6:** Attention validated, open to limited investigation.
-
-**Implikasi untuk Minggu 7:** Saya perlu menunjukkan bagaimana mekanisme solusi menjawab concern target tanpa menganggap bahwa masalah dan manfaat solusi sudah terbukti.
-
-## 2. Problem Validation dan Evidence Boundary
-
-### Problem Statement
-
-Bagaimana tim Business Development dapat memantau PIC, status komunikasi terakhir, dan next action calon mitra secara lebih mudah tanpa menambah beban administrasi yang tidak sebanding dengan manfaatnya?
-
-### Observation, Inference, dan Validation
-
-| Komponen | Penjelasan |
+| Objective | Indikator |
 |---|---|
-| Observation | Informasi calon mitra dapat tersimpan pada beberapa kanal komunikasi |
-| Observation | Monitoring membutuhkan informasi PIC, status, dan next action |
-| Inference | Penyebaran informasi berpotensi meningkatkan effort monitoring |
-| Inference | Ketidakjelasan next action berpotensi memengaruhi konsistensi follow-up |
-| Validation Needed | Apakah status dan PIC benar-benar sulit ditemukan? |
-| Validation Needed | Apakah keterlambatan berasal dari koordinasi internal atau respons mitra? |
-| Validation Needed | Apakah mekanisme tambahan memberikan manfaat lebih besar daripada effort input? |
+| Utama | Peserta memahami hubungan antara masalah follow-up, mekanisme tracker, dan manfaat bagi koordinator. |
+| Sekunder | Peserta menunjukkan bagian yang membantu dan bagian yang menambah effort atau risiko kesalahan. |
+| Minimum | Peserta mencoba tiga tugas dan memberi feedback yang spesifik. |
+| Target lanjutan | Peserta bersedia meninjau revisi pada waktu yang disepakati. |
 
-Saya belum memiliki data operasional yang membuktikan adanya keterlambatan akibat monitoring. Karena itu, saya tidak menggunakan klaim peningkatan produktivitas atau penurunan keterlambatan sebagai fakta.
+Saya menilai state dari perilaku yang dapat diamati. Melihat manfaat overview sambil mempertanyakan reliabilitas menunjukkan **Emerging Interest** dalam skenario pitch. Pada walkthrough aktual, peserta mencoba fitur, memberi usulan spesifik, dan bersedia mengecek revisi. Saya menilai respons tersebut sebagai **Interest with conditions** untuk melanjutkan evaluasi prototype.
 
-### Validation Plan
+## 4. Problem–Solution Fit
 
-Saya merancang pemeriksaan lima riwayat follow-up dengan indikator:
-
-- Kejelasan PIC.
-- Kemudahan menemukan status terakhir.
-- Kejelasan next action.
-- Ketepatan waktu tindak lanjut.
-- Penyebab keterlambatan internal atau eksternal.
-
-Lima riwayat digunakan sebagai eksplorasi awal, bukan sampel representatif seluruh aktivitas Business Development.
-
-## 3. Target Person, Character, dan Value
-
-**Target person:** Koordinator Business Development.
-
-**Character:** Pengambil keputusan operasional yang bertanggung jawab menjaga koordinasi dan efektivitas anggota.
-
-**Current state:** Attention validated, belum Interest terhadap solusi.
-
-**Primary concern:** Efektivitas monitoring tanpa meningkatkan beban administratif.
-
-**Potential hidden concern:** Konsistensi pembaruan data, kejelasan ownership, dan keandalan informasi.
-
-**Relationship objective:** Menunjukkan inisiatif yang konstruktif dengan tetap menghormati kewenangan koordinator.
-
-### Value bagi Target
-
-| Kebutuhan Target | Value yang Ditawarkan |
-|---|---|
-| Mengetahui perkembangan calon mitra | Overview status dalam satu tampilan |
-| Memastikan tanggung jawab jelas | PIC tercatat untuk setiap calon mitra |
-| Memantau tindak lanjut | Next action dan follow-up date terlihat |
-| Menghindari administrasi berlebihan | Input dibatasi pada informasi esensial |
-| Mengambil keputusan berdasarkan informasi | Waktu pembaruan dan status validitas terlihat |
-
-Saya tidak mengasumsikan bahwa seluruh value tersebut sudah terbukti. Tabel ini merupakan hipotesis manfaat yang akan diuji melalui demonstrasi dan feedback.
-
-## 4. Solution Hypothesis dan Problem–Solution Fit
-
-### Initial Solution Hypothesis
-
-Lightweight partnership tracker berbasis Google Sheets dapat meningkatkan visibilitas status follow-up melalui tampilan terpusat tanpa menggantikan komunikasi utama melalui chat.
-
-### Problem–Mechanism–Benefit–Value Map
-
-| Problem | Solution Mechanism | Expected Benefit | Value bagi Target |
+| Problem | Mekanisme | Manfaat yang diharapkan | Value bagi koordinator |
 |---|---|---|---|
-| Status tersebar | Centralized overview | Informasi lebih mudah ditemukan | Monitoring lebih praktis |
-| PIC tidak langsung terlihat | Dedicated PIC field | Ownership lebih jelas | Mengurangi kebutuhan klarifikasi |
-| Next action belum konsisten | Next action dan follow-up date | Tindak lanjut lebih terstruktur | Prioritas lebih mudah dipantau |
-| Potensi follow-up terlewat | Penanda tanggal tindak lanjut | Aktivitas yang perlu perhatian lebih terlihat | Mempermudah koordinasi |
-| Kekhawatiran workload | Minimal required fields | Input lebih sederhana | Mengurangi beban administratif |
+| Informasi follow-up tersebar | Satu tampilan berisi PIC, status, next action, dan tanggal follow-up | Informasi inti lebih mudah ditemukan | Koordinator dapat melihat siapa yang bertanggung jawab dan apa yang perlu dilakukan. |
+| Status lama berisiko dianggap masih berlaku | Last Updated dan indikator Verification | Data yang perlu diperiksa dapat dikenali | Koordinator tahu kapan perlu menghubungi PIC sebelum memakai status untuk keputusan. |
+| Update berpotensi menambah pekerjaan | Pembaruan difokuskan pada status, next action, tanggal follow-up, dan waktu pembaruan | Langkah input lebih terarah | Tim dapat menilai apakah manfaat monitoring sebanding dengan effort input. |
 
-### Falsifiable Hypothesis
+Hipotesis saya adalah tracker akan membantu monitoring jika peserta dapat menemukan informasi inti, membaca indikator verifikasi dengan benar, dan memperbarui satu baris dengan alur yang mudah dipahami. Walkthrough dengan dummy data menguji mekanisme tersebut tanpa menggunakan data calon mitra yang sebenarnya.
 
-Hipotesis dianggap mendapat dukungan awal apabila dalam walkthrough:
+## 5. Repertoire, Language & AI
 
-1. Target dapat menemukan PIC, status, dan next action pada dummy data tanpa membuka kanal komunikasi lain.
-2. Target memahami mekanisme pembaruan tanpa penjelasan berulang.
-3. Target menilai informasi yang ditampilkan relevan bagi monitoring.
-4. Target dapat mengidentifikasi potensi workload dan data reliability yang perlu diperbaiki.
+Saya menyiapkan pitch yang dimulai dari masalah kerja koordinator, dilanjutkan dengan demonstrasi mekanisme dan pertanyaan terbuka.
 
-Hipotesis belum dapat dinyatakan berhasil secara operasional sebelum diuji dengan anggota dan data yang diizinkan.
+> Kak, aku coba bikin tracker sederhana untuk melihat siapa yang pegang calon mitra, status terakhirnya apa, dan apa yang perlu dilakukan berikutnya. Chat tetap dipakai untuk komunikasi. Tracker ini jadi ringkasan untuk monitoring. Aku mau tunjukin satu contoh, lalu minta pendapat Kakak soal bagian yang membantu dan bagian yang bisa bikin update lebih ribet.
 
-## 5. Prototype Version 1
+Demonstrasi dirancang sekitar 90 detik. Saya membuka dengan konteks monitoring, menunjukkan satu baris calon mitra dan cara membaca kolom utama, lalu meminta peserta menilai kapan informasi bisa dipakai dan kapan harus dikonfirmasi. Pertanyaan lanjutan saya adalah, “Kalau statusnya sudah lama tidak diperbarui, siapa yang perlu dihubungi dan informasi apa yang perlu dicek?”
 
-Saya merancang prototype awal menggunakan struktur Google Sheets.
+AI digunakan untuk menyusun alternatif pitch, melatih pertanyaan klarifikasi, memeriksa hubungan problem–mechanism–benefit–value, dan merapikan dokumentasi. Hasil walkthrough dan komitmen review ulang diambil dari balasan tertulis peserta.
 
-| Potential Partner | PIC | Status | Last Contact | Next Action | Follow-up Date |
-|---|---|---|---|---|---|
-| Partner A | Staff 1 | Contacted | H-3 | Follow-up proposal | H+1 |
-| Partner B | Staff 2 | Waiting Response | H-5 | Confirm availability | H+2 |
-| Partner C | Staff 1 | Discussion | H-1 | Prepare meeting notes | H+3 |
+## 6. Response & Adaptation
 
-Seluruh informasi pada tabel merupakan dummy data.
+Prototype V1 menampilkan informasi dalam satu tabel. Keterbatasannya adalah koordinator belum bisa melihat usia data atau menentukan kapan perlu mengonfirmasi status.
 
-### Mechanism
+Saya memperbarui mekanisme pada V2 dengan menetapkan PIC sebagai pihak yang bertanggung jawab atas pembaruan, menambahkan kolom **Last Updated**, dan memberi indikator **Needs Verification** untuk tanggal kosong atau data yang terakhir diperbarui lebih dari tujuh hari. Ambang tujuh hari dipakai sebagai aturan demonstrasi. Indikator tersebut meminta konfirmasi kepada PIC sebelum informasi dipakai untuk keputusan.
 
-**Centralized Overview:** Informasi penting ditampilkan dalam satu tabel.
+Setelah walkthrough, peserta mengidentifikasi risiko operasional yang lebih spesifik. Ketikan bebas dapat menghasilkan istilah berbeda, indikator teks mudah terlewat saat jumlah baris meningkat, dan formula dapat tertimpa saat staf mengisi data. Saya menerapkan tiga perubahan pada tracker revisi berdasarkan feedback tersebut.
 
-**Standardized Status:** Status menggunakan kategori yang konsisten, seperti Contacted, Waiting Response, Discussion, Negotiation, dan Closed.
-
-**Clear Ownership:** PIC menunjukkan penanggung jawab setiap calon mitra.
-
-**Action Visibility:** Next action dan follow-up date menunjukkan langkah yang perlu dilakukan.
-
-**Monitoring:** Penanda visual dapat digunakan untuk menunjukkan tindak lanjut yang telah melewati tanggal rencana.
-
-### Prototype Limitation
-
-Prototype V1 belum memiliki mekanisme yang menjamin konsistensi pembaruan. Informasi yang terpusat belum tentu akurat apabila anggota tidak memperbarui status secara rutin.
-
-## 6. Interest Pitch dan Demonstration
-
-### Objective
-
-**Primary Objective:** Membangun Interest target dengan menunjukkan hubungan langsung antara problem, mechanism, benefit, dan value.
-
-**Secondary Objective:** Mengidentifikasi hidden concern dan menguji asumsi awal mengenai kebutuhan target.
-
-**Minimum Acceptable Outcome:** Target memberikan feedback spesifik terhadap mekanisme prototype.
-
-**Desired Outcome:** Target meminta melihat revisi atau menyetujui review lanjutan.
-
-### Interest Pitch
-
-> "Kak, kemarin kita sempat bahas soal monitoring follow-up calon mitra, terutama gimana caranya supaya status komunikasi lebih gampang dipantau tanpa nambah kerjaan anggota.
->
-> Aku coba buat prototype sederhana pakai Google Sheets. Ini bukan untuk mengganti komunikasi lewat chat, tapi lebih ke satu tampilan ringkas yang menunjukkan PIC, status terakhir, dan next action setiap mitra.
->
-> Misalnya Kakak mau tahu mitra mana yang masih waiting response atau siapa yang perlu follow-up minggu ini, informasinya bisa langsung terlihat.
->
-> Tapi aku juga belum tahu apakah manfaatnya sebanding dengan effort input. Jadi aku mau tunjukin mekanismenya sebentar dan minta feedback Kakak, terutama bagian yang membantu dan bagian yang justru berpotensi merepotkan."
-
-### Demonstration Script
-
-Demonstrasi dirancang berlangsung selama 90 detik.
-
-**Detik 0–20: Problem Connection**
-
-Saya mengingatkan target bahwa tujuan prototype adalah meningkatkan visibilitas informasi tanpa mengganti proses komunikasi utama.
-
-**Detik 20–45: Mechanism**
-
-Saya menunjukkan overview calon mitra, PIC, status, dan next action.
-
-**Detik 45–70: Benefit**
-
-Saya memperlihatkan bagaimana data dapat difilter berdasarkan status atau follow-up date.
-
-**Detik 70–90: Feedback Question**
-
-Saya menanyakan:
-
-> "Kalau dari tampilan ini, bagian mana yang menurut Kakak paling membantu, dan bagian mana yang justru berpotensi bikin kerja tim lebih ribet?"
-
-Pertanyaan tersebut digunakan untuk membuka eksplorasi concern, bukan sekadar memperoleh persetujuan.
-
-## 7. Response dan Hidden Concern
-
-### Simulated Response
-
-Target memberikan respons:
-
-> "Secara tampilan sebenarnya cukup membantu karena status mitra jadi lebih kelihatan. Tapi kalau anggota harus update chat dan tracker secara terpisah, nanti malah double work. Terus kalau ada yang lupa update, data di tracker bisa jadi nggak sesuai kondisi sebenarnya."
-
-Saya kemudian mengajukan pertanyaan klarifikasi:
-
-> "Berarti concern utamanya bukan cuma soal tambahan kerjaan, tapi juga apakah informasi di tracker bisa dipercaya untuk monitoring, ya Kak?"
-
-Target menjawab:
-
-> "Iya, betul. Kalau datanya nggak selalu update, justru kita bisa salah ambil keputusan."
-
-### Hidden Concern Analysis
-
-| Aspek | Initial Assumption | Revealed Concern |
+| Feedback | Perubahan yang diterapkan | Tujuan |
 |---|---|---|
-| Workload | Tracker menambah pekerjaan | Duplikasi input mengurangi konsistensi update |
-| Data Quality | Informasi terpusat mempermudah monitoring | Informasi yang tidak diperbarui dapat menyesatkan |
-| Ownership | PIC cukup ditampilkan | Harus jelas siapa yang memperbarui status |
-| Decision Making | Overview membantu pengambilan keputusan | Overview hanya berguna jika data dapat dipercaya |
+| Nama PIC dan istilah status rawan salah ketik atau tidak konsisten. | Dropdown pada kolom Status dan PIC. | Menstandarkan pilihan input pada baris contoh. |
+| Indikator Verification sulit dipindai jika jumlah baris meningkat. | Warna otomatis jingga muda untuk Needs Verification dan hijau muda untuk Current. | Memudahkan koordinator menemukan data yang perlu dicek. |
+| Kolom formula terlihat sama dengan kolom input. | Header dan warna dasar kolom Verification dibedakan secara visual. | Membantu staf mengenali kolom yang dihitung otomatis. Kolom tetap dapat diedit. |
 
-**Hidden concern utama: Data reliability dan update ownership.**
+Peserta juga mengusulkan kolom Notes. Saya mencatatnya untuk pertimbangan berikutnya agar penambahan konteks dapat dinilai terhadap effort input.
 
-Sebelum demonstrasi, saya menganggap beban administrasi sebagai concern utama.
+## 7. Hasil Walkthrough Aktual
 
-Setelah pertanyaan klarifikasi, saya memahami bahwa kekhawatiran target lebih mendasar: informasi yang mudah diakses tidak akan bermanfaat jika tidak akurat.
+Pada 13 Desember 2026, seorang rekan menguji tab **Prototype V2** dari sudut pandang koordinator tim. Ia menemukan informasi Partner A, menentukan langkah verifikasi untuk Partner C, lalu mencoba memperbarui baris Partner C.
 
-### Response Interpretation
-
-Respons target menunjukkan dua hal.
-
-Pertama, target mulai melihat manfaat mekanisme overview. Ini merupakan indikasi awal Interest.
-
-Kedua, target belum yakin bahwa mekanisme tersebut layak digunakan karena risiko data tidak konsisten.
-
-Saya menilai respons ini sebagai **Emerging Interest with concern**, bukan persetujuan implementasi.
-
-## 8. Response Adaptation
-
-Saya tidak mempertahankan prototype V1 setelah hidden concern teridentifikasi.
-
-Saya mengubah solution mechanism agar lebih menekankan minimal input, clear ownership, dan transparansi pembaruan data.
-
-### Adapted Response
-
-> "Iya Kak, aku setuju. Kalau tracker-nya nggak rutin di-update, malah bisa bikin kita salah baca progres mitra.
->
-> Berarti yang perlu kita perbaiki bukan cuma tampilan monitoring-nya, tapi juga cara update-nya supaya nggak double work.
->
-> Aku kepikiran bikin versi yang lebih sederhana. Jadi anggota cukup update informasi penting ketika ada perkembangan komunikasi, lalu ada PIC dan waktu pembaruan yang jelas.
->
-> Kita juga bisa kasih penanda kalau informasi sudah lama belum diperbarui, supaya statusnya nggak langsung dianggap masih valid.
->
-> Kalau aku revisi ke arah itu, menurut Kakak apakah lebih sesuai dengan kebutuhan tim?"
-
-### Adaptation pada Solution Mechanism
-
-**Adaptation 1 — Minimal Required Input**
-
-Saya membatasi pembaruan rutin pada tiga informasi utama:
-
-- Current Status.
-- Next Action.
-- Follow-up Date.
-
-PIC ditentukan ketika calon mitra pertama kali dicatat dan diperbarui hanya jika terjadi perubahan penanggung jawab.
-
-**Adaptation 2 — Clear Update Ownership**
-
-Setiap calon mitra memiliki PIC yang bertanggung jawab atas pembaruan informasi.
-
-**Adaptation 3 — Last Updated Indicator**
-
-Prototype menambahkan waktu pembaruan terakhir agar target dapat mengetahui apakah informasi masih baru atau perlu dikonfirmasi.
-
-**Adaptation 4 — Data Reliability Boundary**
-
-Status yang sudah lama tidak diperbarui diberi penanda "Needs Verification", bukan langsung dianggap sebagai informasi terbaru.
-
-Penanda tersebut tidak membuktikan bahwa data salah, tetapi menunjukkan perlunya konfirmasi.
-
-## 9. Prototype Version 2
-
-### Revised Prototype
-
-| Partner | PIC | Status | Next Action | Follow-up Date | Last Updated | Verification |
-|---|---|---|---|---|---|---|
-| Partner A | Staff 1 | Waiting Response | Confirm proposal | H+1 | H-1 | Current |
-| Partner B | Staff 2 | Discussion | Schedule meeting | H+2 | H-2 | Current |
-| Partner C | Staff 1 | Negotiation | Review terms | H+3 | H-8 | Needs Verification |
-
-Seluruh data merupakan dummy data. Status verifikasi digunakan untuk mendemonstrasikan mekanisme, bukan menggambarkan kondisi mitra sebenarnya.
-
-### Before–After Comparison
-
-| Aspek | Prototype V1 | Prototype V2 |
-|---|---|---|
-| Primary Focus | Centralized visibility | Reliable and lightweight monitoring |
-| Data Input | Beberapa kolom diperbarui | Tiga kolom utama saat terdapat perkembangan |
-| Ownership | PIC ditampilkan | PIC bertanggung jawab atas pembaruan |
-| Data Freshness | Tidak terlihat | Last updated indicator |
-| Data Reliability | Belum ada mekanisme verifikasi | Needs Verification flag |
-| Target Value | Kemudahan menemukan informasi | Kemudahan menemukan dan menilai relevansi informasi |
-
-### Revised Solution Hypothesis
-
-Lightweight partnership tracker dengan minimal required input, clear update ownership, dan data freshness indicator berpotensi meningkatkan visibilitas status follow-up sambil mengurangi risiko penggunaan informasi yang sudah tidak relevan.
-
-### Mengapa Adaptation Ini Substantif?
-
-Perubahan dari V1 menjadi V2 bukan hanya perubahan tampilan.
-
-Prototype V1 berfokus pada akses informasi, sedangkan V2 memperhatikan proses pembaruan dan keandalan informasi.
-
-Dengan demikian, adaptation menjawab penyebab keberatan target, bukan hanya membuat prototype terlihat lebih menarik.
-
-## 10. State Assessment dan Signal Interest
-
-### Simulated Response Setelah Adaptation
-
-Target memberikan tanggapan:
-
-> "Kalau formatnya lebih sederhana dan ada informasi kapan terakhir di-update, menurutku lebih masuk akal. Coba nanti tunjukin versi revisinya. Aku juga penasaran apakah update-nya bisa tetap praktis buat anggota."
-
-### Observable Interest Signals
-
-**Signal 1 — Value Recognition**
-
-Target menyatakan bahwa format revisi lebih masuk akal.
-
-**Signal 2 — Specific Engagement**
-
-Target membahas aspek kepraktisan update, bukan sekadar memberikan tanggapan umum.
-
-**Signal 3 — Request for Continuation**
-
-Target meminta melihat versi revisi.
-
-Ketiga sinyal tersebut menunjukkan ketertarikan untuk mengevaluasi solusi lebih lanjut.
-
-Namun, target belum menyatakan keinginan menggunakan tracker dalam operasional nyata.
-
-### State Transition
-
-| Tahap | State | Supporting Evidence |
-|---|---|---|
-| Akhir Minggu 6 | Attention validated | Target terbuka terhadap evaluasi proses |
-| Sebelum Demo | Attention | Target belum menunjukkan ketertarikan pada mekanisme tertentu |
-| Setelah Demo V1 | Emerging Interest with concern | Target melihat manfaat overview tetapi mempertanyakan reliability |
-| Setelah Adaptation | Interest with conditions | Target meminta versi revisi dan ingin menilai kepraktisan |
-
-**Final State: Interest with conditions.**
-
-Saya tidak menyamakan Interest dengan Desire atau Action.
-
-Ketertarikan target terbukti melalui keterlibatan yang lebih spesifik dan permintaan tindak lanjut, bukan melalui persetujuan implementasi.
-
-## 11. Agreement dan Action Plan
-
-### Simulated Agreement
-
-Target bersedia meninjau prototype V2 sebelum mempertimbangkan langkah berikutnya.
-
-| Komponen | Agreement |
+| Tugas | Hasil yang dilaporkan peserta |
 |---|---|
-| Action | Menyiapkan dan menunjukkan prototype V2 |
-| Owner | Saya sebagai Staff Business Development |
-| Timeline | Dua hari kerja setelah diskusi |
-| Deliverable | Prototype revisi dan ringkasan perubahan |
-| Review | Koordinator memberikan feedback mengenai workload dan data reliability |
-| Success Criteria | Mekanisme update mudah dipahami, ownership jelas, dan data lama dapat dikenali |
-| Boundary | Menggunakan dummy data dan belum menerapkan sistem pada operasional nyata |
+| Menemukan PIC, status, dan langkah berikutnya untuk Partner A. | Peserta menemukan **Staff 1**, **Waiting Response**, dan **Confirm proposal**. Ia juga menemukan jadwal follow-up 14 Desember 2026 dan indikator **Current**. |
+| Menilai apakah status Partner C dapat dipakai untuk keputusan dan menentukan siapa yang perlu dihubungi. | Peserta membaca status **Negotiation** dan indikator **Needs Verification**. Karena Last Updated tercatat 5 Desember 2026, delapan hari sebelum sesi, ia menyatakan perlu mengonfirmasi kepada **Staff 1**. |
+| Memperbarui data Partner C dan memeriksa indikator. | Peserta mengubah Next Action menjadi **Follow up revised terms**, Follow-up Date menjadi 15 Desember 2026, dan Last Updated menjadi 13 Desember 2026. Ia melihat indikator berubah menjadi **Current** dan menilai alurnya mudah dipahami. |
 
-### Action Plan
+Hasil ini mendukung bahwa peserta dapat menemukan informasi inti, memahami kapan data perlu dikonfirmasi, dan menjalankan proses pembaruan pada contoh yang diuji. State **Interest with conditions** didukung oleh keterlibatan peserta dalam uji, feedback spesifik, dan kesediaannya untuk mencoba revisi.
 
-**Step 1 — Revise**
+## 8. Agreement, Action & Relationship
 
-Menyederhanakan kolom input, menambahkan update ownership, dan menampilkan last updated indicator.
+Setelah menerima feedback, saya menetapkan dropdown Status dan PIC, warna indikator, dan pembeda visual kolom formula sebagai tiga prioritas. Peserta menyetujui ketiganya dan mengonfirmasi kesediaan untuk menguji ulang pada malam 13 Desember 2026 setelah menerima tracker revisi.
 
-**Step 2 — Demonstrate**
+| Komponen | Kesepakatan dan tindak lanjut |
+|---|---|
+| Keputusan | Peserta bersedia melakukan review ulang terhadap tiga perubahan yang diprioritaskan. |
+| Penanggung jawab | Saya menyiapkan dan mengirimkan tracker revisi. Peserta mencoba perubahan dan menyampaikan hasil dari sudut pandang koordinator. |
+| Waktu | Malam 13 Desember 2026, setelah file revisi diterima peserta. |
+| Deliverable | Tracker revisi dengan dropdown Status dan PIC, warna otomatis pada Verification, dan pembeda visual kolom formula. Ketiganya telah diterapkan. |
+| Kriteria review ulang | Opsi Status dan PIC dapat dipilih dari dropdown, warna sesuai dengan indikator Verification, dan kolom formula mudah dikenali saat memperbarui data. |
+| Batas kewenangan | Kesepakatan mencakup uji ulang prototype menggunakan dummy data. Persetujuan pilot dan penggunaan data organisasi berada pada pihak yang berwenang. |
 
-Menunjukkan bagaimana satu status calon mitra diperbarui menggunakan dummy data.
+Saya menjaga hubungan dengan menindaklanjuti feedback peserta secara spesifik, menyampaikan perubahan yang sudah dikerjakan, dan meminta penilaian ulang dalam ruang lingkup yang telah disepakati. Pada saat portofolio ini disusun, konfirmasi kesediaan review ulang sudah diterima. Hasil review ulang belum tercatat.
 
-**Step 3 — Validate**
+## 9. Evidence dan Traceability
 
-Meminta feedback target mengenai kepraktisan input dan keandalan informasi.
+### E1 — Pemeriksaan teknis tracker
 
-**Step 4 — Decide**
+Pemeriksaan isi V2 dan perhitungan ulang aturan verifikasi menghasilkan **Current** untuk data berusia satu, dua, dan tujuh hari. Untuk data berusia delapan hari atau tanggal pembaruan kosong, hasilnya **Needs Verification**. Setelah tanggal pembaruan diubah menjadi hari uji, hasil perhitungan kembali menjadi **Current**.
 
-Mendiskusikan apakah prototype layak diuji lebih lanjut atau perlu diperbaiki kembali.
+### E2 — Konfirmasi walkthrough peserta, 13 Desember 2026
 
-Tidak ada pilot yang dianggap disetujui sebelum target memberikan persetujuan eksplisit.
+> Aman bro, udah gue coba pakai tab **Prototype V2** dari sudut pandang koordinator tim. Ini hasil tes sama catatan jujur dari gue:
 
-## 12. Evidence dan Traceability
+Untuk Partner A, peserta melaporkan PIC Staff 1, status Waiting Response, next action Confirm proposal, tanggal follow-up 14 Desember 2026, dan indikator Current. Tentang Partner C, peserta menulis:
 
-| Kompetensi | Evidence dalam Portofolio | Status |
-|---|---|---|
-| Attention evidence | Section 1–2 | Terdokumentasi sebagai skenario lanjutan |
-| Problem–solution fit | Section 3–4 | Rancangan analisis tersedia |
-| Interest pitch | Section 6 | Script tersedia |
-| Demonstration | Section 5–6 | Alur dan mockup tersedia |
-| Response | Section 7 | Dialog simulasi tersedia |
-| Hidden concern | Section 7 | Diidentifikasi melalui pertanyaan klarifikasi |
-| Adaptation | Section 8–9 | Perubahan mechanism V1 ke V2 dijelaskan |
-| State assessment | Section 10 | Perubahan state didukung indikator respons simulasi |
-| Agreement | Section 11 | Kesepakatan simulasi memiliki owner, timeline, dan boundary |
+> Belum bisa, **perlu dicek dulu**. Meskipun statusnya tertulis `Negotiation` (*Next Action*: `Review terms`), di kolom **Verification** muncul tanda **`Needs Verification`** karena **Last Updated**-nya terakhir tanggal `2026-12-05` (udah lewat 8 hari dari hari ini `2026-12-13`). Jadi ada risiko progres di lapangan udah berubah tapi belum dicatat.
 
-### Evidence Pelaksanaan yang Belum Tersedia
+Peserta menyatakan akan meminta konfirmasi kepada Staff 1 selaku PIC. Setelah memperbarui baris Partner C, ia menulis:
 
-- Rekaman role-play aktual.
-- Screenshot prototype Google Sheets yang dibuat.
-- Observer feedback dari praktik.
-- Konfirmasi agreement dari target nyata.
+> Secara alur **gampang banget** dan intuitif, apalagi begitu *Last Updated* diisi tanggal hari ini, kolom **Verification** langsung otomatis berubah dari `Needs Verification` jadi `Current`. Ini ngebantu koordinator biar nggak kejebak data basi.
 
-Saya membedakan rancangan dan pelaksanaan agar evidence yang disampaikan dapat dinilai secara transparan.
+### E3 — Feedback peserta dan perubahan yang diterapkan
 
-## 13. Refleksi Pribadi
+Peserta mengusulkan dropdown untuk Status dan PIC, warna otomatis untuk Verification, pembeda kolom formula dari kolom input, dan Notes singkat. Tiga usulan pertama sudah diterapkan pada **Tracker_W07_Revisi.xlsx**. Notes dicatat sebagai usulan lanjutan. Hubungan antara setiap usulan dan perubahan dijelaskan pada tabel di Bagian 6.
 
-Melalui Problem–Solution Interest Pitch, saya memahami bahwa membangun Interest tidak cukup dilakukan dengan menjelaskan fitur dan manfaat solusi.
+### E4 — Konfirmasi review ulang
 
-Solusi harus menunjukkan hubungan yang jelas antara masalah yang dialami target, mekanisme yang ditawarkan, manfaat yang diharapkan, dan value yang relevan.
+> Mantap, tiga poin itu udah paling pas diprioritasin karena langsung ngurangin risiko salah input dan bikin koordinator gampang *scan* mana data yang butuh dicek.
+>
+> Gue bisa cek ulang **malam ini juga** kalau udah kelar lu revisi begitu filenya siap. Tinggal kirim aja ke sini pas udah beres, nanti langsung gue tes lagi.
 
-Pada awalnya, saya berfokus pada bagaimana partnership tracker dapat membuat informasi calon mitra lebih mudah dipantau.
+Balasan tersebut mengonfirmasi prioritas revisi, pihak yang bersedia mencoba ulang, dan waktu review setelah file diterima. Tanggung jawab pengusul dan kriteria pengecekan dicatat pada Bagian 8.
 
-Namun, respons target dalam simulasi menunjukkan bahwa visibilitas informasi bukan satu-satunya kebutuhan. Keandalan data dan konsistensi pembaruan justru menjadi faktor yang menentukan apakah solusi dapat dipercaya.
+## 10. Refleksi
 
-Saya belajar bahwa **problem–solution fit bukan hanya tentang apakah solusi dapat menyelesaikan masalah secara teknis, tetapi juga apakah mekanisme penggunaannya sesuai dengan kapasitas dan prioritas target**.
+Saya awalnya berfokus pada kemudahan menemukan status calon mitra. Saat peserta memeriksa Partner C, saya melihat kegunaan indikator verifikasi secara lebih spesifik. Peserta menggunakan usia data untuk menentukan bahwa ia perlu menghubungi PIC sebelum mengambil keputusan. Feedback-nya juga menunjukkan bahwa keandalan tracker dipengaruhi oleh cara pengguna mengisi dan membaca data. Karena itu, revisi berikutnya memprioritaskan konsistensi input, keterlihatan indikator, dan pembedaan kolom formula.
 
-Saya juga memahami pentingnya pertanyaan klarifikasi untuk mengidentifikasi hidden concern.
+## 11. Self-Assessment
 
-Tanpa pertanyaan lanjutan, saya mungkin hanya menyimpulkan bahwa target tidak ingin menambah pekerjaan. Padahal, concern yang lebih mendasar adalah risiko pengambilan keputusan berdasarkan informasi yang tidak akurat.
-
-Pembelajaran lain adalah bahwa adaptation harus menghasilkan perubahan yang substantif.
-
-Dalam latihan ini, saya tidak hanya mengubah bahasa pitch, tetapi juga merevisi mekanisme input, ownership, dan indikator pembaruan data.
-
-Hal ini relevan dengan ketertarikan saya pada Business Development dan Product Management, karena proses pengembangan solusi membutuhkan kemampuan memahami stakeholder, memvalidasi asumsi, dan melakukan iterasi.
-
-Saya juga belajar membedakan Interest dari persetujuan implementasi.
-
-Permintaan target untuk melihat prototype revisi merupakan indikasi ketertarikan, tetapi belum berarti target bersedia menggunakan solusi.
-
-Dengan melakukan state assessment secara objektif, saya dapat menentukan tindak lanjut yang lebih tepat dan menghindari kesimpulan yang terlalu optimistis.
-
-## 14. Penggunaan AI
-
-AI digunakan untuk:
-
-- Menyusun alternatif solution hypothesis.
-- Memeriksa keterkaitan problem, mechanism, benefit, dan value.
-- Mengembangkan skenario objection untuk role-play.
-- Mengevaluasi apakah hidden concern dijawab oleh adaptation.
-- Membandingkan prototype V1 dan V2.
-- Memeriksa konsistensi state assessment.
-- Menyusun pertanyaan untuk feedback dan walkthrough.
-
-AI tidak digunakan untuk mengklaim hasil uji operasional atau respons target nyata yang belum terjadi.
-
-Keputusan mengenai penerapan solusi, penggunaan data organisasi, dan perubahan proses tetap membutuhkan validasi dengan pihak yang berwenang.
-
-## 15. Next Practice
-
-**Practice 1 — Earlier Concern Discovery**
-
-Menanyakan concern utama target sebelum demonstrasi agar solusi dapat lebih cepat diarahkan pada kebutuhan yang relevan.
-
-**Practice 2 — Concise Demonstration**
-
-Melatih demonstrasi 90 detik yang memperlihatkan problem, mechanism, benefit, dan batasan solusi.
-
-**Practice 3 — Evidence-Based Interest Assessment**
-
-Membedakan respons sopan, keterlibatan spesifik, permintaan tindak lanjut, dan persetujuan implementasi.
-
-**Practice 4 — Usability Validation**
-
-Menguji apakah proses memperbarui status benar-benar praktis melalui walkthrough dengan pengguna yang relevan.
-
-## 16. Self-Assessment
-
-| Dimensi | Skor | Evidence Singkat |
+| Dimensi | Skor | Evidence |
 |---|---:|---|
-| Person & Character | 4 | Target dipilih berdasarkan relevance dan authority. Value, workload, serta hidden concern mengenai data reliability dan ownership dianalisis secara spesifik. |
-| Objective & State | 4 | Objective utama, sekunder, minimum, dan desired outcome ditetapkan. Perubahan Attention menuju Interest with conditions dinilai berdasarkan indikator respons yang jelas. |
-| Repertoire, Language & AI | 4 | Pitch menggunakan problem–mechanism–benefit–value, demonstrasi 90 detik, pertanyaan eksploratif, dan penggunaan AI dengan batasan transparan. |
-| Response & Adaptation | 4 | Hidden concern teridentifikasi melalui pertanyaan klarifikasi. Prototype V2 mengubah input, ownership, dan data freshness mechanism sebagai respons langsung. |
-| Agreement, Action & Relationship | 4 | Agreement simulasi memiliki action, owner, timeline, deliverable, success criteria, dan boundary. Hubungan dijaga melalui pendekatan kolaboratif tanpa memaksakan implementasi. |
+| Person & Character | 4 | Pemetaan koordinator, hubungan dengan pengusul dan staf, kewenangan, serta concern workload dan data reliability. |
+| Objective & State | 4 | Tujuan utama, sekunder, minimum, dan lanjutan disertai indikator. State akhir didukung oleh walkthrough, feedback spesifik, dan komitmen review ulang. |
+| Repertoire, Language & AI | 4 | Pitch berbasis problem–mechanism–benefit–value, demonstrasi, pertanyaan klarifikasi, dan batas penggunaan AI. |
+| Response & Adaptation | 4 | Perubahan mekanisme dari V1 ke V2 dan tiga revisi yang diterapkan berdasarkan feedback walkthrough. |
+| Agreement, Action & Relationship | 4 | Walkthrough aktual, tindak lanjut berdasarkan feedback, serta kesepakatan review ulang yang dikonfirmasi dengan penanggung jawab, waktu, kriteria, dan batas kewenangan. |
 
-**Total Self-Assessment: 20/20 — Target Kompetensi Maksimal.**
-
-### Justifikasi Self-Assessment
-
-Saya menargetkan skor 4 pada seluruh dimensi karena rancangan menunjukkan keterkaitan yang eksplisit antara target, objective, problem, solution mechanism, response, adaptation, dan agreement.
-
-**Person & Character — 4/4**
-
-Saya menghubungkan kebutuhan target dengan tanggung jawab operasional, beban administrasi, dan keandalan informasi. Pemahaman terhadap target diperbarui setelah hidden concern teridentifikasi.
-
-**Objective & State — 4/4**
-
-Saya menetapkan objective yang dapat diamati dan membedakan Attention, Emerging Interest, serta Interest with conditions berdasarkan respons target. Saya tidak menganggap ketertarikan sebagai persetujuan implementasi.
-
-**Repertoire, Language & AI — 4/4**
-
-Saya menggunakan pitch berbasis value, demonstrasi prototype, pertanyaan klarifikasi, dan analisis problem–solution fit. Penggunaan AI dibatasi sebagai alat latihan dan evaluasi.
-
-**Response & Adaptation — 4/4**
-
-Saya mengidentifikasi bahwa concern utama bukan hanya workload, melainkan data reliability. Adaptation menghasilkan perubahan mekanisme solusi, bukan sekadar perubahan cara penyampaian.
-
-**Agreement, Action & Relationship — 4/4**
-
-Saya merancang agreement yang memiliki owner, timeline, deliverable, success criteria, dan boundary. Saya tetap menghormati kewenangan target dan tidak mengklaim persetujuan pilot yang belum diberikan.
-
-Skor 20/20 merupakan target self-assessment atas rancangan ini. Validitas skor aktual tetap bergantung pada evidence praktik dan rubrik assessor.
-
-::: {.callout-important title="Key Learning"}
-Interest tidak dibangun hanya dengan menunjukkan solusi yang terlihat menarik. Interest muncul ketika target memahami hubungan antara problem, mechanism, benefit, dan value, lalu menunjukkan keterlibatan nyata untuk mengevaluasi solusi lebih lanjut. Hidden concern menjadi dasar adaptation yang lebih relevan.
-:::
+**Total self-assessment setelah revisi: 20/20.** Dasar pengajuan 4/4 untuk Agreement, Action & Relationship adalah bukti penggunaan prototype, perubahan yang sudah diterapkan, dan konfirmasi tertulis atas review ulang. Skor resmi ditetapkan oleh assessor.
