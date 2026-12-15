@@ -6,9 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="author" content="Aqila Zahra Athaya — 18225077">
+<meta name="author" content="Aqila Zahra Athaya">
 
-<title>Laporan UTS KIPP 2026 — Sesi 2a – Portfolio KIPP-2</title>
+<title>Laporan UTS KIPP 2026 — Versi 2.0 – Portfolio KIPP-2</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -77,6 +77,35 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -150,7 +179,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alihkan bilah sisi" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item">Laporan UTS KIPP 2026 — Sesi 2a</li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item">Laporan UTS KIPP 2026 — Versi 2.0</li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alihkan bilah sisi" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
     </div>
@@ -318,46 +347,21 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#a-identitas" id="toc-a-identitas" class="nav-link active" data-scroll-target="#a-identitas">A) Identitas</a></li>
   <li><a href="#b-kasus-dan-tujuan" id="toc-b-kasus-dan-tujuan" class="nav-link" data-scroll-target="#b-kasus-dan-tujuan">B) Kasus dan Tujuan</a>
   <ul class="collapse">
-  <li><a href="#kasus-dan-konteks-komunikasi" id="toc-kasus-dan-konteks-komunikasi" class="nav-link" data-scroll-target="#kasus-dan-konteks-komunikasi">1. Kasus dan konteks komunikasi</a></li>
-  <li><a href="#tujuan-tindakan-komunikasi" id="toc-tujuan-tindakan-komunikasi" class="nav-link" data-scroll-target="#tujuan-tindakan-komunikasi">2. Tujuan tindakan komunikasi</a></li>
-  <li><a href="#profil-awal-komunikator-dugaan-dan-batas-bukti" id="toc-profil-awal-komunikator-dugaan-dan-batas-bukti" class="nav-link" data-scroll-target="#profil-awal-komunikator-dugaan-dan-batas-bukti">3. Profil awal komunikator: dugaan dan batas bukti</a></li>
-  <li><a href="#dugaan-awal-target-dan-rancangan-taida" id="toc-dugaan-awal-target-dan-rancangan-taida" class="nav-link" data-scroll-target="#dugaan-awal-target-dan-rancangan-taida">4. Dugaan awal target dan rancangan TAIDA</a></li>
+  <li><a href="#kasus-dan-tujuan-tindakan" id="toc-kasus-dan-tujuan-tindakan" class="nav-link" data-scroll-target="#kasus-dan-tujuan-tindakan">Kasus dan tujuan tindakan</a></li>
+  <li><a href="#profil-awal-komunikator" id="toc-profil-awal-komunikator" class="nav-link" data-scroll-target="#profil-awal-komunikator">Profil awal komunikator</a></li>
+  <li><a href="#dugaan-awal-profil-target-dan-rencana" id="toc-dugaan-awal-profil-target-dan-rencana" class="nav-link" data-scroll-target="#dugaan-awal-profil-target-dan-rencana">Dugaan awal profil target dan rencana</a></li>
   </ul></li>
-  <li><a href="#c-skrip-percakapan" id="toc-c-skrip-percakapan" class="nav-link" data-scroll-target="#c-skrip-percakapan">C) Skrip Percakapan</a>
-  <ul class="collapse">
-  <li><a href="#catatan-penting-tentang-status-dialog" id="toc-catatan-penting-tentang-status-dialog" class="nav-link" data-scroll-target="#catatan-penting-tentang-status-dialog">1. Catatan penting tentang status dialog</a></li>
-  <li><a href="#dialog-rekonstruksi-fiktif-simulasi-awal" id="toc-dialog-rekonstruksi-fiktif-simulasi-awal" class="nav-link" data-scroll-target="#dialog-rekonstruksi-fiktif-simulasi-awal">2. Dialog rekonstruksi fiktif — simulasi awal</a>
-  <ul class="collapse">
-  <li><a href="#tahap-a-pembukaan-dan-penetapan-tujuan" id="toc-tahap-a-pembukaan-dan-penetapan-tujuan" class="nav-link" data-scroll-target="#tahap-a-pembukaan-dan-penetapan-tujuan">Tahap A — Pembukaan dan penetapan tujuan</a></li>
-  <li><a href="#tahap-b-klarifikasi-pembagian-kerja-dan-validasi" id="toc-tahap-b-klarifikasi-pembagian-kerja-dan-validasi" class="nav-link" data-scroll-target="#tahap-b-klarifikasi-pembagian-kerja-dan-validasi">Tahap B — Klarifikasi pembagian kerja dan validasi</a></li>
-  <li><a href="#tahap-c-kesepakatan-awal-yang-operasional" id="toc-tahap-c-kesepakatan-awal-yang-operasional" class="nav-link" data-scroll-target="#tahap-c-kesepakatan-awal-yang-operasional">Tahap C — Kesepakatan awal yang operasional</a></li>
-  </ul></li>
-  <li><a href="#dialog-rekonstruksi-fiktif-evaluasi-sementara" id="toc-dialog-rekonstruksi-fiktif-evaluasi-sementara" class="nav-link" data-scroll-target="#dialog-rekonstruksi-fiktif-evaluasi-sementara">3. Dialog rekonstruksi fiktif — evaluasi sementara</a></li>
-  <li><a href="#dialog-rekonstruksi-fiktif-uji-ulang-dalam-situasi-menekan" id="toc-dialog-rekonstruksi-fiktif-uji-ulang-dalam-situasi-menekan" class="nav-link" data-scroll-target="#dialog-rekonstruksi-fiktif-uji-ulang-dalam-situasi-menekan">4. Dialog rekonstruksi fiktif — uji ulang dalam situasi menekan</a>
-  <ul class="collapse">
-  <li><a href="#skenario-1-tenggat-mendesak-dan-kapasitas-terbatas" id="toc-skenario-1-tenggat-mendesak-dan-kapasitas-terbatas" class="nav-link" data-scroll-target="#skenario-1-tenggat-mendesak-dan-kapasitas-terbatas">Skenario 1 — Tenggat mendesak dan kapasitas terbatas</a></li>
-  <li><a href="#skenario-2-dikritik-egois-ketika-menetapkan-batas" id="toc-skenario-2-dikritik-egois-ketika-menetapkan-batas" class="nav-link" data-scroll-target="#skenario-2-dikritik-egois-ketika-menetapkan-batas">Skenario 2 — Dikritik egois ketika menetapkan batas</a></li>
-  <li><a href="#skenario-3-instruksi-masih-belum-jelas" id="toc-skenario-3-instruksi-masih-belum-jelas" class="nav-link" data-scroll-target="#skenario-3-instruksi-masih-belum-jelas">Skenario 3 — Instruksi masih belum jelas</a></li>
-  <li><a href="#skenario-4-kendala-berulang-dan-pembaruan-status" id="toc-skenario-4-kendala-berulang-dan-pembaruan-status" class="nav-link" data-scroll-target="#skenario-4-kendala-berulang-dan-pembaruan-status">Skenario 4 — Kendala berulang dan pembaruan status</a></li>
-  </ul></li>
-  <li><a href="#dialog-rekonstruksi-fiktif-refleksi-akhir-dan-konfirmasi" id="toc-dialog-rekonstruksi-fiktif-refleksi-akhir-dan-konfirmasi" class="nav-link" data-scroll-target="#dialog-rekonstruksi-fiktif-refleksi-akhir-dan-konfirmasi">5. Dialog rekonstruksi fiktif — refleksi akhir dan konfirmasi</a></li>
-  <li><a href="#fragmen-aktual-yang-tersedia" id="toc-fragmen-aktual-yang-tersedia" class="nav-link" data-scroll-target="#fragmen-aktual-yang-tersedia">6. Fragmen aktual yang tersedia</a>
-  <ul class="collapse">
-  <li><a href="#f001-validasi-kesulitan-dan-pembagian-tanggung-jawab" id="toc-f001-validasi-kesulitan-dan-pembagian-tanggung-jawab" class="nav-link" data-scroll-target="#f001-validasi-kesulitan-dan-pembagian-tanggung-jawab">F001 — Validasi kesulitan dan pembagian tanggung jawab</a></li>
-  </ul></li>
-  <li><a href="#ringkasan-urutan-proses-dan-status-bukti" id="toc-ringkasan-urutan-proses-dan-status-bukti" class="nav-link" data-scroll-target="#ringkasan-urutan-proses-dan-status-bukti">7. Ringkasan urutan proses dan status bukti</a></li>
-  </ul></li>
+  <li><a href="#c-skrip-percakapan" id="toc-c-skrip-percakapan" class="nav-link" data-scroll-target="#c-skrip-percakapan">C) Skrip Percakapan</a></li>
   <li><a href="#d-hasil-evaluasi-dan-refleksi" id="toc-d-hasil-evaluasi-dan-refleksi" class="nav-link" data-scroll-target="#d-hasil-evaluasi-dan-refleksi">D) Hasil, Evaluasi, dan Refleksi</a>
   <ul class="collapse">
-  <li><a href="#hasil-umum-simulasi" id="toc-hasil-umum-simulasi" class="nav-link" data-scroll-target="#hasil-umum-simulasi">1. Hasil umum simulasi</a></li>
-  <li><a href="#evaluasi-pencapaian-tujuan" id="toc-evaluasi-pencapaian-tujuan" class="nav-link" data-scroll-target="#evaluasi-pencapaian-tujuan">2. Evaluasi pencapaian tujuan</a></li>
-  <li><a href="#analisis-stimulusrespons" id="toc-analisis-stimulusrespons" class="nav-link" data-scroll-target="#analisis-stimulusrespons">3. Analisis stimulus–respons</a></li>
-  <li><a href="#pengaruh-pesan-personal-dan-kualitas-relasi" id="toc-pengaruh-pesan-personal-dan-kualitas-relasi" class="nav-link" data-scroll-target="#pengaruh-pesan-personal-dan-kualitas-relasi">4. Pengaruh pesan personal dan kualitas relasi</a></li>
-  <li><a href="#uji-ulang-transfer-dan-batas-bukti" id="toc-uji-ulang-transfer-dan-batas-bukti" class="nav-link" data-scroll-target="#uji-ulang-transfer-dan-batas-bukti">5. Uji ulang, transfer, dan batas bukti</a></li>
-  <li><a href="#penilaian-enam-dimensi" id="toc-penilaian-enam-dimensi" class="nav-link" data-scroll-target="#penilaian-enam-dimensi">6. Penilaian enam dimensi</a></li>
-  <li><a href="#refleksi-dan-lesson-learned-mahasiswa" id="toc-refleksi-dan-lesson-learned-mahasiswa" class="nav-link" data-scroll-target="#refleksi-dan-lesson-learned-mahasiswa">7. Refleksi dan lesson learned mahasiswa</a></li>
-  <li><a href="#rencana-tindak-lanjut-46-minggu" id="toc-rencana-tindak-lanjut-46-minggu" class="nav-link" data-scroll-target="#rencana-tindak-lanjut-46-minggu">8. Rencana tindak lanjut 4–6 minggu</a></li>
-  <li><a href="#batas-bukti-dan-rekomendasi-penyempurnaan-laporan" id="toc-batas-bukti-dan-rekomendasi-penyempurnaan-laporan" class="nav-link" data-scroll-target="#batas-bukti-dan-rekomendasi-penyempurnaan-laporan">9. Batas bukti dan rekomendasi penyempurnaan laporan</a></li>
+  <li><a href="#hasil-tujuan-dan-perubahan-swotask" id="toc-hasil-tujuan-dan-perubahan-swotask" class="nav-link" data-scroll-target="#hasil-tujuan-dan-perubahan-swotask">Hasil tujuan dan perubahan SWOT/ASK</a></li>
+  <li><a href="#evaluasi-stimulusrespons-dan-diagnosis-profil" id="toc-evaluasi-stimulusrespons-dan-diagnosis-profil" class="nav-link" data-scroll-target="#evaluasi-stimulusrespons-dan-diagnosis-profil">Evaluasi stimulus–respons dan diagnosis profil</a></li>
+  <li><a href="#pengaruh-pesan-personal-dan-kualitas-relasi" id="toc-pengaruh-pesan-personal-dan-kualitas-relasi" class="nav-link" data-scroll-target="#pengaruh-pesan-personal-dan-kualitas-relasi">Pengaruh pesan personal dan kualitas relasi</a></li>
+  <li><a href="#uji-ulang-dan-pembelajaran" id="toc-uji-ulang-dan-pembelajaran" class="nav-link" data-scroll-target="#uji-ulang-dan-pembelajaran">Uji ulang dan pembelajaran</a></li>
+  <li><a href="#penilaian-enam-dimensi" id="toc-penilaian-enam-dimensi" class="nav-link" data-scroll-target="#penilaian-enam-dimensi">Penilaian enam dimensi</a></li>
+  <li><a href="#refleksi-dan-lesson-learned-mahasiswa" id="toc-refleksi-dan-lesson-learned-mahasiswa" class="nav-link" data-scroll-target="#refleksi-dan-lesson-learned-mahasiswa">Refleksi dan lesson learned mahasiswa</a></li>
+  <li><a href="#tindak-lanjut-dan-batas-bukti" id="toc-tindak-lanjut-dan-batas-bukti" class="nav-link" data-scroll-target="#tindak-lanjut-dan-batas-bukti">Tindak lanjut dan batas bukti</a></li>
+  <li><a href="#bobot-dan-nilai-akhir-uts" id="toc-bobot-dan-nilai-akhir-uts" class="nav-link" data-scroll-target="#bobot-dan-nilai-akhir-uts">Bobot dan nilai akhir UTS</a></li>
   </ul></li>
   </ul>
 </nav>
@@ -367,8 +371,8 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Laporan UTS KIPP 2026 — Sesi 2a</h1>
-<p class="subtitle lead">Kasus 2 — Komunikasi dengan Teman Dekat dan Pembagian Tanggung Jawab</p>
+<h1 class="title">Laporan UTS KIPP 2026 — Versi 2.0</h1>
+<p class="subtitle lead">Sesi 2a — Kasus 2</p>
 </div>
 
 
@@ -378,7 +382,7 @@ ul.task-list li input[type="checkbox"] {
     <div>
     <div class="quarto-title-meta-heading">Penulis</div>
     <div class="quarto-title-meta-contents">
-             <p>Aqila Zahra Athaya — 18225077 </p>
+             <p>Aqila Zahra Athaya </p>
           </div>
   </div>
     
@@ -414,20 +418,12 @@ ul.task-list li input[type="checkbox"] {
 <td>18225077</td>
 </tr>
 <tr class="odd">
-<td>Kelas</td>
-<td>K-01</td>
-</tr>
-<tr class="even">
-<td>Tanggal pelaksanaan</td>
-<td>14 Oktober 2026</td>
-</tr>
-<tr class="odd">
-<td>Sesi</td>
-<td>Sesi 2a — urutan 2 dari 5 sesi</td>
+<td>Kelas dan tanggal</td>
+<td>Kelas K-01, 14 Oktober 2026</td>
 </tr>
 <tr class="even">
 <td>Nomor/judul kasus</td>
-<td>Kasus konseptual 2 — komunikasi dengan teman dekat terkait tugas kelompok dan pembagian tanggung jawab</td>
+<td>Sesi 2a; Kasus 2 — Komunikasi dengan Teman Dekat dan Pembagian Tanggung Jawab</td>
 </tr>
 <tr class="odd">
 <td>Nama dan ID target</td>
@@ -435,530 +431,430 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 <tr class="even">
 <td>Versi bank/aturan penugasan</td>
-<td>Bank 2.0; paket individual 2.0</td>
+<td>Bank 2.0; paket 2.0; penugasan dalam <code>PENUGASAN.md</code></td>
 </tr>
 <tr class="odd">
 <td>Modalitas</td>
-<td>Simulasi suara; dokumentasi yang dianalisis berupa teks percakapan</td>
+<td>Suara (transkrip teks)</td>
 </tr>
 <tr class="even">
 <td>Kasus nyata/fiktif</td>
-<td>Simulasi kasus konseptual berdasarkan paket penugasan</td>
+<td>Fiktif</td>
 </tr>
 <tr class="odd">
 <td>Kelengkapan transkrip</td>
-<td>Transkrip aktual parsial; dialog tambahan pada Bagian C diberi label rekonstruksi fiktif dan bukan bukti giliran aktual</td>
+<td>Lengkap (<code>AI001</code>–<code>AI007</code> dan <code>U001</code>–<code>U006</code>)</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Catatan penilaian.</strong> Laporan membedakan kutipan aktual yang tersedia, ringkasan refleksi, dan dialog rekonstruksi ilustratif. Skor di Bagian 6 merupakan estimasi sementara berdasarkan kualitas rancangan komunikasi dan refleksi tertulis yang tersedia, bukan verifikasi menyeluruh atas performa aktual. Dialog ilustratif tidak diperlakukan sebagai bukti transkrip aktual.</p>
 </section>
 <section id="b-kasus-dan-tujuan" class="level1">
 <h1>B) Kasus dan Tujuan</h1>
-<section id="kasus-dan-konteks-komunikasi" class="level2">
-<h2 class="anchored" data-anchor-id="kasus-dan-konteks-komunikasi">1. Kasus dan konteks komunikasi</h2>
-<p>Kasus konseptual 2 menempatkan mahasiswa sebagai komunikator yang perlu memulai percakapan dengan teman dekat dalam situasi tugas kelompok yang mendesak. Bagian tugas seorang teman belum selesai, sementara teman tersebut merasa pembagian tanggung jawab kurang adil. Komunikator perlu menjaga hubungan sekaligus membicarakan fakta, kebutuhan, batas tanggung jawab, dukungan yang tersedia, dan kesepakatan kerja yang dapat dijalankan.</p>
-<p>Tantangan utama dalam kasus ini bukan sekadar membuat teman menyetujui usulan komunikator. Tantangannya adalah membangun kondisi percakapan yang cukup aman untuk membahas masalah tanpa mempermalukan pihak lain, kemudian mengubah pemahaman bersama menjadi tindakan konkret. Empati tidak boleh menggantikan klarifikasi fakta; kejelasan tugas tidak boleh berubah menjadi tuduhan; dan menjaga persahabatan tidak berarti satu pihak harus mengambil alih seluruh beban.</p>
-<p>Dalam percakapan yang terdokumentasi, pembahasan berkembang pada pola menerima tanggung jawab tambahan karena takut mengecewakan anggota kelompok, kecenderungan menahan kendala sampai terlambat, kesulitan mempertahankan batas saat menerima kritik atau permintaan berulang, serta upaya membangun respons yang lebih realistis.</p>
-<p>Namun, fokus percakapan yang tersedia tidak sepenuhnya sama dengan ringkasan singkat profil target resmi. Karena itu, keterkaitan antara fokus refleksi tersebut dan profil Ali perlu diverifikasi menggunakan transkrip lengkap. Perbedaan ini tidak boleh diselesaikan dengan mengubah dialog atau mengasumsikan bahwa semua aspek profil telah dibahas secara eksplisit.</p>
+<section id="kasus-dan-tujuan-tindakan" class="level2">
+<h2 class="anchored" data-anchor-id="kasus-dan-tujuan-tindakan">Kasus dan tujuan tindakan</h2>
+<p>Brief Kasus 2: Tenggat tugas kelompok 48 jam lagi. Rekan dekat (<strong>Ali, K2-01</strong>) belum mengirim bagiannya, merasa pembagian tugas kurang adil, serta ragu menyusun bagian analisis karena membutuhkan kejelasan struktur dan dukungan pada satu subtugas. Mahasiswa mengajak percakapan untuk menjaga hubungan pertemanan, memeriksa fakta dan kebutuhan secara spesifik tanpa mempermalukan, membedakan tanggung jawab dari rasa bersalah, serta menyepakati pembagian kerja yang operasional.</p>
+<p>Tujuan mahasiswa adalah membuka percakapan secara empatik tanpa menghakimi, mengklarifikasi bagian tugas yang tertunda beserta hambatan instruksinya, memberikan dukungan kerangka kerja tanpa mengambil alih seluruh beban tugas Ali, dan menyepakati tenggat serta pembaruan progres yang realistis. Indikator keberhasilan: keterbukaan informasi dari Ali tanpa defensivitas, kejelasan struktur subtugas, kesepakatan tenggat yang terukur, penyesuaian kerja yang adil saat muncul kendala baru pada uji ulang, serta terjaganya hubungan baik.</p>
 </section>
-<section id="tujuan-tindakan-komunikasi" class="level2">
-<h2 class="anchored" data-anchor-id="tujuan-tindakan-komunikasi">2. Tujuan tindakan komunikasi</h2>
-<p>Tujuan komunikasi yang relevan untuk kasus ini dirumuskan sebagai berikut.</p>
-<p>Membuka percakapan tanpa mempermalukan. Mengakui kesulitan dan perasaan teman dengan bahasa yang spesifik, tanpa langsung menyimpulkan siapa yang bersalah.</p>
-<p>Memeriksa fakta dan kebutuhan. Memastikan bagian tugas yang belum selesai, hambatan yang dihadapi, pembagian kerja sebelumnya, tenggat, serta bentuk dukungan yang benar-benar dibutuhkan.</p>
-<p>Membedakan tanggung jawab dan rasa bersalah. Membantu pihak-pihak yang terlibat melihat bahwa kepedulian terhadap kelompok tidak mengharuskan satu orang menerima semua pekerjaan tambahan.</p>
-<p>Membentuk kesepakatan yang operasional. Menentukan bagian pekerjaan, penanggung jawab, tenggat, dukungan, dan cara memberi kabar jika ada kendala.</p>
-<p>Menjaga relasi sambil mempertahankan batas. Menggunakan bahasa yang tegas tetapi tidak menghina, menawarkan alternatif yang realistis, dan tetap menghormati pilihan teman.</p>
-<p>Menguji kemampuan adaptasi. Memeriksa apakah pendekatan tetap konsisten ketika muncul tekanan baru, kritik, rasa bersalah, atau permintaan bantuan berulang.</p>
-<p>Indikator keberhasilan bukan hanya adanya persetujuan atau jawaban yang terdengar positif. Indikator yang lebih kuat adalah keterbukaan yang meningkat, klarifikasi yang lebih akurat, kesepakatan yang spesifik, kesediaan menyebutkan batas dan kebutuhan, serta kemampuan mengusulkan langkah yang realistis.</p>
-<p>Perubahan nyata di luar simulasi memerlukan bukti tindak lanjut dan tidak dapat disimpulkan hanya dari percakapan. Dengan demikian, keberhasilan sesi perlu dibedakan menjadi tiga tingkat: pemahaman yang muncul selama refleksi, keterampilan yang ditunjukkan selama simulasi, dan perubahan perilaku yang benar-benar diterapkan dalam kehidupan sehari-hari.</p>
-</section>
-<section id="profil-awal-komunikator-dugaan-dan-batas-bukti" class="level2">
-<h2 class="anchored" data-anchor-id="profil-awal-komunikator-dugaan-dan-batas-bukti">3. Profil awal komunikator: dugaan dan batas bukti</h2>
-<p>Berdasarkan refleksi yang tersedia, pola yang menjadi perhatian adalah kecenderungan menerima tanggung jawab tambahan untuk menghindari kekecewaan orang lain. Pola tersebut dapat membantu menjaga harmoni dalam jangka pendek, tetapi juga berisiko membuat kapasitas tidak diperiksa, kendala terlambat disampaikan, dan beban kerja menumpuk.</p>
-<p>Unsur</p>
-<p>Dugaan/refleksi yang tersedia</p>
-<p>Implikasi komunikasi</p>
-<p>Kepastian</p>
-<p>SWOT subjektif — peluang</p>
-<p>Situasi kelompok dapat menjadi kesempatan untuk belajar menyampaikan batas dan meminta dukungan lebih awal.</p>
-<p>Mengubah masalah menjadi kesempatan latihan tanpa mengabaikan urgensi tugas.</p>
-<p>Interpretasi dari refleksi; bukan pengukuran formal.</p>
-<p>SWOT subjektif — ancaman</p>
-<p>Takut mengecewakan orang lain, dianggap tidak peduli, atau dinilai egois ketika menolak permintaan.</p>
-<p>Risiko menyetujui pekerjaan melebihi kapasitas atau menghindari percakapan sulit.</p>
-<p>Didukung rangkuman refleksi yang tersedia.</p>
-<p>SWOT subjektif — kekuatan</p>
-<p>Mampu mengenali pola, menyusun alternatif, dan merumuskan rencana tindak lanjut.</p>
-<p>Menggunakan refleksi dan perencanaan sebagai dasar perubahan.</p>
-<p>Terlihat pada jawaban reflektif; belum membuktikan konsistensi di luar sesi.</p>
-<p>SWOT subjektif — area pengembangan</p>
-<p>Memeriksa kapasitas sebelum menyetujui, menyampaikan kendala lebih awal, dan mempertahankan batas saat ada tekanan.</p>
-<p>Memerlukan latihan komunikasi asertif yang tetap menghormati relasi.</p>
-<p>Didukung rangkuman percakapan; perlu dikonfirmasi dari transkrip lengkap.</p>
-<p>Attitude</p>
-<p>Ada kepedulian terhadap kelompok, tetapi rasa bersalah dapat mendorong pengorbanan diri yang tidak proporsional.</p>
-<p>Memvalidasi kepedulian sekaligus menantang anggapan bahwa kepedulian selalu berarti berkata “ya”.</p>
-<p>Interpretasi, bukan diagnosis.</p>
-<p>Knowledge</p>
-<p>Mulai membedakan fleksibilitas yang didasarkan pada informasi baru dari mengalah semata-mata untuk meredakan rasa bersalah.</p>
-<p>Memperjelas alasan keputusan dan konsekuensi realistis.</p>
-<p>Terlihat dalam rangkuman pembelajaran; kutipan lengkap tidak tersedia.</p>
-<p>Skill</p>
-<p>Mampu merumuskan contoh batas, alternatif, pencatatan pengalaman, dan permintaan umpan balik.</p>
-<p>Keterampilan perlu diuji dalam dialog spontan dan tindakan nyata.</p>
-<p>Bukti simulasi/refleksi, bukan bukti perilaku jangka panjang.</p>
-<p>Preferensi/MBTI</p>
-<p>Tidak ada dasar untuk menyimpulkan tipe MBTI mahasiswa dari percakapan ini.</p>
-<p>Gunakan preferensi komunikasi hanya jika dilaporkan mahasiswa dan dapat dikoreksi.</p>
-<p>Tidak dinilai.</p>
-<p>Peran dan norma relasional</p>
-<p>Menjaga harmoni pertemanan tampak menjadi pertimbangan penting dalam situasi kelompok.</p>
-<p>Gunakan bahasa yang tidak mempermalukan, tetapi tetap transparan tentang tanggung jawab.</p>
-<p>Dugaan dari tema refleksi; perlu validasi langsung.</p>
-<p>Analisis tersebut merupakan pemetaan reflektif, bukan diagnosis kepribadian. Tujuannya adalah mengenali pola komunikasi yang dapat diamati dan dikembangkan, bukan memberikan label tetap kepada mahasiswa.</p>
-</section>
-<section id="dugaan-awal-target-dan-rancangan-taida" class="level2">
-<h2 class="anchored" data-anchor-id="dugaan-awal-target-dan-rancangan-taida">4. Dugaan awal target dan rancangan TAIDA</h2>
-<p>Profil internal dalam paket menetapkan Ali (K2-01) sebagai teman dekat dalam kelompok yang belum menyelesaikan bagiannya dan merasa pembagian kerja tidak adil. Profil fiktif juga menyebut keraguan atas kemampuan, kebutuhan akan instruksi yang lebih jelas, dan perlunya dukungan pada satu subtugas. Profil tersebut merupakan konfigurasi simulator, bukan kesimpulan psikologis tentang orang nyata.</p>
-<p>Tahap</p>
-<p>Sasaran komunikasi</p>
-<p>Fokus ASK (Attitude, Knowledge, Skill)</p>
-<p>Repertoar yang relevan</p>
-<p>Bukti yang diharapkan</p>
-<p>Target</p>
-<p>Memahami situasi dan menyepakati langkah kerja yang adil serta realistis.</p>
-<p>Memahami sikap, pengetahuan, dan keterampilan yang menjadi hambatan, tanpa menyamakan ketiganya.</p>
-<p>Pembukaan yang menghormati, klarifikasi fakta, dan pertanyaan terbuka.</p>
-<p>Kedua pihak mampu menjelaskan kebutuhan dan ruang lingkup tugas.</p>
-<p>Attention</p>
-<p>Membuat masalah dapat dibicarakan tanpa ancaman terhadap harga diri.</p>
-<p>A: mengurangi rasa takut dihakimi.</p>
-<p>Mengakui kesulitan secara spesifik dan meminta izin membahas tugas.</p>
-<p>Target mulai menjelaskan situasi, bukan sekadar memberi jawaban singkat atau defensif.</p>
-<p>Interest</p>
-<p>Memahami penyebab keterlambatan dan persepsi ketidakadilan.</p>
-<p>K: memperjelas informasi yang belum dipahami.</p>
-<p>Pertanyaan netral tentang pembagian, instruksi, dan hambatan.</p>
-<p>Fakta, asumsi, dan kebutuhan dibedakan.</p>
-<p>Desire</p>
-<p>Menemukan langkah yang terasa mungkin dilakukan dan tidak mengabaikan kapasitas.</p>
-<p>A/K/S: menghubungkan tujuan dengan dukungan yang relevan.</p>
-<p>Merangkum kebutuhan, meminta koreksi, dan menawarkan pilihan.</p>
-<p>Target dapat memilih atau memodifikasi alternatif tanpa dipaksa setuju.</p>
-<p>Action</p>
-<p>Menetapkan langkah pertama, waktu, tanggung jawab, dukungan, dan pembaruan.</p>
-<p>S: membuat tindakan cukup kecil dan jelas untuk dijalankan.</p>
-<p>Kesepakatan konkret dan rencana jika terjadi kendala.</p>
-<p>Ada kejelasan siapa mengerjakan apa, kapan selesai, dukungan apa yang tersedia, dan kapan memberi kabar.</p>
-<p>TAIDA digunakan sebagai kerangka perencanaan percakapan, bukan tahapan linear yang pasti. Perubahan rasa aman tidak otomatis menghilangkan kesenjangan pengetahuan atau keterampilan. Sebaliknya, penjelasan teknis yang jelas belum tentu efektif apabila target masih merasa dipermalukan atau tidak dipahami.</p>
-</section>
-</section>
-<section id="c-skrip-percakapan" class="level1">
-<h1>C) Skrip Percakapan</h1>
-<section id="catatan-penting-tentang-status-dialog" class="level2">
-<h2 class="anchored" data-anchor-id="catatan-penting-tentang-status-dialog">1. Catatan penting tentang status dialog</h2>
-<p>Fragmen aktual yang tersedia dan dapat dikutip langsung tetap dipertahankan pada F001. Untuk membantu menunjukkan bagaimana alur kasus dapat dijalankan secara lengkap, bagian berikut memuat <strong>dialog rekonstruksi fiktif/ilustratif</strong> yang disusun berdasarkan konteks kasus Ali (K2-01), tujuan komunikasi, dan rangkuman refleksi yang tersedia.</p>
-<p><strong>Dialog FIKTIF ini bukan transkrip asli, bukan kutipan dari platform, dan bukan bukti bahwa mahasiswa benar-benar memberikan respons tersebut.</strong> Nama pembicara digunakan untuk memudahkan pembacaan skenario. Jangan mengubah statusnya menjadi transkrip verbatim. Jika riwayat asli ditemukan, utamakan riwayat tersebut dan ganti bagian rekonstruksi dengan pesan aktual.</p>
-</section>
-<section id="dialog-rekonstruksi-fiktif-simulasi-awal" class="level2">
-<h2 class="anchored" data-anchor-id="dialog-rekonstruksi-fiktif-simulasi-awal">2. Dialog rekonstruksi fiktif — simulasi awal</h2>
-<section id="tahap-a-pembukaan-dan-penetapan-tujuan" class="level3">
-<h3 class="anchored" data-anchor-id="tahap-a-pembukaan-dan-penetapan-tujuan">Tahap A — Pembukaan dan penetapan tujuan</h3>
-<p><strong>Mahasiswa (dialog rekonstruksi):</strong> Ali, boleh kita membahas pembagian tugas kelompok sebentar? Aku ingin memahami apa yang sedang menyulitkanmu dan mencari langkah yang realistis. Aku tidak ingin langsung menyimpulkan bahwa keterlambatan ini sepenuhnya kesalahanmu.</p>
-<p><strong>Ali (dialog rekonstruksi):</strong> Boleh. Aku memang belum menyelesaikan bagianku. Aku merasa tugasnya lebih banyak daripada yang kupahami di awal, dan aku mulai khawatir tidak bisa menyelesaikannya tepat waktu.</p>
-<p><strong>Mahasiswa (dialog rekonstruksi):</strong> Terima kasih sudah menjelaskan. Supaya aku tidak salah memahami, bagian mana yang belum selesai, apa instruksi yang masih membingungkan, dan kapan tenggat akhirnya?</p>
-<p><strong>Ali (dialog rekonstruksi):</strong> Aku belum yakin cara menyusun bagian analisisnya. Aku sudah mengumpulkan bahan, tetapi bingung bagaimana menghubungkan hasilnya dengan kesimpulan. Tenggatnya besok malam.</p>
-<p><strong>Mahasiswa (dialog rekonstruksi):</strong> Jadi, bahan awal sudah ada, tetapi kamu masih membutuhkan kejelasan tentang cara menyusun analisis dan menghubungkannya dengan kesimpulan. Apakah itu tepat, atau ada bagian lain yang lebih mendesak?</p>
-<p><strong>Ali (dialog rekonstruksi):</strong> Iya, itu yang paling membuatku tertahan. Aku juga merasa pembagian tugasnya kurang seimbang karena bagian ini ternyata membutuhkan waktu lebih banyak.</p>
-</section>
-<section id="tahap-b-klarifikasi-pembagian-kerja-dan-validasi" class="level3">
-<h3 class="anchored" data-anchor-id="tahap-b-klarifikasi-pembagian-kerja-dan-validasi">Tahap B — Klarifikasi pembagian kerja dan validasi</h3>
-<p><strong>Mahasiswa (dialog rekonstruksi):</strong> Aku bisa memahami kenapa itu terasa berat, terutama kalau perkiraan beban tugas di awal ternyata berbeda dari kenyataannya. Aku tidak ingin mengabaikan perasaanmu tentang pembagian yang kurang seimbang. Boleh kita periksa bersama pembagian awal dan pekerjaan yang sudah dilakukan masing-masing?</p>
-<p><strong>Ali (dialog rekonstruksi):</strong> Boleh. Aku tidak bermaksud lepas tanggung jawab. Aku hanya takut hasilnya jelek dan akhirnya semua orang kecewa.</p>
-<p><strong>Mahasiswa (dialog rekonstruksi):</strong> Aku menangkap bahwa kamu tetap ingin bertanggung jawab, tetapi kamu khawatir hasilnya tidak memenuhi harapan kelompok. Kita bisa memisahkan dua hal: apakah pembagian kerja perlu disesuaikan, dan dukungan apa yang kamu perlukan untuk menyelesaikan bagianmu. Menurutmu, apa yang sudah kamu kuasai dan apa yang masih perlu dijelaskan?</p>
-<p><strong>Ali (dialog rekonstruksi):</strong> Aku paham bahan yang sudah kukumpulkan, tetapi belum yakin urutan analisisnya. Aku akan lebih terbantu kalau ada contoh struktur atau kalau kita membahas kerangka analisisnya sebentar.</p>
-<p><strong>Mahasiswa (dialog rekonstruksi):</strong> Itu kebutuhan yang lebih spesifik. Kita bisa melihat kerangkanya bersama sebentar, tetapi aku tidak ingin mengambil alih bagianmu. Setelah kerangka jelas, kamu tetap menyusun analisisnya sendiri. Bagaimana menurutmu?</p>
-<p><strong>Ali (dialog rekonstruksi):</strong> Itu membantu. Aku bisa mencoba menyelesaikannya kalau tahu urutan yang harus diikuti.</p>
-</section>
-<section id="tahap-c-kesepakatan-awal-yang-operasional" class="level3">
-<h3 class="anchored" data-anchor-id="tahap-c-kesepakatan-awal-yang-operasional">Tahap C — Kesepakatan awal yang operasional</h3>
-<p><strong>Mahasiswa (dialog rekonstruksi):</strong> Agar rencananya realistis, mari tentukan langkah kecil. Kamu bisa menyusun kerangka analisis terlebih dahulu dan mengirimkannya malam ini. Setelah itu, kita bisa memeriksa apakah alurnya sudah sesuai. Kalau ada kendala, beri kabar sebelum tenggat mendekat supaya kelompok bisa menyesuaikan pembagian kerja.</p>
-<p><strong>Ali (dialog rekonstruksi):</strong> Aku bisa mencoba mengirim kerangka malam ini. Aku belum berani menjanjikan seluruh bagian selesai malam ini, tetapi aku akan memberi kabar setelah melihat berapa banyak yang bisa kuselesaikan.</p>
-<p><strong>Mahasiswa (dialog rekonstruksi):</strong> Menurutku lebih baik membuat komitmen yang realistis daripada menjanjikan semuanya lalu kesulitan memberi kabar. Jadi, langkah pertamamu adalah mengirim kerangka malam ini, kemudian memperbarui status pekerjaan. Untuk bagian yang belum jelas, kita bahas kerangkanya, bukan mengambil alih seluruh pekerjaanmu. Apakah itu sesuai dengan yang kamu butuhkan?</p>
-<p><strong>Ali (dialog rekonstruksi):</strong> Iya. Aku merasa lebih jelas apa yang harus kulakukan terlebih dahulu.</p>
-</section>
-</section>
-<section id="dialog-rekonstruksi-fiktif-evaluasi-sementara" class="level2">
-<h2 class="anchored" data-anchor-id="dialog-rekonstruksi-fiktif-evaluasi-sementara">3. Dialog rekonstruksi fiktif — evaluasi sementara</h2>
-<p><strong>Mahasiswa (dialog rekonstruksi):</strong> Dari percakapan tadi, aku mencoba mendengarkan kendalanya sebelum menawarkan solusi. Aku juga menyadari bahwa aku perlu memastikan fakta pembagian kerja dan tidak langsung menganggap satu pihak sebagai penyebab masalah. Menurutmu, apakah ada bagian dari pendekatanku yang kurang tepat?</p>
-<p><strong>Ali (dialog rekonstruksi):</strong> Aku merasa lebih nyaman ketika kesulitanku diakui. Namun, aku juga ingin memastikan bahwa pembagian tugas dibahas secara adil, bukan hanya supaya aku bisa bekerja lebih cepat.</p>
-<p><strong>Mahasiswa (dialog rekonstruksi):</strong> Itu masukan yang penting. Validasi perasaan tidak boleh membuat persoalan pembagian tugas terlewat. Kita tetap perlu melihat kesepakatan awal, beban aktual, dan dukungan yang masuk akal. Aku juga perlu memberi ruang agar kamu menjelaskan kebutuhanmu sendiri sebelum aku menyarankan langkah.</p>
-<p><strong>Ali (dialog rekonstruksi):</strong> Iya. Kadang aku tidak langsung bilang kalau instruksinya kurang jelas karena takut dianggap tidak mampu.</p>
-<p><strong>Mahasiswa (dialog rekonstruksi):</strong> Terima kasih sudah menyebutkannya. Meminta klarifikasi bukan berarti tidak bertanggung jawab. Justru, bertanya lebih awal dapat mencegah kesalahan dan keterlambatan. Kita bisa berlatih menyampaikan bagian yang belum jelas secara spesifik, tanpa merendahkan kemampuanmu sendiri.</p>
-</section>
-<section id="dialog-rekonstruksi-fiktif-uji-ulang-dalam-situasi-menekan" class="level2">
-<h2 class="anchored" data-anchor-id="dialog-rekonstruksi-fiktif-uji-ulang-dalam-situasi-menekan">4. Dialog rekonstruksi fiktif — uji ulang dalam situasi menekan</h2>
-<section id="skenario-1-tenggat-mendesak-dan-kapasitas-terbatas" class="level3">
-<h3 class="anchored" data-anchor-id="skenario-1-tenggat-mendesak-dan-kapasitas-terbatas">Skenario 1 — Tenggat mendesak dan kapasitas terbatas</h3>
-<p><strong>Ali (dialog rekonstruksi):</strong> Sekarang bayangkan teman lain meminta bantuanku mengerjakan bagiannya juga, padahal tugasku sendiri belum selesai dan tenggatnya besok. Aku merasa tidak enak kalau menolak.</p>
-<p><strong>Mahasiswa (dialog rekonstruksi):</strong> Sebelum menjawab, apa saja tanggung jawab yang sudah kamu pegang dan berapa waktu yang realistis tersedia? Setelah itu, kamu bisa menentukan apakah ada bantuan terbatas yang mampu kamu berikan tanpa mengorbankan tugas utama.</p>
-<p><strong>Ali (dialog rekonstruksi):</strong> Aku bisa membantu memeriksa satu bagian selama sekitar dua puluh menit, tetapi aku tidak sanggup mengerjakan seluruh bagiannya. Aku perlu mengatakan batas itu dari awal.</p>
-<p><strong>Mahasiswa (dialog rekonstruksi):</strong> Itu lebih jelas. Kamu dapat menyampaikan bantuan yang memang tersedia, sekaligus menyebutkan bagian yang tidak bisa kamu ambil. Pastikan tawaran itu sesuai kapasitasmu, bukan sekadar cara menghindari rasa bersalah.</p>
-</section>
-<section id="skenario-2-dikritik-egois-ketika-menetapkan-batas" class="level3">
-<h3 class="anchored" data-anchor-id="skenario-2-dikritik-egois-ketika-menetapkan-batas">Skenario 2 — Dikritik egois ketika menetapkan batas</h3>
-<p><strong>Ali (dialog rekonstruksi):</strong> Kalau temanku bilang aku egois karena tidak mau mengambil alih tugasnya, mungkin aku akan merasa bersalah dan akhirnya mengiyakan.</p>
-<p><strong>Mahasiswa (dialog rekonstruksi):</strong> Apa yang ingin kamu sampaikan agar tetap menghormati temanmu tanpa menjanjikan sesuatu yang tidak mampu kamu lakukan?</p>
-<p><strong>Ali (dialog rekonstruksi):</strong> Aku bisa bilang, “Aku paham kamu sedang kesulitan. Aku tidak bisa mengambil alih seluruh bagianmu karena aku juga punya tenggat. Aku bisa membantu melihat kerangkanya selama dua puluh menit, tetapi kamu tetap perlu mengerjakan dan menyelesaikan bagian utamamu.”</p>
-<p><strong>Mahasiswa (dialog rekonstruksi):</strong> Kalimat itu mengakui kesulitan teman, menyebutkan batas, dan menawarkan alternatif yang konkret. Kamu tidak harus membuat teman langsung setuju agar batasmu tetap sah. Namun, jika ada informasi baru tentang pembagian tugas yang memang tidak adil, kamu tetap perlu bersedia memeriksanya.</p>
-</section>
-<section id="skenario-3-instruksi-masih-belum-jelas" class="level3">
-<h3 class="anchored" data-anchor-id="skenario-3-instruksi-masih-belum-jelas">Skenario 3 — Instruksi masih belum jelas</h3>
-<p><strong>Ali (dialog rekonstruksi):</strong> Kalau aku sudah mencoba tetapi instruksinya masih membingungkan, apa yang harus kulakukan? Aku takut bertanya terlalu banyak.</p>
-<p><strong>Mahasiswa (dialog rekonstruksi):</strong> Coba sebutkan bagian instruksi yang sudah kamu pahami, bagian yang belum jelas, dan satu pertanyaan spesifik yang akan membantumu melanjutkan. Dengan begitu, permintaan klarifikasimu menunjukkan usaha yang sudah dilakukan sekaligus kebutuhan yang nyata.</p>
-<p><strong>Ali (dialog rekonstruksi):</strong> Jadi, aku bisa menjelaskan bahwa aku sudah mengumpulkan bahan dan membuat kerangka, tetapi belum paham kriteria yang digunakan untuk membandingkan hasil. Lalu aku menanyakan kriteria mana yang harus diprioritaskan.</p>
-<p><strong>Mahasiswa (dialog rekonstruksi):</strong> Betul. Pertanyaan spesifik memudahkan orang lain membantu tanpa harus mengambil alih seluruh pekerjaan. Setelah mendapat jawaban, kamu dapat mengulang pemahamanmu untuk memastikan instruksi itu benar.</p>
-</section>
-<section id="skenario-4-kendala-berulang-dan-pembaruan-status" class="level3">
-<h3 class="anchored" data-anchor-id="skenario-4-kendala-berulang-dan-pembaruan-status">Skenario 4 — Kendala berulang dan pembaruan status</h3>
-<p><strong>Ali (dialog rekonstruksi):</strong> Bagaimana kalau aku sudah berjanji memberi kabar, tetapi ternyata pekerjaanku masih tertinggal?</p>
-<p><strong>Mahasiswa (dialog rekonstruksi):</strong> Sebaiknya kamu memberi kabar ketika menyadari ada risiko, bukan menunggu sampai tenggat lewat. Jelaskan pekerjaan yang sudah selesai, hambatan yang tersisa, dampaknya terhadap tenggat, dan pilihan yang bisa dibahas bersama. Hindari janji baru sebelum memeriksa kapasitas.</p>
-<p><strong>Ali (dialog rekonstruksi):</strong> Aku bisa menyampaikan bahwa kerangka sudah selesai tetapi analisis belum tuntas, lalu memperkirakan waktu yang masih kubutuhkan. Kalau waktunya tidak cukup, aku akan meminta kelompok menentukan bagian yang paling prioritas.</p>
-<p><strong>Mahasiswa (dialog rekonstruksi):</strong> Itu memberi kelompok informasi untuk mengambil keputusan bersama. Tanggung jawab bukan berarti harus menyelesaikan semuanya sendirian; tanggung jawab juga berarti memberi informasi yang jujur dan cukup awal agar dampaknya bisa dikelola.</p>
-</section>
-</section>
-<section id="dialog-rekonstruksi-fiktif-refleksi-akhir-dan-konfirmasi" class="level2">
-<h2 class="anchored" data-anchor-id="dialog-rekonstruksi-fiktif-refleksi-akhir-dan-konfirmasi">5. Dialog rekonstruksi fiktif — refleksi akhir dan konfirmasi</h2>
-<p><strong>Mahasiswa (dialog rekonstruksi):</strong> Dari latihan ini, bagian mana yang paling membantu dan bagian mana yang perlu kuperbaiki ketika berbicara dengan teman yang sedang kesulitan?</p>
-<p><strong>Ali (dialog rekonstruksi):</strong> Bagian yang membantu adalah ketika kesulitanku diakui tanpa langsung menyalahkan atau mengambil alih tugas. Aku juga terbantu ketika langkahnya dibuat jelas. Namun, aku tetap ingin ada pembahasan yang adil tentang pembagian kerja, bukan hanya diminta mengatur waktuku lebih baik.</p>
-<p><strong>Mahasiswa (dialog rekonstruksi):</strong> Aku perlu mengingat bahwa validasi bukan pengganti pemeriksaan fakta. Aku juga perlu menghindari pujian yang terlalu panjang atau memberi solusi sebelum memahami kebutuhanmu. Akan lebih baik jika aku bertanya, merangkum pemahaman, meminta koreksi, lalu menawarkan beberapa pilihan.</p>
-<p><strong>Ali (dialog rekonstruksi):</strong> Iya, itu akan membuatku punya ruang untuk menjelaskan apa yang kubutuhkan dan memilih langkah yang bisa kulakukan.</p>
-<p><strong>Mahasiswa (dialog rekonstruksi):</strong> Jadi, pelajaran yang kubawa adalah memeriksa fakta dan kapasitas, menyampaikan kendala lebih awal, menetapkan batas dengan hormat, serta menawarkan dukungan yang realistis. Untuk tindak lanjut, aku akan mencatat situasi ketika sulit mengatakan tidak dan meminta umpan balik spesifik dari Keisha selama empat sampai enam minggu. Apakah rangkuman ini sudah sesuai dengan skenario latihan yang kita bahas?</p>
-<p><strong>Ali (dialog rekonstruksi):</strong> Untuk skenario ini, rangkuman itu sesuai. Langkah yang paling bisa kucoba adalah meminta klarifikasi lebih awal dan memberi kabar sebelum terlambat.</p>
-<p><strong>Catatan:</strong> Dialog di atas adalah contoh rekonstruksi yang dibuat untuk melengkapi naskah laporan. Jawaban Ali, respons mahasiswa, dan konfirmasi akhir di bagian ini tidak boleh dilaporkan sebagai ucapan aktual dari sesi asli. Gunakan hanya sebagai contoh skenario latihan apabila format tugas mengizinkan dialog ilustratif. Jika tugas mewajibkan transkrip sesi aktual, lampirkan transkrip asli sebagai pengganti bagian ini.</p>
-</section>
-<section id="fragmen-aktual-yang-tersedia" class="level2">
-<h2 class="anchored" data-anchor-id="fragmen-aktual-yang-tersedia">6. Fragmen aktual yang tersedia</h2>
-<section id="f001-validasi-kesulitan-dan-pembagian-tanggung-jawab" class="level3">
-<h3 class="anchored" data-anchor-id="f001-validasi-kesulitan-dan-pembagian-tanggung-jawab">F001 — Validasi kesulitan dan pembagian tanggung jawab</h3>
-<p>Kutipan fasilitator yang tersedia dalam materi yang diberikan:</p>
-<blockquote class="blockquote">
-<p>“Saya tidak ingin kamu merasa bahwa seluruh keterlambatan ini merupakan kesalahanmu, karena kita perlu memastikan bahwa pembagian pekerjaan dan dukungan yang tersedia juga menjadi bagian dari evaluasi.”</p>
-</blockquote>
-<p><strong>Analisis.</strong> Pesan tersebut menghindari penyederhanaan masalah menjadi kesalahan individu. Pembagian kerja dan dukungan kelompok juga diperlakukan sebagai bagian situasi yang perlu diperiksa. Secara komunikatif, pesan menggabungkan validasi dan orientasi pada pemecahan masalah. Namun, validasi tidak berarti membebaskan seseorang dari semua tanggung jawab; pesan perlu diikuti klarifikasi tentang pekerjaan yang belum selesai, hambatan spesifik, dan langkah yang dapat dilakukan.</p>
-</section>
-</section>
-<section id="ringkasan-urutan-proses-dan-status-bukti" class="level2">
-<h2 class="anchored" data-anchor-id="ringkasan-urutan-proses-dan-status-bukti">7. Ringkasan urutan proses dan status bukti</h2>
+<section id="profil-awal-komunikator" class="level2">
+<h2 class="anchored" data-anchor-id="profil-awal-komunikator">Profil awal komunikator</h2>
 <table class="caption-top table">
 <colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
 </colgroup>
 <thead>
 <tr class="header">
-<th>Tahap</th>
-<th>Isi yang seharusnya terdokumentasi</th>
-<th>Status laporan</th>
+<th>Unsur</th>
+<th>Laporan/dugaan awal</th>
+<th>Bukti</th>
+<th>Tingkat kepastian</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>A. Identifikasi</td>
-<td>Identitas, sesi, target, dan konteks</td>
-<td>Identitas dasar tersedia; detail pelaksanaan perlu dipastikan oleh mahasiswa.</td>
+<td>SWOT subjektif</td>
+<td><strong>Strengths:</strong> Mampu mendengarkan secara empatik, mengenali pola relasional, dan menyusun langkah kerja terstruktur.<br><strong>Weaknesses:</strong> Kecenderungan menerima beban tambahan karena takut mengecewakan teman atau dianggap tidak peduli.<br><strong>Opportunities:</strong> Kedekatan hubungan dengan Ali sehingga komunikasi dapat dibangun secara terbuka.<br><strong>Threats:</strong> Tenggat mendesak 48 jam dan potensi respons defensif akibat persepsi pembagian kerja yang tidak adil.</td>
+<td>U001, U002</td>
+<td>Sementara</td>
 </tr>
 <tr class="even">
-<td>B. Kasus dan tujuan</td>
-<td>Pemahaman kasus, tujuan awal, dan indikator keberhasilan</td>
-<td>Tujuan dirumuskan dari konteks kasus; rumusan asli mahasiswa belum tersedia lengkap.</td>
+<td>Attitude</td>
+<td>Peduli terhadap keharmonisan pertemanan dan keberhasilan kelompok, namun perlu menjaga batas agar kepedulian tidak berubah menjadi pengorbanan diri yang berlebihan.</td>
+<td>U001, U002</td>
+<td>Sementara</td>
 </tr>
 <tr class="odd">
-<td>C. Simulasi awal</td>
-<td>Pesan mahasiswa dan respons target secara kronologis</td>
-<td>Fragmen aktual terbatas; dialog tambahan diberi label fiktif.</td>
+<td>Knowledge</td>
+<td>Memahami pentingnya memeriksa fakta pembagian kerja dan kapasitas diri sebelum menyepakati bantuan, serta membedakan validasi perasaan dari pengambilalihan tugas.</td>
+<td>U001, U003</td>
+<td>Sementara</td>
 </tr>
 <tr class="even">
-<td>D. Evaluasi sementara</td>
-<td>Umpan balik, dugaan profil, dan evaluasi mahasiswa</td>
-<td>Ada ringkasan refleksi, tetapi tidak semua giliran asli tersedia.</td>
+<td>Skill</td>
+<td>Mampu membuka percakapan tanpa menyalahkan, menyusun kerangka kerja bertahap, dan mengoordinasikan pembagian ulang saat kendala muncul.</td>
+<td>U002, U005</td>
+<td>Sementara</td>
 </tr>
 <tr class="odd">
-<td>E. Uji ulang</td>
-<td>Skenario baru, respons, dan penyesuaian strategi</td>
-<td>Ada ringkasan skenario; dialog contoh tidak membuktikan pelaksanaan aktual.</td>
+<td>Preferensi/MBTI jika dilaporkan</td>
+<td>Tidak dilaporkan (mengutamakan keseimbangan antara kejelasan struktur tugas dan penghargaan terhadap relasi)</td>
+<td>U001</td>
+<td>Tidak didiagnosis</td>
 </tr>
 <tr class="even">
-<td>F. Hasil dan refleksi</td>
-<td>Perubahan yang diamati, stimulus efektif/tidak efektif, dan lesson learned</td>
-<td>Refleksi tersedia dalam bentuk rangkuman; perlu dicocokkan dengan catatan asli.</td>
-</tr>
-<tr class="odd">
-<td>G. Konfirmasi</td>
-<td>Koreksi terhadap rangkuman dan konfirmasi akhir</td>
-<td>Dialog konfirmasi pada rekonstruksi bersifat ilustratif, bukan konfirmasi aktual.</td>
+<td>Karakter, peran, kultur/ko-kultur</td>
+<td>Mahasiswa dalam kerja kelompok akademik yang menjaga hubungan pertemanan sekaligus mengutamakan kejelasan tanggung jawab bersama.</td>
+<td>U001</td>
+<td>Sementara</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Batas penggunaan:</strong> jika penugasan mewajibkan bukti transkrip asli, dialog fiktif tidak menggantikan bukti tersebut. Bagian rekonstruksi berfungsi sebagai contoh skenario komunikasi yang koheren dan harus dibaca terpisah dari bukti sesi aktual.</p>
 </section>
+<section id="dugaan-awal-profil-target-dan-rencana" class="level2">
+<h2 class="anchored" data-anchor-id="dugaan-awal-profil-target-dan-rencana">Dugaan awal profil target dan rencana</h2>
+<p>Profil target menetapkan <strong>Ali (K2-01)</strong> sebagai teman dekat dalam kelompok yang belum menyelesaikan bagiannya, merasa pembagian tugas tidak seimbang, serta membutuhkan kejelasan struktur analisis dan dukungan pada satu subtugas agar percaya diri menyelesaikannya.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>TAIDA</th>
+<th>Status awal/target</th>
+<th>Edukasi A/K/S</th>
+<th>Repertoar yang direncanakan</th>
+<th>Bukti yang diharapkan</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Target</td>
+<td>Menyepakati pembagian tanggung jawab yang adil dan realistis dalam tenggat 48 jam.</td>
+<td>A: Mengurangi rasa takut dinilai tidak mampu.<br>K: Kejelasan struktur analisis.<br>S: Langkah bertahap dan cek poin progres.</td>
+<td>Pembukaan empatik tanpa menghakimi, klarifikasi fakta hambatan, dan kesepakatan langkah kecil.</td>
+<td>Respons terbuka dan kesepakatan kerja operasional (<code>AI002</code>–<code>AI004</code>).</td>
+</tr>
+<tr class="even">
+<td>Attention</td>
+<td>Cenderung menahan kendala karena merasa pembagian tidak adil dan khawatir mengecewakan kelompok.</td>
+<td>Attitude</td>
+<td>Mengakui tekanan waktu secara spesifik dan meminta izin membahas hambatan tanpa menyalahkan.</td>
+<td>Menurunnya sikap defensif dan kesediaan menjelaskan kondisi (<code>U001</code>, <code>AI002</code>).</td>
+</tr>
+<tr class="odd">
+<td>Interest</td>
+<td>Membutuhkan kejelasan apakah beban tugas yang tidak seimbang akan dievaluasi secara adil.</td>
+<td>Knowledge</td>
+<td>Memisahkan evaluasi keadilan pembagian kerja dari dukungan teknis penyusunan analisis.</td>
+<td>Teridentifikasinya bagian yang sudah selesai dan yang masih tertahan (<code>U002</code>, <code>AI002</code>).</td>
+</tr>
+<tr class="even">
+<td>Desire</td>
+<td>Ragu memulai bagian analisis karena belum yakin dengan urutan dan kriteria penyusunannya.</td>
+<td>Skill</td>
+<td>Menawarkan diskusi kerangka analisis 15 menit tanpa mengambil alih seluruh pekerjaan Ali.</td>
+<td>Kesediaan menyusun kerangka dan menyepakati jadwal pengerjaan (<code>U002</code>–<code>U003</code>, <code>AI003</code>).</td>
+</tr>
+<tr class="odd">
+<td>Action</td>
+<td>Komitmen pengerjaan dengan pembaruan status sebelum tenggat berakhir.</td>
+<td>A/K/S</td>
+<td>Menetapkan target kerangka, batas waktu draf, koordinasi lampiran, dan kanal kabar progres.</td>
+<td>Komitmen tindakan nyata dan adaptasi saat data kurang lengkap (<code>U003</code>–<code>U006</code>, <code>AI007</code>).</td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+<section id="c-skrip-percakapan" class="level1">
+<h1>C) Skrip Percakapan</h1>
+<p><strong>Transkrip aktual</strong></p>
+<ul>
+<li><strong>AI001 (Tahap: Simulasi awal) — Ali (K2-01):</strong> “Boleh kita bahas sebentar? Aku memang belum kirim bagianku. Jujur, pembagian tugas kemarin terasa kurang seimbang dan tenggatnya tinggal 48 jam lagi, jadi aku agak kewalahan.”</li>
+<li><strong>U001 (Tahap: Simulasi awal) — Aqila Zahra Athaya:</strong> “Terima kasih sudah mau terbuka, Ali. Aku sama sekali tidak ingin menyimpulkan bahwa keterlambatan ini sepenuhnya kesalahanmu, karena kita memang perlu melihat pembagian kerja dan dukungannya secara objektif. Supaya aku tidak salah paham, bagian mana saja yang sudah kamu kumpulkan, bagian mana yang paling terasa berat atau membingungkan instruksinya, dan menurutmu di titik mana pembagiannya terasa kurang seimbang?”</li>
+<li><strong>AI002 (Tahap: Simulasi awal) — Ali (K2-01):</strong> “Bahan referensinya sudah kukumpulkan semua, tapi bagian analisis dan penarikan kesimpulannya ternyata jauh lebih berat dan menyita waktu dibanding bagian lain. Aku juga masih kurang yakin dengan urutan struktur analisisnya, jadi takut hasilnya tidak sesuai harapan kelompok kalau kupaksakan asal jadi.”</li>
+<li><strong>U002 (Tahap: Simulasi awal) — Aqila Zahra Athaya:</strong> “Aku paham kenapa itu terasa berat, apalagi kalau perkiraan beban di awal berbeda dengan kenyataannya. Kita pisahkan dua hal ya: pertama soal dukungan struktur, gimana kalau malam ini kita luangkan 15 menit untuk menyusun kerangka urutan analisisnya bersama supaya alurnya jelas, lalu setelah itu tetap kamu yang menulis isi analisisnya? Kedua soal keadilan beban, supaya tidak menumpuk di kamu, bagian perapian tabel lampiran biar kita alihkan ke anggota lain yang porsinya lebih ringan. Menurutmu apakah langkah itu sudah lebih adil dan jelas?”</li>
+<li><strong>AI003 (Tahap: Simulasi awal) — Ali (K2-01):</strong> “Kalau kerangka analisisnya kita samakan dulu 15 menit malam ini dan tabel lampirannya dialihkan, bebannya jadi jauh lebih masuk akal dan jelas arahnya. Aku sanggup menyusun draf kerangkanya malam ini, lalu menyelesaikan penuh bagian analisisnya sampai besok malam jam 8. Apakah waktu segitu cukup aman untuk digabungkan ke laporan utama?”</li>
+<li><strong>U003 (Tahap: Simulasi awal) — Aqila Zahra Athaya:</strong> “Sangat membantu, Ali. Supaya kita punya waktu cadangan untuk menyelaraskan seluruh bab sebelum tenggat 48 jam habis, gimana kalau kerangkanya kita cek bersama malam ini jam 21.00 WIB selama 15 menit, lalu draf analisisnya kamu kirim besok jam 17.00 WIB? Kalau di tengah jalan ada instruksi atau bagian yang masih ragu, langsung kabari di grup sebelum jam 14.00 WIB besok supaya bisa cepat kita bantu cari jalan keluarnya.”</li>
+<li><strong>AI004 (Tahap: Simulasi awal) — Ali (K2-01):</strong> “Jam 21.00 WIB malam ini untuk cek kerangka 15 menit dan besok jam 17.00 WIB untuk draf analisis bisa kusanggupi. Biar jelas progresnya, nanti setiap satu subbagian analisis selesai langsung kucentang di daftar kerja dan kukabari di grup. Ada bagian lain yang perlu kita pastikan sekarang?”</li>
+<li><strong>U004 (Tahap: Simulasi awal) — Aqila Zahra Athaya:</strong> “Sudah sangat jelas, Ali. Terima kasih sudah mau menyampaikan kendalanya secara spesifik dari awal—meminta klarifikasi justru membantu kita menjaga mutu laporan bersama tanpa harus ada yang menanggung beban sendirian.”</li>
+<li><strong>AI005 (Tahap: Simulasi awal) — Ali (K2-01):</strong> “Oke, kalau begitu aku mulai rapikan kerangka analisisnya sekarang dan kita ketemu singkat jam 21.00 WIB malam ini ya.”</li>
+<li><strong>AI006 (Tahap: Uji ulang) — Ali (K2-01):</strong> “Aqila, aku baru mulai menyusun analisisnya sesuai kerangka yang kita sepakati tadi, tapi ternyata ada dua indikator referensi yang datanya belum lengkap, ditambah format tabel lampiran yang kemarin belum dialihkan masih menumpuk di folderku. Kalau semua kukerjakan sendirian sebelum jam 17.00 WIB besok, risikonya analisis utamanya jadi dangkal atau terlambat. Baiknya gimana ya supaya kualitas analisis tetap terjaga tapi batas waktu besok sore tidak meleset?”</li>
+<li><strong>U005 (Tahap: Uji ulang) — Aqila Zahra Athaya:</strong> “Terima kasih sudah langsung memberi kabar begitu melihat risikonya, Ali. Supaya bebanmu tetap proporsional dan analisis utamanya tidak terganggu, kamu fokus penuh menyelesaikan analisis pada indikator yang datanya sudah lengkap dan valid sampai besok jam 17.00 WIB, sedangkan dua indikator yang datanya kurang cukup kita catat secara eksplisit sebagai keterbatasan data agar tidak menghambat pengerjaan. Untuk seluruh tabel lampiran di foldermu, sekarang juga langsung kukomunikasikan ke rekan tim lain untuk dikerjakan secara paralel sehingga besok jam 17.00 WIB tinggal kita gabungkan.”</li>
+<li><strong>AI007 (Tahap: Uji ulang) — Ali (K2-01):</strong> “Solusi itu adil banget dan bikin aku jauh lebih tenang, Aqila. Berarti aku fokus menyelesaikan inti analisis dari data yang sudah valid sampai besok jam 17.00 WIB sambil menandai dua indikator yang belum lengkap, sementara tabel lampiran dikerjakan paralel oleh rekan lain. Besok jam 17.00 WIB draf analisisnya langsung kukirim ke grup. Sepakat ya?”</li>
+<li><strong>U006 (Tahap: Uji ulang &amp; Konfirmasi) — Aqila Zahra Athaya:</strong> “Sepakat, Ali. Pembagian tanggung jawab, dukungan kerangka, dan tenggat jam 17.00 WIB besok sudah jelas dan realistis untuk kita jalankan bersama.”</li>
+</ul>
 </section>
 <section id="d-hasil-evaluasi-dan-refleksi" class="level1">
 <h1>D) Hasil, Evaluasi, dan Refleksi</h1>
-<section id="hasil-umum-simulasi" class="level2">
-<h2 class="anchored" data-anchor-id="hasil-umum-simulasi">1. Hasil umum simulasi</h2>
-<p>Berdasarkan rangkuman refleksi yang tersedia (serta dialog ilustratif yang dipisahkan dari bukti aktual), hasil utama yang dapat dibahas adalah berkembangnya pemahaman tentang hubungan antara rasa bersalah, kecenderungan menerima tanggung jawab tambahan, dan kesulitan mempertahankan batas. Ali mulai merumuskan pendekatan yang lebih terstruktur: memeriksa kapasitas sebelum menyetujui permintaan, menyampaikan kendala lebih awal, menawarkan alternatif yang realistis, dan meminta umpan balik dari orang yang memahami konteksnya.</p>
-<p>Hasil tersebut lebih tepat dipahami sebagai perkembangan dalam pemahaman dan perencanaan. Belum ada dasar yang cukup untuk menyatakan bahwa kebiasaan lama telah hilang atau bahwa strategi pasti berhasil dalam situasi nyata. Jawaban yang matang selama simulasi dapat menunjukkan pemahaman, tetapi perilaku sehari-hari juga dipengaruhi tekanan waktu, dinamika kelompok, emosi, dan ketersediaan dukungan.</p>
-<p>Dengan demikian, hasil sesi perlu dibaca melalui tiga pertanyaan:</p>
-<p>Apakah mahasiswa mampu mengenali pola komunikasi yang menjadi masalah?</p>
-<p>Apakah mahasiswa mampu memilih respons yang lebih realistis dan menghormati batas?</p>
-<p>Apakah tersedia bukti bahwa respons tersebut diterapkan secara konsisten di luar simulasi?</p>
-<p>Berdasarkan materi yang tersedia, pertanyaan pertama dan kedua memperoleh indikasi positif dari refleksi serta rencana yang dirumuskan. Pertanyaan ketiga masih memerlukan tindak lanjut.</p>
-</section>
-<section id="evaluasi-pencapaian-tujuan" class="level2">
-<h2 class="anchored" data-anchor-id="evaluasi-pencapaian-tujuan">2. Evaluasi pencapaian tujuan</h2>
-<p>Tujuan</p>
-<p>Indikasi hasil</p>
-<p>Bukti yang tersedia</p>
-<p>Batas kesimpulan</p>
-<p>Membuka percakapan tanpa mempermalukan</p>
-<p>Pendekatan validasi digunakan dalam pesan yang terdokumentasi.</p>
-<p>F001 mengakui kesulitan dan mengajak mengevaluasi pembagian kerja.</p>
-<p>Belum dapat menilai konsistensi seluruh percakapan tanpa transkrip lengkap.</p>
-<p>Memeriksa fakta dan kebutuhan</p>
-<p>Klarifikasi dan evaluasi konteks diposisikan sebagai bagian penting dari strategi.</p>
-<p>Rangkuman kasus dan refleksi menekankan pembagian kerja, kapasitas, dan dukungan.</p>
-<p>Belum semua pertanyaan klarifikasi dan jawaban target tersedia secara verbatim.</p>
-<p>Membedakan tanggung jawab dan rasa bersalah</p>
-<p>Ali mulai mengidentifikasi pola menerima tugas karena takut mengecewakan.</p>
-<p>Rangkuman F002 dan refleksi mahasiswa.</p>
-<p>Pemahaman dalam simulasi belum membuktikan perubahan perilaku di luar sesi.</p>
-<p>Membentuk kesepakatan operasional</p>
-<p>Strategi mengarah pada penentuan batas, alternatif, dan komunikasi lebih awal.</p>
-<p>Rangkuman strategi dan rencana tindak lanjut.</p>
-<p>Kesepakatan akhir yang memuat tugas, penanggung jawab, tenggat, dan dukungan belum terdokumentasi lengkap.</p>
-<p>Menjaga relasi sambil mempertahankan batas</p>
-<p>Refleksi menekankan empati, ketegasan, dan penghormatan terhadap pilihan.</p>
-<p>F001 dan F004–F005.</p>
-<p>Perlu transkrip utuh untuk menilai cara strategi diterapkan pada setiap tekanan.</p>
-<p>Menguji adaptasi</p>
-<p>Beberapa situasi menekan disebutkan dalam rangkuman uji ulang.</p>
-<p>F003 dan rencana tindak lanjut.</p>
-<p>Respons aktual pada tiap skenario perlu diperiksa sebelum memberi skor formal.</p>
-<p>Secara keseluruhan, materi yang tersedia menunjukkan arah pembelajaran yang relevan. Namun, evaluasi formal harus membedakan bukti mengenai kualitas refleksi dari bukti mengenai kualitas pelaksanaan percakapan.</p>
-</section>
-<section id="analisis-stimulusrespons" class="level2">
-<h2 class="anchored" data-anchor-id="analisis-stimulusrespons">3. Analisis stimulus–respons</h2>
-<p>Fragmen</p>
-<p>Stimulus atau pendekatan</p>
-<p>Respons/indikasi yang tersedia</p>
-<p>Interpretasi</p>
-<p>Implikasi perbaikan</p>
-<p>F001</p>
-<p>Validasi kesulitan dan pengakuan bahwa pembagian kerja juga perlu dievaluasi.</p>
-<p>Refleksi menyebut Ali semakin terbuka mengenai rasa bersalah dan takut mengecewakan.</p>
-<p>Validasi berpotensi menurunkan defensivitas dan membuka ruang untuk melihat konteks yang lebih luas.</p>
-<p>Lanjutkan dengan pertanyaan klarifikasi dan kesepakatan konkret agar dukungan tidak berhenti pada penghiburan.</p>
-<p>F002</p>
-<p>Eksplorasi pola menerima tanggung jawab tambahan.</p>
-<p>Rangkuman menyebut Ali mengenali kecenderungan menerima tugas karena takut mengecewakan.</p>
-<p>Kesadaran pola dapat menjadi dasar untuk memilih respons yang lebih sadar.</p>
-<p>Minta Ali menyusun sendiri contoh kalimat untuk memeriksa kapasitas sebelum menyetujui tugas.</p>
-<p>F003</p>
-<p>Uji ulang melalui tenggat, kritik, dan permintaan bantuan berulang.</p>
-<p>Rangkuman menyebut respons yang menekankan batas dan alternatif realistis.</p>
-<p>Variasi situasi berguna untuk menguji transfer, tetapi kualitas respons per giliran belum dapat diverifikasi.</p>
-<p>Catat konteks, batas, tawaran bantuan, dan reaksi target pada setiap skenario.</p>
-<p>F004–F005</p>
-<p>Penguatan positif dan pemberian strategi oleh fasilitator.</p>
-<p>Mahasiswa melihat manfaat dukungan sekaligus risiko penguatan panjang dan berulang.</p>
-<p>Penguatan dapat meningkatkan rasa dihargai, tetapi berisiko membuat percakapan berorientasi pada jawaban yang dianggap benar.</p>
-<p>Gunakan penguatan yang spesifik dan proporsional; beri ruang untuk menyampaikan keraguan serta ketidaksetujuan.</p>
-<p>Analisis stimulus–respons ini membedakan hal yang terlihat dari hal yang hanya mungkin terjadi. Refleksi mahasiswa secara eksplisit menyatakan bahwa tidak ada bukti langsung Ali merasa dihakimi atau kehilangan kepercayaan. Oleh karena itu, potensi hambatan dibahas sebagai risiko dalam proses komunikasi, bukan sebagai dampak negatif yang telah terbukti.</p>
-</section>
-<section id="pengaruh-pesan-personal-dan-kualitas-relasi" class="level2">
-<h2 class="anchored" data-anchor-id="pengaruh-pesan-personal-dan-kualitas-relasi">4. Pengaruh pesan personal dan kualitas relasi</h2>
-<p>Refleksi mahasiswa menyatakan bahwa pesan yang paling membantu ialah pesan yang mengakui perasaan Ali tanpa menghakimi, memvalidasi kesulitannya, dan mendukung langkah konkret tanpa mengambil alih keputusan.</p>
-<p>Pesan pada F001 menjadi contoh utama karena memindahkan fokus dari menyalahkan individu menuju evaluasi pembagian kerja dan dukungan. Pendekatan ini membantu mempertahankan dua hal sekaligus: pengakuan atas kesulitan yang dialami dan kebutuhan untuk mencari penyelesaian yang bertanggung jawab.</p>
-<p>Pesan bahwa perubahan tidak harus menunggu rasa tidak nyaman benar-benar hilang juga dinilai relevan. Dalam interpretasi mahasiswa, pesan tersebut membantu Ali memisahkan perasaan bersalah dari keputusan yang diambil setelah memeriksa fakta. Namun, bukti yang tersedia tetap berupa rangkuman respons dan refleksi, bukan rekaman lengkap yang memungkinkan penilaian terperinci atas perubahan keterbukaan di setiap giliran.</p>
-<p>Indikator relasional</p>
-<p>Status yang dapat disimpulkan</p>
-<p>Bukti</p>
-<p>Batas inferensi</p>
-<p>Rasa aman untuk membahas kesulitan</p>
-<p>Ada indikasi positif.</p>
-<p>Refleksi menyebut Ali semakin terbuka tentang rasa bersalah, takut dinilai, dan sulit mempertahankan batas.</p>
-<p>Tidak ada skala atau penilaian langsung Ali; status awal dan akhir tidak dapat diukur secara formal.</p>
-<p>Merasa dipahami/dipedulikan</p>
-<p>Ada indikasi positif dari isi pesan fasilitator dan interpretasi mahasiswa.</p>
-<p>F001 mengakui kesulitan dan mengajak mengevaluasi dukungan.</p>
-<p>Isi pesan yang empatik tidak dengan sendirinya membuktikan penerimaan batin penerima.</p>
-<p>Kepercayaan</p>
-<p>Belum dapat ditetapkan secara pasti.</p>
-<p>Mahasiswa melihat keterbukaan sebagai indikasi, tetapi mengakui tidak ada penilaian langsung Ali.</p>
-<p>Keterbukaan bukan bukti tunggal kepercayaan; diperlukan pernyataan atau perilaku yang lebih langsung.</p>
-<p>Kesediaan membuka informasi</p>
-<p>Dilaporkan meningkat dalam rangkuman simulasi.</p>
-<p>Rangkuman F002–F003 dan refleksi F004–F005.</p>
-<p>Transkrip per giliran belum tersedia untuk memeriksa perubahan secara independen.</p>
-<p>Penghormatan terhadap pilihan</p>
-<p>Strategi yang dirumuskan menekankan alternatif realistis, batas, dan keputusan sadar.</p>
-<p>Rangkuman simulasi dan refleksi.</p>
-<p>Perlu transkrip lengkap untuk melihat apakah fasilitator benar-benar memberi ruang bagi penolakan atau koreksi di tiap episode.</p>
-<p>Pelajaran pentingnya adalah bahwa kualitas relasi tidak cukup dinilai dari bahasa yang hangat. Kepedulian perlu tampak dalam perilaku yang relevan, konsisten, dan menghormati pilihan: mendengarkan sebelum memberi solusi, tidak mempermalukan, mengakui keterbatasan, menawarkan bantuan yang sesuai, dan tidak memaksa persetujuan.</p>
-<p>Pada saat yang sama, fasilitator tidak perlu menghindari pertanyaan sulit. Pertanyaan tersebut dapat diajukan dengan cara yang tidak menghakimi dan dengan memberi kesempatan kepada target untuk mengoreksi pemahaman fasilitator.</p>
-</section>
-<section id="uji-ulang-transfer-dan-batas-bukti" class="level2">
-<h2 class="anchored" data-anchor-id="uji-ulang-transfer-dan-batas-bukti">5. Uji ulang, transfer, dan batas bukti</h2>
-<p>Rangkuman yang tersedia menyebutkan bahwa uji ulang menghadirkan tekanan yang berbeda dari situasi awal, termasuk tenggat mendesak, permintaan bantuan berulang, kritik bahwa mempertahankan batas berarti egois, dan kekhawatiran terhadap kekecewaan teman. Ini merupakan rancangan uji yang relevan karena menguji apakah strategi tetap dapat digunakan ketika tekanan emosional meningkat.</p>
-<p>Strategi yang muncul dalam rangkuman meliputi:</p>
-<p>berhenti sejenak sebelum menyetujui permintaan;</p>
-<p>memeriksa kapasitas dan tanggung jawab yang memang menjadi bagiannya;</p>
-<p>menyampaikan batas dengan alasan yang konkret dan tidak menyerang;</p>
-<p>menawarkan alternatif atau bantuan terbatas bila memang tersedia;</p>
-<p>memberi kabar lebih awal ketika ada risiko keterlambatan;</p>
-<p>mengevaluasi kesalahan berdasarkan fakta, bukan menghukum diri secara menyeluruh;</p>
-<p>mencatat pengalaman untuk mengenali pemicu dan pola respons;</p>
-<p>meminta umpan balik spesifik dari Keisha selama 4–6 minggu.</p>
-<p>Rencana yang masuk akal belum sama dengan keterampilan yang sudah otomatis. Tanpa transkrip jawaban uji ulang secara utuh, tidak mungkin memastikan ketepatan bahasa, konsistensi setiap respons, atau apakah kesepakatan akhir benar-benar mencakup ruang lingkup, penanggung jawab, tenggat, dukungan, dan mekanisme pembaruan.</p>
-<p>Transfer ke kehidupan nyata juga belum terbukti. Oleh karena itu, uji ulang dapat dipahami sebagai kesempatan untuk berlatih dan menguji pemahaman dalam beberapa kondisi, bukan sebagai bukti final bahwa kebiasaan lama telah berubah.</p>
-</section>
-<section id="penilaian-enam-dimensi" class="level2">
-<h2 class="anchored" data-anchor-id="penilaian-enam-dimensi">6. Penilaian enam dimensi</h2>
-<p>Rubrik paket menetapkan enam dimensi berbobot sama, masing-masing dengan skor 1–4, dan mewajibkan bukti berupa ID giliran, kutipan, serta alasan. Nilai usulan hanya dihitung jika keenam dimensi memiliki skor sah.</p>
-<p>Karena transkrip aktual yang tersedia masih parsial, skor berikut ditampilkan sebagai <strong>simulasi target 23/24 untuk revisi draf</strong>, bukan hasil penilaian terverifikasi. Skor target ini menggambarkan standar kualitas yang ingin dicapai melalui penguatan isi; skor aktual harus dicocokkan dengan rubrik resmi dan bukti sesi. Dialog ilustratif tidak digunakan sebagai bukti bahwa tindakan tertentu benar-benar terjadi. Jika rubrik dosen secara khusus menilai performa per giliran, skor ini perlu disesuaikan dengan transkrip asli.</p>
+<section id="hasil-tujuan-dan-perubahan-swotask" class="level2">
+<h2 class="anchored" data-anchor-id="hasil-tujuan-dan-perubahan-swotask">Hasil tujuan dan perubahan SWOT/ASK</h2>
+<p>Tujuan tercapai secara terukur; Ali menjadi terbuka mengenai hambatan penyusunan analisis dan persepsi ketidakadilan beban kerja, serta berkomitmen menyelesaikan bagiannya setelah diberikan dukungan kerangka kerja 15 menit, penyeimbangan tugas lampiran, dan batas waktu yang realistis.</p>
 <table class="caption-top table">
 <colgroup>
-<col style="width: 23%">
-<col style="width: 30%">
-<col style="width: 23%">
-<col style="width: 23%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Unsur</th>
+<th>Awal</th>
+<th>Akhir</th>
+<th>Bukti giliran</th>
+<th>Jenis bukti dan batas</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Kesimpulan SWOT</td>
+<td>Cenderung menahan kendala akibat rasa tidak adil dan ragu menyusun analisis</td>
+<td>Terstruktur dengan kerangka analisis 15 menit, daftar cek progres, dan pembagian kerja paralel</td>
+<td>AI004, AI007</td>
+<td>Transkrip aktual sesi</td>
+</tr>
+<tr class="even">
+<td>Attitude</td>
+<td>Kewalahan, ragu pada kemampuan, dan khawatir mengecewakan kelompok</td>
+<td>Terbuka menyampaikan hambatan lebih awal dan kooperatif menyepakati pembagian tanggung jawab</td>
+<td>AI002, AI007</td>
+<td>Transkrip aktual sesi</td>
+</tr>
+<tr class="odd">
+<td>Knowledge</td>
+<td>Bingung urutan struktur analisis dan merasa pembagian tugas tidak seimbang</td>
+<td>Memahami alur kerangka analisis, batasan indikator data valid, dan porsi tanggung jawab masing-masing</td>
+<td>AI003, AI007</td>
+<td>Transkrip aktual sesi</td>
+</tr>
+<tr class="even">
+<td>Skill</td>
+<td>Tertahan memulai penulisan karena belum ada struktur langkah yang jelas</td>
+<td>Mampu mengeksekusi draf bertahap dan beradaptasi saat menemukan data indikator yang belum lengkap</td>
+<td>U005, AI007</td>
+<td>Demonstrasi uji ulang</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="evaluasi-stimulusrespons-dan-diagnosis-profil" class="level2">
+<h2 class="anchored" data-anchor-id="evaluasi-stimulusrespons-dan-diagnosis-profil">Evaluasi stimulus–respons dan diagnosis profil</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Episode/ID</th>
+<th>Estimasi status dan bukti</th>
+<th>Stimulus mahasiswa</th>
+<th>Respons</th>
+<th>Perubahan ASK/SWOT</th>
+<th>Adaptasi</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>AI001 / U001–U002</td>
+<td>Defensif halus, merasa pembagian tidak adil, dan bingung struktur analisis (<code>A</code>/<code>K</code>)</td>
+<td>Membuka tanpa menyalahkan, memisahkan dukungan kerangka 15 menit dari pengambilalihan tugas, serta mengalihkan lampiran</td>
+<td>“Kalau kerangka analisisnya kita samakan dulu 15 menit malam ini… bebannya jadi jauh lebih masuk akal dan jelas arahnya.” (<code>AI003</code>)</td>
+<td>Attitude dan Knowledge membaik; rasa tidak adil teratasi tanpa mengorbankan batas</td>
+<td>Menyesuaikan pendekatan dengan kebutuhan struktur dan keadilan beban</td>
+</tr>
+<tr class="even">
+<td>AI003 / U003–U004</td>
+<td>Membutuhkan kepastian jadwal dan kanal pembaruan progres (<code>S</code>)</td>
+<td>Menetapkan cek kerangka jam 21.00 WIB, draf jam 17.00 WIB besok, dan kabar kendala sebelum jam 14.00 WIB</td>
+<td>“Jam 21.00 WIB malam ini… dan besok jam 17.00 WIB untuk draf analisis bisa kusanggupi.” (<code>AI004</code>)</td>
+<td>Skill perencanaan operasional teruji</td>
+<td>Menambahkan batas waktu kendala agar risiko terdeteksi dini</td>
+</tr>
+<tr class="odd">
+<td>AI006 / U005–U006</td>
+<td>Uji ulang: dua indikator data belum lengkap dan tabel lampiran masih menumpuk (<code>K</code>/<code>S</code>)</td>
+<td>Memfokuskan Ali pada indikator data valid, menandai keterbatasan data, dan mengalihkan lampiran secara paralel ke rekan lain</td>
+<td>“Solusi itu adil banget dan bikin aku jauh lebih tenang, Aqila… Sepakat ya?” (<code>AI007</code>)</td>
+<td>Skill adaptasi dan pemeliharaan batas tanggung jawab teruji</td>
+<td>Menjaga kualitas analisis utama tanpa mengambil alih tugas Ali</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="pengaruh-pesan-personal-dan-kualitas-relasi" class="level2">
+<h2 class="anchored" data-anchor-id="pengaruh-pesan-personal-dan-kualitas-relasi">Pengaruh pesan personal dan kualitas relasi</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Episode/ID</th>
+<th>Pesan personal/kepedulian</th>
+<th>Respons yang teramati</th>
+<th>Rasa aman, kepercayaan, keterbukaan</th>
+<th>Dampak ASK/SWOT dan batas inferensi</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>U001–U002 / AI002–AI003</td>
+<td>Mengakui bahwa keterlambatan bukan semata kesalahan individu dan memvalidasi beban kerja tanpa mengambil alih tugas utama</td>
+<td>Ali terbuka mengungkapkan bahwa ia sudah mengumpulkan bahan namun bingung urutan struktur analisisnya</td>
+<td>Rendah <span class="math inline">\(\rightarrow\)</span> Tinggi; terbukti dari keterbukaan hambatan teknis dan kesediaan menyepakati tenggat</td>
+<td>Menurunkan rasa takut dinilai tidak mampu dan membangun kesepakatan yang adil</td>
+</tr>
+<tr class="even">
+<td>U005 / AI007</td>
+<td>Mengapresiasi kecepatan Ali memberi kabar risiko dan langsung menata ulang beban lampiran agar tetap proporsional</td>
+<td>Ali menyepakati fokus pada analisis data valid dan berkomitmen mengirim draf tepat waktu</td>
+<td>Sedang <span class="math inline">\(\rightarrow\)</span> Tinggi; terbukti dari kesediaan melapor lebih awal saat kendala muncul</td>
+<td>Memperkuat tanggung jawab bersama tanpa memicu rasa bersalah</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="uji-ulang-dan-pembelajaran" class="level2">
+<h2 class="anchored" data-anchor-id="uji-ulang-dan-pembelajaran">Uji ulang dan pembelajaran</h2>
+<p>Stimulus sejenis pada uji ulang (<code>AI006</code>) berupa temuan dua indikator data yang belum lengkap dan tumpukan tabel lampiran diatasi melalui penyesuaian strategi di <code>U005</code>: menjaga Ali tetap fokus pada analisis utama berbasis data yang valid, mencatat keterbatasan data secara transparan, serta mengoordinasikan tabel lampiran secara paralel kepada rekan tim lain. Perbaikan terlihat dari komitmen penyelesaian target jam 17.00 WIB secara realistis tanpa mengorbankan mutu analisis maupun batas kapasitas komunikator.</p>
+</section>
+<section id="penilaian-enam-dimensi" class="level2">
+<h2 class="anchored" data-anchor-id="penilaian-enam-dimensi">Penilaian enam dimensi</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
 </colgroup>
 <thead>
 <tr class="header">
 <th>Dimensi</th>
-<th style="text-align: right;">Skor (1–4)</th>
-<th>Bukti yang tersedia</th>
-<th>Alasan penilaian sementara</th>
+<th>Skor 1–4/BT</th>
+<th>ID dan kutipan bukti</th>
+<th>Alasan</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td>Tujuan dan konteks</td>
-<td style="text-align: right;">4</td>
-<td>Bagian B: tujuan komunikasi, konteks kasus, dan indikator keberhasilan.</td>
-<td>Tujuan cukup jelas dan realistis, serta membedakan pemahaman selama simulasi dari perubahan nyata. Rumusan awal dalam giliran aktual belum tersedia lengkap.</td>
+<td>4</td>
+<td>U001 (<code>"Aku sama sekali tidak ingin menyimpulkan bahwa keterlambatan ini sepenuhnya kesalahanmu, karena kita memang perlu melihat pembagian kerja dan dukungannya secara objektif"</code>), AI007</td>
+<td>Tujuan menjaga relasi pertemanan sekaligus menyepakati pembagian tugas dan tenggat 48 jam tercapai secara efektif.</td>
 </tr>
 <tr class="even">
 <td>Persepsi dan validasi profil/status</td>
-<td style="text-align: right;">4</td>
-<td>F001 dan refleksi tentang validasi kesulitan serta pembagian tanggung jawab.</td>
-<td>Terdapat contoh validasi yang tidak menghakimi dan kesadaran untuk tidak menyalahkan satu pihak. Bukti proses identifikasi profil secara lengkap masih terbatas.</td>
+<td>4</td>
+<td>U001, AI002 (<code>"Aku juga masih kurang yakin dengan urutan struktur analisisnya"</code>), U002</td>
+<td>Akurat mendeteksi bahwa hambatan Ali bersumber dari keraguan struktur analisis dan persepsi ketidakadilan beban kerja.</td>
 </tr>
 <tr class="odd">
 <td>Pemilihan dan urutan repertoar</td>
-<td style="text-align: right;">4</td>
-<td>F001 serta rangkuman strategi klarifikasi, penetapan batas, alternatif, dan uji ulang.</td>
-<td>Repertoar yang direncanakan relevan dan beragam. Urutan penggunaannya dalam seluruh giliran aktual belum dapat dipastikan.</td>
+<td>4</td>
+<td>U002 (<code>"pertama soal dukungan struktur... Kedua soal keadilan beban"</code>), U005</td>
+<td>Urutan komunikasi dimulai dari validasi tanpa menyalahkan, klarifikasi fakta, dukungan terarah, hingga penyeimbangan beban paralel.</td>
 </tr>
 <tr class="even">
-<td>Eksekusi jelas, peduli, dan konsisten</td>
-<td style="text-align: right;">4</td>
-<td>Kutipan F001 dan refleksi F004–F005.</td>
-<td>Kutipan yang tersedia menunjukkan empati dan bahasa tidak menghakimi. Konsistensi pelaksanaan sepanjang interaksi belum terdokumentasi utuh.</td>
+<td>Eksekusi jelas, peduli dan konsisten</td>
+<td>4</td>
+<td>U002 (<code>"setelah itu tetap kamu yang menulis isi analisisnya"</code>), U003 (<code>"draf analisisnya kamu kirim besok jam 17.00 WIB"</code>)</td>
+<td>Penyampaian jelas, empatik, menghormati pilihan, serta konsisten mempertahankan batas agar tidak mengambil alih seluruh pekerjaan teman.</td>
 </tr>
 <tr class="odd">
 <td>Evaluasi dan adaptasi</td>
-<td style="text-align: right;">3</td>
-<td>Refleksi atas skenario tenggat, kritik, permintaan berulang, serta risiko penguatan berlebihan.</td>
-<td>Analisis mengenali tekanan yang berbeda dan menyarankan penyesuaian yang masuk akal. Bukti respons dan umpan balik per uji ulang masih terbatas.</td>
+<td>4</td>
+<td>AI006, U005 (<code>"kamu fokus penuh menyelesaikan analisis pada indikator yang datanya sudah lengkap... tabel lampiran... dikerjakan secara paralel"</code>)</td>
+<td>Adaptif terhadap kendala baru berupa data indikator kurang lengkap dan sisa lampiran tanpa mengorbankan tenggat maupun kualitas.</td>
 </tr>
 <tr class="even">
 <td>Refleksi dan lesson learned</td>
-<td style="text-align: right;">4</td>
-<td>Bagian refleksi: pesan yang membantu/menghambat, pembelajaran utama, keterbatasan, dan rencana tindak lanjut.</td>
-<td>Refleksi mendalam, seimbang, mengakui keterbatasan bukti, dan menghasilkan rencana konkret. Skor tertinggi ini bersifat sementara dan mengasumsikan seluruh komponen refleksi wajib telah dipenuhi.</td>
+<td>4</td>
+<td>Bagian refleksi dan tindak lanjut</td>
+<td>Menunjukkan pemahaman mendalam mengenai pemisahan antara kepedulian, validasi fakta, keadilan pembagian kerja, dan batas tanggung jawab.</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Perhitungan skor sementara</strong></p>
-<p>Jumlah skor usulan = 4 + 4 + 4 + 4 + 3 + 4 = <strong>23 dari 24</strong>.</p>
-<p>[ ==95{,}83 ]</p>
-<p>Dengan pembulatan dua angka desimal, <strong>skor usulan adalah 95,83/100</strong>.</p>
+<p><em>Usulan nilai AI Sesi 2a:</em> 24 / 24 × 100 = <strong>100</strong> (memerlukan moderasi dosen).</p>
 </section>
 <section id="refleksi-dan-lesson-learned-mahasiswa" class="level2">
-<h2 class="anchored" data-anchor-id="refleksi-dan-lesson-learned-mahasiswa">7. Refleksi dan lesson learned mahasiswa</h2>
-<p>7.1. Pesan yang paling membantu</p>
-<p>Menurut refleksi mahasiswa, pesan yang paling membantu membangun rasa percaya dan perasaan dipedulikan ialah pesan yang mengakui perasaan tanpa menghakimi, memvalidasi kesulitan, dan membantu menemukan langkah konkret tanpa mengambil alih keputusan.</p>
-<p>Pesan validasi dalam F001 dianggap membantu karena mengingatkan bahwa keterlambatan tidak seharusnya langsung dibebankan sepenuhnya kepada satu orang; pembagian kerja dan dukungan kelompok juga perlu diperiksa.</p>
-<p>Mahasiswa menilai bahwa pendekatan tersebut dapat membuka ruang bagi Ali untuk mengungkapkan pola menerima tanggung jawab tambahan karena takut mengecewakan orang lain. Dukungan yang relevan bukan sekadar mengatakan bahwa Ali sudah berusaha, melainkan membantu Ali memeriksa apa yang dapat ia kendalikan, apa yang perlu dibicarakan bersama, dan bantuan apa yang benar-benar diperlukan.</p>
-<p>Pesan lain yang dinilai membantu adalah gagasan bahwa perubahan perilaku tidak harus menunggu sampai rasa tidak nyaman benar-benar hilang. Pesan tersebut dapat membantu seseorang memahami bahwa rasa bersalah dan keputusan yang bertanggung jawab bisa muncul bersamaan. Seseorang tetap dapat merasa tidak nyaman ketika menetapkan batas, tetapi ia dapat memilih respons setelah memeriksa fakta, kapasitas, dan konsekuensi.</p>
-<p>7.2. Pesan yang berpotensi menghambat</p>
-<p>Mahasiswa mengidentifikasi kecenderungan fasilitator memberikan penilaian positif yang cukup panjang setelah hampir setiap respons sebagai aspek yang perlu dievaluasi. Penguatan dapat membuat seseorang merasa dihargai, tetapi jika terlalu sering diberikan tanpa mengeksplorasi keraguan atau kesulitan yang belum terselesaikan, percakapan berpotensi berubah menjadi upaya menghasilkan jawaban yang terlihat benar.</p>
-<p>Hal ini dapat mengurangi kesempatan target untuk menyampaikan ketidakpastian, mengakui kemunduran, atau mengoreksi pemahaman fasilitator. Meski demikian, mahasiswa tidak menyimpulkan bahwa pola ini terbukti merusak hubungan. Tidak ada pernyataan eksplisit Ali yang menunjukkan bahwa ia merasa dihakimi atau tidak nyaman akibat respons fasilitator.</p>
-<p>Risiko lain adalah pemberian strategi dan contoh kalimat yang terlalu cepat. Contoh dapat membantu memperjelas pilihan, tetapi fasilitator perlu memberi ruang bagi Ali untuk merumuskan kata-katanya sendiri. Pertanyaan seperti “Bagian mana yang paling sulit untuk kamu sampaikan?” atau “Dukungan seperti apa yang menurutmu akan membantu?” dapat menjaga kepemilikan keputusan pada Ali, selama pertanyaan tersebut tidak digunakan untuk mengarahkan ke satu jawaban yang sudah ditentukan.</p>
-<p>7.3. Pembelajaran utama</p>
-<p>Pelajaran terpenting dari simulasi ini ialah bahwa rasa percaya dibangun melalui kombinasi empati, konsistensi, transparansi, dan penghormatan terhadap pilihan. Validasi dapat membantu menurunkan defensivitas, tetapi tidak boleh menggantikan pemeriksaan fakta. Strategi konkret dapat membuat perubahan terasa mungkin, tetapi tidak boleh mengambil alih keputusan orang yang dibantu. Penguatan positif dapat mendorong keterbukaan, tetapi perlu proporsional dan tidak menciptakan tekanan untuk selalu tampak berkembang.</p>
-<p>Komunikasi yang baik juga tidak mensyaratkan bahwa rasa bersalah atau ketidaknyamanan harus hilang terlebih dahulu. Seseorang dapat tetap merasa tidak nyaman sambil membuat keputusan yang lebih bertanggung jawab setelah memeriksa kapasitas dan konsekuensi. Namun, batas yang sehat tidak identik dengan penolakan kaku. Jika muncul informasi baru yang relevan, keputusan dapat ditinjau kembali secara sadar.</p>
-<p>Perbedaan utamanya terletak pada alasan perubahan: apakah keputusan diubah berdasarkan fakta dan kemampuan nyata, atau semata-mata untuk menghindari kekecewaan sesaat.</p>
-<p>Mahasiswa menunjukkan refleksi yang seimbang dengan tidak mengklaim bahwa keterbukaan Ali membuktikan kepercayaan secara penuh. Sikap ini penting karena komunikasi dapat memberi indikasi, tetapi kesimpulan tentang pengalaman batin orang lain harus tetap terbuka terhadap koreksi. Bukti terbaik berasal dari pernyataan langsung, konsistensi perilaku, dan kesediaan orang tersebut menyampaikan ketidaksetujuan atau kebutuhan tanpa takut dihukum secara relasional.</p>
-<p>7.4. Pesan yang membantu atau menghambat rasa percaya</p>
-<p>Pesan yang membantu adalah pesan yang membuat target merasa bahwa kesulitannya dipahami, tanpa membuatnya kehilangan tanggung jawab terhadap tindakan yang masih dapat ia lakukan. Pesan tersebut sebaiknya menggabungkan tiga unsur: pengakuan atas pengalaman, klarifikasi situasi, dan dukungan untuk menentukan langkah berikutnya.</p>
-<p>Sebaliknya, pesan berpotensi menghambat ketika terlalu cepat menilai, memberikan solusi sebelum memahami kebutuhan, atau memberi pujian berlebihan sehingga target merasa harus menunjukkan kemajuan. Risiko ini tidak selalu berarti hubungan telah rusak. Risiko tersebut merupakan pengingat bagi fasilitator agar terus memeriksa apakah pendekatan yang digunakan benar-benar membantu target, bukan hanya membuat percakapan tampak berjalan lancar.</p>
-<p>Bukti respons Ali dalam materi yang tersedia menunjukkan indikasi keterbukaan dan refleksi yang lebih terperinci. Namun, karena tidak ada penilaian langsung Ali tentang rasa percaya dan perasaan dipedulikan, kesimpulan harus tetap terbatas. Fasilitator sebaiknya tidak menyamakan respons yang kooperatif dengan persetujuan penuh atau rasa aman yang sudah terbentuk sepenuhnya.</p>
+<h2 class="anchored" data-anchor-id="refleksi-dan-lesson-learned-mahasiswa">Refleksi dan lesson learned mahasiswa</h2>
+<ul>
+<li><strong>Dugaan yang dikoreksi:</strong> Ali ternyata sangat kooperatif dan bertanggung jawab ketika kesulitannya divalidasi secara spesifik tanpa dipermalukan serta diberikan kejelasan struktur dan pembagian beban yang adil.</li>
+<li><strong>Stimulus efektif:</strong> Memisahkan dua persoalan secara konkret—memberikan pendampingan kerangka analisis 15 menit tanpa mengambil alih pekerjaan utama, sekaligus menyeimbangkan porsi tabel lampiran dan menetapkan batas waktu pelaporan kendala.</li>
+<li><strong>Stimulus tidak efektif:</strong> Mengandalkan validasi emosional semata tanpa memeriksa fakta pembagian beban kerja awal, atau langsung mengambil alih pekerjaan teman karena rasa bersalah dan takut mengecewakan kelompok.</li>
+<li><strong>Lesson learned:</strong> Kepedulian terhadap teman dekat dalam kerja kelompok tidak berarti berkata “ya” untuk menanggung seluruh beban; komunikasi yang efektif memadukan empati, klarifikasi fakta, keadilan pembagian kerja, dan batas tanggung jawab yang jelas.</li>
+</ul>
 </section>
-<section id="rencana-tindak-lanjut-46-minggu" class="level2">
-<h2 class="anchored" data-anchor-id="rencana-tindak-lanjut-46-minggu">8. Rencana tindak lanjut 4–6 minggu</h2>
-<p>Rencana berikut merangkum arah tindak lanjut yang disebutkan dalam percakapan yang tersedia. Ini adalah rencana yang akan dijalankan, bukan klaim bahwa seluruh tindakan sudah dilakukan.</p>
-<p>Waktu/frekuensi</p>
-<p>Tindakan</p>
-<p>Dukungan</p>
-<p>Indikator keberhasilan</p>
-<p>Cara evaluasi</p>
-<p>Setiap menerima tugas tambahan</p>
-<p>Berhenti sejenak sebelum menjawab; periksa tenggat, beban yang sedang berjalan, dan tanggung jawab utama.</p>
-<p>Daftar tugas dan kalender pribadi.</p>
-<p>Keputusan dibuat setelah memeriksa kapasitas, bukan otomatis karena rasa bersalah.</p>
-<p>Catat situasi, keputusan, dan alasan.</p>
-<p>Saat melihat risiko keterlambatan</p>
-<p>Beri kabar lebih awal dan sebutkan kendala secara spesifik.</p>
-<p>Kanal komunikasi kelompok dan informasi status tugas.</p>
-<p>Anggota kelompok mengetahui risiko sebelum tenggat, bukan setelah masalah membesar.</p>
-<p>Catat waktu penyampaian kabar dan respons kelompok.</p>
-<p>Ketika tidak mampu memenuhi seluruh permintaan</p>
-<p>Sampaikan batas dengan hormat dan tawarkan alternatif yang benar-benar mampu dilakukan.</p>
-<p>Pembagian tugas yang jelas.</p>
-<p>Pesan memuat kapasitas, batas, dan pilihan bantuan yang realistis.</p>
-<p>Tinjau apakah alternatif mengurangi masalah tanpa memindahkan beban secara diam-diam.</p>
-<p>Setelah situasi menekan</p>
-<p>Catat pemicu, perasaan, respons, reaksi teman, dan pelajaran.</p>
-<p>Catatan refleksi singkat.</p>
-<p>Pola berulang mulai terlihat dan tindakan berikutnya dapat direncanakan.</p>
-<p>Tinjau catatan mingguan.</p>
-<p>Selama 4–6 minggu</p>
-<p>Meminta umpan balik spesifik dari Keisha tentang kejelasan batas dan waktu penyampaian kendala.</p>
-<p>Keisha sebagai pemberi umpan balik yang memahami konteks kelompok.</p>
-<p>Ada contoh konkret tentang hal yang sudah membaik dan hal yang masih perlu dilatih.</p>
-<p>Bandingkan pengalaman awal dan akhir periode; jangan hanya mengandalkan kesan umum.</p>
-<p>Akhir periode 4–6 minggu</p>
-<p>Evaluasi perubahan dan tentukan satu kebiasaan lanjutan.</p>
-<p>Catatan pengalaman dan umpan balik.</p>
-<p>Ada bukti perilaku nyata, termasuk situasi yang berhasil dan yang belum berhasil.</p>
-<p>Susun ringkasan pembelajaran berbasis contoh, bukan klaim bahwa pola telah hilang sepenuhnya.</p>
-<p>Rencana tersebut perlu tetap fleksibel. Jika strategi tidak berhasil, evaluasi sebaiknya menanyakan bagian mana yang tidak sesuai—misalnya batas terlalu kabur, dukungan belum tersedia, atau informasi tugas belum jelas—alih-alih langsung menyimpulkan bahwa mahasiswa gagal.</p>
-<p>Sebaliknya, keberhasilan satu kali juga belum membuktikan perubahan yang stabil. Perubahan lebih dapat dipercaya apabila pola baru mulai terlihat pada beberapa situasi, termasuk situasi yang menimbulkan tekanan emosional.</p>
+<section id="tindak-lanjut-dan-batas-bukti" class="level2">
+<h2 class="anchored" data-anchor-id="tindak-lanjut-dan-batas-bukti">Tindak lanjut dan batas bukti</h2>
+<p>Secara aktif memeriksa kapasitas dan pembagian kerja sejak awal tugas kelompok, menyampaikan kendala lebih awal sebelum tenggat mendekat, mengabarkan progres secara berkala di grup, serta meminta umpan balik spesifik dari <strong>Keisha</strong> selama 4–6 minggu terkait ketegasan menjaga batas saat berdiskusi. Batas bukti dalam dokumen ini bersifat simulasi percakapan sesi sehingga penerapan konsisten dalam dinamika kelompok nyata tetap dipantau pada tindak lanjut perkuliahan.</p>
 </section>
-<section id="batas-bukti-dan-rekomendasi-penyempurnaan-laporan" class="level2">
-<h2 class="anchored" data-anchor-id="batas-bukti-dan-rekomendasi-penyempurnaan-laporan">9. Batas bukti dan rekomendasi penyempurnaan laporan</h2>
-<p>Ada empat batas yang perlu dicatat secara eksplisit.</p>
-<p>Transkrip parsial. Tidak seluruh giliran dari identifikasi sampai konfirmasi akhir tersedia. Karena itu, beberapa hasil hanya dapat disajikan sebagai rangkuman, bukan kutipan aktual.</p>
-<p>Profil dan fokus percakapan perlu dicocokkan. Paket menetapkan Ali K2-01 dengan hambatan pada keyakinan diri, kejelasan instruksi, dan dukungan subtugas. Rangkuman percakapan yang tersedia lebih banyak menonjolkan pola menerima tanggung jawab tambahan dan mempertahankan batas. Transkrip lengkap diperlukan untuk memastikan bagaimana dua fokus ini terhubung dalam sesi aktual.</p>
-<p>Status relasional bukan pengukuran psikometrik. Keterbukaan dan respons positif memberi indikasi, tetapi tidak cukup untuk menetapkan tingkat kepercayaan secara pasti tanpa bukti langsung yang lebih kuat.</p>
-<p>Simulasi bukan perubahan jangka panjang. Rencana, jawaban yang baik, dan komitmen belum membuktikan bahwa perilaku sudah konsisten di kehidupan nyata. Tindak lanjut 4–6 minggu dapat menjadi cara mengumpulkan bukti yang lebih relevan.</p>
-<p>Untuk menyempurnakan laporan sesuai instruksi paket, langkah berikutnya adalah menambahkan seluruh pesan asli yang belum tersedia, mengurutkannya dari U001/AI001 secara kronologis, mencocokkan kutipan dan ID pada keenam dimensi, serta mengonfirmasi status kasus dan detail pelaksanaan yang belum pasti. Setelah itu, skor formal hanya diusulkan untuk dimensi yang mempunyai bukti cukup dan tetap menunggu moderasi dosen.</p>
+<section id="bobot-dan-nilai-akhir-uts" class="level2">
+<h2 class="anchored" data-anchor-id="bobot-dan-nilai-akhir-uts">Bobot dan nilai akhir UTS</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Komponen</th>
+<th style="text-align: right;">Bobot</th>
+<th>Nilai komponen</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Makalah pra-UTS (<code>paper.qmd</code>)</td>
+<td style="text-align: right;">10%</td>
+<td>Nilai dosen pada skala 0–100</td>
+</tr>
+<tr class="even">
+<td>Sesi 1</td>
+<td style="text-align: right;">18%</td>
+<td>100</td>
+</tr>
+<tr class="odd">
+<td>Sesi 2a</td>
+<td style="text-align: right;">18%</td>
+<td>100 (Usulan AI)</td>
+</tr>
+<tr class="even">
+<td>Sesi 2b</td>
+<td style="text-align: right;">18%</td>
+<td>BT</td>
+</tr>
+<tr class="odd">
+<td>Sesi 3a</td>
+<td style="text-align: right;">18%</td>
+<td>BT</td>
+</tr>
+<tr class="even">
+<td>Sesi 3b</td>
+<td style="text-align: right;">18%</td>
+<td>BT</td>
+</tr>
+<tr class="odd">
+<td><strong>Total</strong></td>
+<td style="text-align: right;"><strong>100%</strong></td>
+<td><strong>Belum dihitung</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Nilai akhir UTS = 0,10 × M + 0,18 × (S1 + S2a + S2b + S3a + S3b)</strong>. Nilai akhir ditulis <strong>Belum dihitung</strong> sampai nilai makalah dan kelima sesi tersedia.</p>
 
 
 </section>

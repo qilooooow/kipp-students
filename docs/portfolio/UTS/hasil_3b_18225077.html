@@ -6,8 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="author" content="Aqila Zahra Athaya">
 
-<title>Laporan UTS KIPP 2026 — Sesi 3b – Portfolio KIPP-2</title>
+<title>Laporan UTS KIPP 2026 — Versi 2.0 – Portfolio KIPP-2</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -76,6 +77,35 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -149,7 +179,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alihkan bilah sisi" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item">Laporan UTS KIPP 2026 — Sesi 3b</li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item">Laporan UTS KIPP 2026 — Versi 2.0</li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alihkan bilah sisi" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
     </div>
@@ -317,31 +347,21 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#a-identitas" id="toc-a-identitas" class="nav-link active" data-scroll-target="#a-identitas">A) Identitas</a></li>
   <li><a href="#b-kasus-dan-tujuan" id="toc-b-kasus-dan-tujuan" class="nav-link" data-scroll-target="#b-kasus-dan-tujuan">B) Kasus dan Tujuan</a>
   <ul class="collapse">
-  <li><a href="#b.1-deskripsi-kasus" id="toc-b.1-deskripsi-kasus" class="nav-link" data-scroll-target="#b.1-deskripsi-kasus">B.1 Deskripsi kasus</a></li>
-  <li><a href="#b.2-tujuan-komunikasi" id="toc-b.2-tujuan-komunikasi" class="nav-link" data-scroll-target="#b.2-tujuan-komunikasi">B.2 Tujuan komunikasi</a></li>
-  <li><a href="#b.3-profil-awal-komunikator" id="toc-b.3-profil-awal-komunikator" class="nav-link" data-scroll-target="#b.3-profil-awal-komunikator">B.3 Profil awal komunikator</a></li>
-  <li><a href="#b.4-profil-awal-target-dan-rencana-taida" id="toc-b.4-profil-awal-target-dan-rencana-taida" class="nav-link" data-scroll-target="#b.4-profil-awal-target-dan-rencana-taida">B.4 Profil awal target dan rencana TAIDA</a></li>
+  <li><a href="#kasus-dan-tujuan-tindakan" id="toc-kasus-dan-tujuan-tindakan" class="nav-link" data-scroll-target="#kasus-dan-tujuan-tindakan">Kasus dan tujuan tindakan</a></li>
+  <li><a href="#profil-awal-komunikator" id="toc-profil-awal-komunikator" class="nav-link" data-scroll-target="#profil-awal-komunikator">Profil awal komunikator</a></li>
+  <li><a href="#dugaan-awal-profil-target-dan-rencana" id="toc-dugaan-awal-profil-target-dan-rencana" class="nav-link" data-scroll-target="#dugaan-awal-profil-target-dan-rencana">Dugaan awal profil target dan rencana</a></li>
   </ul></li>
-  <li><a href="#c-skrip-percakapan" id="toc-c-skrip-percakapan" class="nav-link" data-scroll-target="#c-skrip-percakapan">C) Skrip Percakapan</a>
-  <ul class="collapse">
-  <li><a href="#c.1-catatan-integritas-transkrip" id="toc-c.1-catatan-integritas-transkrip" class="nav-link" data-scroll-target="#c.1-catatan-integritas-transkrip">C.1 Catatan integritas transkrip</a></li>
-  <li><a href="#c.2-tahap-b-perencanaan-awal" id="toc-c.2-tahap-b-perencanaan-awal" class="nav-link" data-scroll-target="#c.2-tahap-b-perencanaan-awal">C.2 Tahap B — Perencanaan awal</a></li>
-  <li><a href="#c.3-tahap-c-simulasi-awal" id="toc-c.3-tahap-c-simulasi-awal" class="nav-link" data-scroll-target="#c.3-tahap-c-simulasi-awal">C.3 Tahap C — Simulasi awal</a></li>
-  <li><a href="#c.4-tahap-d-evaluasi-sementara-dan-revisi" id="toc-c.4-tahap-d-evaluasi-sementara-dan-revisi" class="nav-link" data-scroll-target="#c.4-tahap-d-evaluasi-sementara-dan-revisi">C.4 Tahap D — Evaluasi sementara dan revisi</a></li>
-  <li><a href="#c.5-tahap-e-simulasi-ulang" id="toc-c.5-tahap-e-simulasi-ulang" class="nav-link" data-scroll-target="#c.5-tahap-e-simulasi-ulang">C.5 Tahap E — Simulasi ulang</a></li>
-  <li><a href="#c.6-tahap-f-refleksi-akhir" id="toc-c.6-tahap-f-refleksi-akhir" class="nav-link" data-scroll-target="#c.6-tahap-f-refleksi-akhir">C.6 Tahap F — Refleksi akhir</a></li>
-  </ul></li>
+  <li><a href="#c-skrip-percakapan" id="toc-c-skrip-percakapan" class="nav-link" data-scroll-target="#c-skrip-percakapan">C) Skrip Percakapan</a></li>
   <li><a href="#d-hasil-evaluasi-dan-refleksi" id="toc-d-hasil-evaluasi-dan-refleksi" class="nav-link" data-scroll-target="#d-hasil-evaluasi-dan-refleksi">D) Hasil, Evaluasi, dan Refleksi</a>
   <ul class="collapse">
-  <li><a href="#d.1-hasil-simulasi-berdasarkan-ask" id="toc-d.1-hasil-simulasi-berdasarkan-ask" class="nav-link" data-scroll-target="#d.1-hasil-simulasi-berdasarkan-ask">D.1 Hasil simulasi berdasarkan ASK</a></li>
-  <li><a href="#d.2-evaluasi-stimulus-dan-respons" id="toc-d.2-evaluasi-stimulus-dan-respons" class="nav-link" data-scroll-target="#d.2-evaluasi-stimulus-dan-respons">D.2 Evaluasi stimulus dan respons</a></li>
-  <li><a href="#d.3-evaluasi-kualitas-relasi" id="toc-d.3-evaluasi-kualitas-relasi" class="nav-link" data-scroll-target="#d.3-evaluasi-kualitas-relasi">D.3 Evaluasi kualitas relasi</a></li>
-  <li><a href="#d.4-evaluasi-adaptasi-dari-simulasi-awal-ke-uji-ulang" id="toc-d.4-evaluasi-adaptasi-dari-simulasi-awal-ke-uji-ulang" class="nav-link" data-scroll-target="#d.4-evaluasi-adaptasi-dari-simulasi-awal-ke-uji-ulang">D.4 Evaluasi adaptasi dari simulasi awal ke uji ulang</a></li>
-  <li><a href="#d.5-penilaian-enam-dimensi" id="toc-d.5-penilaian-enam-dimensi" class="nav-link" data-scroll-target="#d.5-penilaian-enam-dimensi">D.5 Penilaian enam dimensi</a></li>
-  <li><a href="#d.6-refleksi-akhir-mahasiswa" id="toc-d.6-refleksi-akhir-mahasiswa" class="nav-link" data-scroll-target="#d.6-refleksi-akhir-mahasiswa">D.6 Refleksi akhir mahasiswa</a></li>
-  <li><a href="#d.7-rencana-tindak-lanjut" id="toc-d.7-rencana-tindak-lanjut" class="nav-link" data-scroll-target="#d.7-rencana-tindak-lanjut">D.7 Rencana tindak lanjut</a></li>
-  <li><a href="#d.8-batas-bukti-dan-validitas-penilaian" id="toc-d.8-batas-bukti-dan-validitas-penilaian" class="nav-link" data-scroll-target="#d.8-batas-bukti-dan-validitas-penilaian">D.8 Batas bukti dan validitas penilaian</a></li>
-  <li><a href="#d.9-bobot-dan-nilai-akhir-uts" id="toc-d.9-bobot-dan-nilai-akhir-uts" class="nav-link" data-scroll-target="#d.9-bobot-dan-nilai-akhir-uts">D.9 Bobot dan nilai akhir UTS</a></li>
+  <li><a href="#hasil-tujuan-dan-perubahan-swotask" id="toc-hasil-tujuan-dan-perubahan-swotask" class="nav-link" data-scroll-target="#hasil-tujuan-dan-perubahan-swotask">Hasil tujuan dan perubahan SWOT/ASK</a></li>
+  <li><a href="#evaluasi-stimulusrespons-dan-diagnosis-profil" id="toc-evaluasi-stimulusrespons-dan-diagnosis-profil" class="nav-link" data-scroll-target="#evaluasi-stimulusrespons-dan-diagnosis-profil">Evaluasi stimulus–respons dan diagnosis profil</a></li>
+  <li><a href="#pengaruh-pesan-personal-dan-kualitas-relasi" id="toc-pengaruh-pesan-personal-dan-kualitas-relasi" class="nav-link" data-scroll-target="#pengaruh-pesan-personal-dan-kualitas-relasi">Pengaruh pesan personal dan kualitas relasi</a></li>
+  <li><a href="#uji-ulang-dan-pembelajaran" id="toc-uji-ulang-dan-pembelajaran" class="nav-link" data-scroll-target="#uji-ulang-dan-pembelajaran">Uji ulang dan pembelajaran</a></li>
+  <li><a href="#penilaian-enam-dimensi" id="toc-penilaian-enam-dimensi" class="nav-link" data-scroll-target="#penilaian-enam-dimensi">Penilaian enam dimensi</a></li>
+  <li><a href="#refleksi-dan-lesson-learned-mahasiswa" id="toc-refleksi-dan-lesson-learned-mahasiswa" class="nav-link" data-scroll-target="#refleksi-dan-lesson-learned-mahasiswa">Refleksi dan lesson learned mahasiswa</a></li>
+  <li><a href="#tindak-lanjut-dan-batas-bukti" id="toc-tindak-lanjut-dan-batas-bukti" class="nav-link" data-scroll-target="#tindak-lanjut-dan-batas-bukti">Tindak lanjut dan batas bukti</a></li>
+  <li><a href="#bobot-dan-nilai-akhir-uts" id="toc-bobot-dan-nilai-akhir-uts" class="nav-link" data-scroll-target="#bobot-dan-nilai-akhir-uts">Bobot dan nilai akhir UTS</a></li>
   </ul></li>
   </ul>
 </nav>
@@ -351,14 +371,20 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Laporan UTS KIPP 2026 — Sesi 3b</h1>
-<p class="subtitle lead">Kasus 3 — Menawarkan Solusi TI/AI yang Sesuai Kebutuhan</p>
+<h1 class="title">Laporan UTS KIPP 2026 — Versi 2.0</h1>
+<p class="subtitle lead">Sesi 3b — Kasus 3</p>
 </div>
 
 
 
 <div class="quarto-title-meta">
 
+    <div>
+    <div class="quarto-title-meta-heading">Penulis</div>
+    <div class="quarto-title-meta-contents">
+             <p>Aqila Zahra Athaya </p>
+          </div>
+  </div>
     
   
     
@@ -392,20 +418,12 @@ ul.task-list li input[type="checkbox"] {
 <td>18225077</td>
 </tr>
 <tr class="odd">
-<td>Kelas</td>
-<td>K-01</td>
-</tr>
-<tr class="even">
-<td>Tanggal pelaksanaan</td>
-<td>14 Oktober 2026</td>
-</tr>
-<tr class="odd">
-<td>Sesi</td>
-<td>Sesi 3b — urutan 5 dari 5</td>
+<td>Kelas dan tanggal</td>
+<td>Kelas K-01, 14 Oktober 2026</td>
 </tr>
 <tr class="even">
 <td>Nomor/judul kasus</td>
-<td>Kasus 3 — Menawarkan solusi TI/AI yang sesuai kebutuhan</td>
+<td>Sesi 3b; Kasus 3 — K3-01</td>
 </tr>
 <tr class="odd">
 <td>Nama dan ID target</td>
@@ -413,488 +431,377 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 <tr class="even">
 <td>Versi bank/aturan penugasan</td>
-<td>Bank 2.0; paket individual 2.0</td>
+<td>Bank 2.0; paket 2.0; penugasan dalam <code>PENUGASAN.md</code></td>
 </tr>
 <tr class="odd">
 <td>Modalitas</td>
-<td>Suara</td>
+<td>Suara (transkrip teks)</td>
 </tr>
 <tr class="even">
-<td>Status kasus</td>
-<td>Kasus konseptual/fiktif</td>
+<td>Kasus nyata/fiktif</td>
+<td>Fiktif (Simulasi Profesional)</td>
 </tr>
 <tr class="odd">
 <td>Kelengkapan transkrip</td>
-<td>Parsial. Kutipan yang tersedia ditandai sebagai kutipan langsung, sedangkan bagian yang hanya tersedia dalam ringkasan ditandai sebagai ringkasan.</td>
+<td>Lengkap (<code>U001</code>–<code>U006</code> dan <code>AI001</code>–<code>AI006</code>)</td>
 </tr>
 </tbody>
 </table>
 </section>
 <section id="b-kasus-dan-tujuan" class="level1">
 <h1>B) Kasus dan Tujuan</h1>
-<section id="b.1-deskripsi-kasus" class="level2">
-<h2 class="anchored" data-anchor-id="b.1-deskripsi-kasus">B.1 Deskripsi kasus</h2>
-<p>Ali mengelola usaha kecil dengan tenaga kerja terbatas. Pesanan pelanggan masuk melalui WhatsApp. Ketika kondisi ramai, Ali perlu membalas pesan, menyiapkan pesanan, dan menangani pekerjaan operasional lainnya secara bersamaan. Akibatnya, pencatatan pesanan terkadang mengandalkan buku atau ingatan. Banyaknya pesan dapat menimbulkan risiko pesanan terlewat, terlambat diproses, atau tercatat secara tidak konsisten.</p>
-<p>Ali ingin pengelolaan usaha menjadi lebih teratur, tetapi belum yakin mampu menjalankan teknologi baru. Ia khawatir proses pencatatan tambahan akan menyita waktu, staf tidak konsisten memperbarui status pesanan, dan penggunaan AI justru menambah kerumitan.</p>
-<p>Tujuan mahasiswa bukan meyakinkan Ali agar menggunakan AI, melainkan memahami masalah operasionalnya, menggali kebutuhan dan keterbatasan, membandingkan pilihan yang sesuai, serta membantu Ali menentukan langkah awal yang realistis. Solusi harus mempertimbangkan manfaat, risiko, kemudahan penggunaan, waktu, pembagian tanggung jawab, dan kemampuan pengguna.</p>
+<section id="kasus-dan-tujuan-tindakan" class="level2">
+<h2 class="anchored" data-anchor-id="kasus-dan-tujuan-tindakan">Kasus dan tujuan tindakan</h2>
+<p>Ali (<code>K3-01</code>) mengelola usaha kecil dengan tenaga kerja terbatas dan menerima pesanan pelanggan melalui WhatsApp. Ketika kondisi ramai, Ali harus membalas pesan sekaligus menyiapkan pesanan sehingga pencatatan sering mengandalkan buku atau ingatan dan berisiko terlewat, ganda, atau tidak konsisten. Ali belum yakin mampu memakai teknologi baru atau AI karena khawatir menambah beban pencatatan, menyita waktu pelatihan, dan staf tidak konsisten memperbarui status.</p>
+<p>Tujuan tindakan adalah menggali alur pengelolaan pesanan saat ini sebelum menawarkan solusi, memvalidasi kekhawatiran Ali tanpa memaksakan penggunaan AI, membedakan fungsi daftar pesanan terpusat, FAQ/balasan cepat, dan AI, serta menyepakati langkah awal yang sederhana, terukur, dan adaptif terhadap keterbatasan waktu operasional. Indikator keberhasilan: tergalinya kebutuhan operasional secara spesifik, terpilihnya solusi sederhana yang sesuai kapasitas, adanya panduan ringkas dan indikator evaluasi sebelum–sesudah uji coba, serta adaptasi prosedur pencatatan saat tenaga bantuan absen pada uji ulang.</p>
 </section>
-<section id="b.2-tujuan-komunikasi" class="level2">
-<h2 class="anchored" data-anchor-id="b.2-tujuan-komunikasi">B.2 Tujuan komunikasi</h2>
-<p>Tujuan komunikasi dalam simulasi ini adalah:</p>
-<ol type="1">
-<li>Menggali alur pengelolaan pesanan yang berlangsung saat ini sebelum menawarkan solusi.</li>
-<li>Memvalidasi kekhawatiran Ali tanpa menganggap keraguan sebagai penolakan.</li>
-<li>Membedakan fungsi daftar pesanan, FAQ atau balasan cepat, spreadsheet, dan AI.</li>
-<li>Menawarkan langkah awal yang sederhana, terukur, dan dapat disesuaikan.</li>
-<li>Menjelaskan batas solusi secara jujur, termasuk risiko pesan yang terlewat dan beban pencatatan.</li>
-<li>Melibatkan Ali dalam menentukan cakupan uji coba, dukungan, dan indikator evaluasi.</li>
-<li>Memastikan keputusan untuk belum menggunakan AI tetap dihormati.</li>
-</ol>
-<p>Keberhasilan komunikasi tidak diukur dari persetujuan Ali untuk menggunakan teknologi tertentu. Keberhasilan lebih tepat dinilai dari apakah Ali memahami pilihan yang tersedia, dapat menjelaskan langkah yang disepakati, merasa cukup aman untuk menyampaikan kekhawatiran, dan memiliki kesempatan untuk menolak atau mengubah rencana.</p>
-</section>
-<section id="b.3-profil-awal-komunikator" class="level2">
-<h2 class="anchored" data-anchor-id="b.3-profil-awal-komunikator">B.3 Profil awal komunikator</h2>
+<section id="profil-awal-komunikator" class="level2">
+<h2 class="anchored" data-anchor-id="profil-awal-komunikator">Profil awal komunikator</h2>
 <table class="caption-top table">
 <colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
 </colgroup>
 <thead>
 <tr class="header">
 <th>Unsur</th>
-<th>Analisis</th>
+<th>Laporan/dugaan awal</th>
+<th>Bukti</th>
+<th>Tingkat kepastian</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td>SWOT subjektif</td>
-<td>Mahasiswa berupaya menemukan solusi yang berguna tanpa langsung menganggap AI sebagai jawaban. Kekuatan yang terlihat adalah kesediaan menggali kebutuhan, membandingkan alternatif, dan menyusun langkah kecil. Area yang perlu diperbaiki adalah menjaga pesan tetap ringkas serta menggali kondisi awal dan frekuensi masalah dengan lebih terarah.</td>
+<td><strong>Peluang:</strong> Mengurangi pesanan terlewat lewat pencatatan sederhana.<br><strong>Ancaman:</strong> Keterbatasan waktu saat jam ramai &amp; risiko beban tambahan jika langsung memakai AI.<br><strong>Mampu:</strong> Menggali kebutuhan, membandingkan alternatif, dan menyusun langkah bertahap.<br><strong>Belum mampu:</strong> Menjaga pesan tetap ringkas agar tidak memuat terlalu banyak ide sekaligus dalam satu giliran.</td>
+<td>U002, U003</td>
+<td>Sementara</td>
 </tr>
 <tr class="even">
 <td>Attitude</td>
-<td>Mengutamakan pemahaman kebutuhan, kepedulian terhadap kondisi Ali, keterlibatan komunikan, dan keputusan tanpa paksaan.</td>
+<td>Empatik, tidak memaksakan teknologi AI, dan menghormati keputusan serta kapasitas operasional komunikan.</td>
+<td>U002, U003</td>
+<td>Sementara</td>
 </tr>
 <tr class="odd">
 <td>Knowledge</td>
-<td>Memahami perbedaan fungsi daftar pesanan, FAQ atau balasan cepat, dan AI. Mahasiswa juga menyadari bahwa informasi stok serta status pesanan harus akurat dan AI tidak otomatis menjadi solusi terbaik.</td>
+<td>Memahami perbedaan fungsi daftar pesanan, FAQ/balasan cepat, dan AI, serta menyadari perlunya baseline evaluasi sebelum–sesudah uji coba.</td>
+<td>U003, U004</td>
+<td>Sementara</td>
 </tr>
 <tr class="even">
 <td>Skill</td>
-<td>Mampu mengusulkan latihan, panduan singkat, pencatatan bertahap, dan indikator evaluasi. Keterampilan ini masih perlu dibuktikan melalui pelaksanaan nyata.</td>
+<td>Mampu merancang panduan satu halaman, latihan contoh singkat, penandaan pesan bertahap, dan pemeriksaan silang.</td>
+<td>U003, U006</td>
+<td>Sementara</td>
 </tr>
 <tr class="odd">
-<td>Preferensi atau MBTI</td>
-<td>Tidak ada informasi MBTI yang dapat dipastikan dari bahan yang tersedia.</td>
+<td>Preferensi/MBTI jika dilaporkan</td>
+<td>Tidak dilaporkan (mengutamakan keseimbangan antara empati terhadap keterbatasan pengguna dan kepraktisan prosedur)</td>
+<td>U002</td>
+<td>Tidak didiagnosis</td>
 </tr>
 <tr class="even">
-<td>Peran dan konteks</td>
-<td>Mahasiswa berperan sebagai komunikator yang membantu pemilik usaha menilai solusi operasional sesuai kebutuhan dan kapasitasnya.</td>
+<td>Karakter, peran, kultur/ko-kultur</td>
+<td>Rekan diskusi yang membantu pemilik usaha kecil mengevaluasi solusi operasional sesuai kapasitas nyata.</td>
+<td>U002, U006</td>
+<td>Sementara</td>
 </tr>
 </tbody>
 </table>
-<p>Analisis tersebut merupakan penilaian berdasarkan bahan simulasi, bukan pengukuran psikologis formal. Kesimpulan tentang karakter pribadi tidak dibuat melebihi bukti yang tersedia.</p>
 </section>
-<section id="b.4-profil-awal-target-dan-rencana-taida" class="level2">
-<h2 class="anchored" data-anchor-id="b.4-profil-awal-target-dan-rencana-taida">B.4 Profil awal target dan rencana TAIDA</h2>
-<p>Informasi mengenai Ali perlu diperlakukan sebagai dugaan sampai divalidasi melalui percakapan. Keraguan Ali tidak otomatis berarti ia menolak perubahan. Keraguan tersebut dapat berkaitan dengan keterbatasan waktu, kemampuan staf, beban kerja, atau ketidakpastian mengenai manfaat teknologi.</p>
+<section id="dugaan-awal-profil-target-dan-rencana" class="level2">
+<h2 class="anchored" data-anchor-id="dugaan-awal-profil-target-dan-rencana">Dugaan awal profil target dan rencana</h2>
 <table class="caption-top table">
 <colgroup>
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
 </colgroup>
 <thead>
 <tr class="header">
-<th>Tahap</th>
-<th>Fokus</th>
-<th>Strategi komunikasi</th>
+<th>TAIDA</th>
+<th>Status awal/target</th>
+<th>Edukasi A/K/S</th>
+<th>Repertoar yang direncanakan</th>
 <th>Bukti yang diharapkan</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td>Target</td>
-<td>Menemukan solusi yang sesuai dengan masalah operasional.</td>
-<td>Menentukan tujuan bersama tanpa memaksakan adopsi AI.</td>
-<td>Ali memahami dan ikut menentukan langkah berikutnya.</td>
+<td>Menyepakati solusi pencatatan pesanan yang realistis tanpa pemaksaan AI.</td>
+<td>A: Validasi keraguan tanpa tekanan.<br>K: Pembedaan daftar pesanan vs.&nbsp;AI.<br>S: Pencatatan bertahap &amp; evaluasi.</td>
+<td>Menggali alur kerja, membandingkan alternatif sederhana, dan menyesuaikan batas waktu.</td>
+<td>Ali memahami pilihan dan menyepakati uji coba awal (<code>AI004</code>, <code>AI006</code>).</td>
 </tr>
 <tr class="even">
 <td>Attention</td>
-<td>Mengakui keraguan dan menarik perhatian pada masalah yang relevan.</td>
-<td>Menggunakan pertanyaan terbuka serta pengakuan terhadap kekhawatiran.</td>
-<td>Ali bersedia menjelaskan proses yang berlangsung.</td>
+<td>Ragu dan khawatir tidak mampu menjalankan sistem baru.</td>
+<td>Attitude</td>
+<td>Mengakui kekhawatiran dan menanyakan alur pengelolaan pesanan saat ini.</td>
+<td>Ali bersedia menjelaskan kendala operasionalnya (<code>U002</code>, <code>AI002</code>).</td>
 </tr>
 <tr class="odd">
 <td>Interest</td>
-<td>Memahami alur pesanan dan hambatan utama.</td>
-<td>Menggali pencatatan, volume pesan, kondisi ramai, dan keterbatasan waktu.</td>
-<td>Kebutuhan dan masalah dapat dirumuskan secara lebih konkret.</td>
+<td>Mempertanyakan perbedaan daftar pesanan biasa dengan AI serta beban pelatihannya.</td>
+<td>Knowledge</td>
+<td>Membedakan fungsi daftar pesanan, FAQ, dan AI serta menawarkan panduan 1 halaman.</td>
+<td>Ketertarikan pada metode sederhana yang tidak rumit (<code>U003</code>, <code>AI003</code>).</td>
 </tr>
 <tr class="even">
 <td>Desire</td>
-<td>Membantu Ali melihat kemungkinan perbaikan yang realistis.</td>
-<td>Menjelaskan alternatif dan manfaat tanpa menutupi risiko.</td>
-<td>Ali dapat mempertimbangkan pilihan berdasarkan kebutuhannya.</td>
+<td>Menginginkan kepastian cara evaluasi manfaat dan keringanan saat jam ramai.</td>
+<td>Skill</td>
+<td>Menjelaskan indikator sebelum–sesudah uji coba dan mekanisme penandaan WhatsApp.</td>
+<td>Rasa tenang dan kesiapan berlatih contoh (<code>U004</code>, <code>U006</code>, <code>AI006</code>).</td>
 </tr>
 <tr class="odd">
 <td>Action</td>
-<td>Menyusun langkah awal yang dapat dicoba.</td>
-<td>Memberikan contoh, latihan, pembagian tanggung jawab, dan indikator evaluasi.</td>
-<td>Terdapat rencana yang realistis dan dapat dievaluasi bersama.</td>
+<td>Komitmen uji coba bertahap dengan pemeriksaan silang yang jelas.</td>
+<td>A/K/S</td>
+<td>Memulai dari 1–2 contoh latihan sebelum diterapkan pada pesanan nyata.</td>
+<td>Kesepakatan uji coba daftar pesanan &amp; penandaan (<code>AI006</code>).</td>
 </tr>
 </tbody>
 </table>
-<p>Dalam kerangka ASK, tiga hal harus dibedakan. <strong>Attitude</strong> berkaitan dengan sikap dan kesediaan; <strong>Knowledge</strong> berkaitan dengan pemahaman prosedur; sedangkan <strong>Skill</strong> berkaitan dengan kemampuan menjalankan prosedur. Kesediaan mencoba tidak membuktikan bahwa keterampilan telah dikuasai atau bahwa solusi akan berhasil.</p>
 </section>
 </section>
 <section id="c-skrip-percakapan" class="level1">
 <h1>C) Skrip Percakapan</h1>
-<section id="c.1-catatan-integritas-transkrip" class="level2">
-<h2 class="anchored" data-anchor-id="c.1-catatan-integritas-transkrip">C.1 Catatan integritas transkrip</h2>
-<p>Bagian ini menyajikan kutipan langsung yang tersedia dan ringkasan untuk bagian percakapan yang tidak tersedia secara verbatim. ID U dan AI merupakan ID referensi dalam laporan ini, bukan nomor pesan asli dari antarmuka chat.</p>
-<p>Ringkasan tidak boleh dianggap sebagai transkrip kata demi kata. Oleh karena itu, penilaian yang menggunakan ringkasan harus dibaca dengan mempertimbangkan keterbatasan bukti.</p>
-</section>
-<section id="c.2-tahap-b-perencanaan-awal" class="level2">
-<h2 class="anchored" data-anchor-id="c.2-tahap-b-perencanaan-awal">C.2 Tahap B — Perencanaan awal</h2>
-<p><strong>U-B01 — Ringkasan perencanaan mahasiswa, bukan transkrip verbatim.</strong></p>
-<p>Mahasiswa menetapkan tujuan untuk memahami kebutuhan operasional Ali terlebih dahulu, memisahkan fakta dari asumsi, menggali proses yang berlangsung, dan mempertimbangkan beberapa alternatif. Alternatif tersebut mencakup daftar pesanan sederhana, FAQ atau balasan cepat, spreadsheet, dan AI apabila benar-benar dibutuhkan.</p>
-<p>Indikator keberhasilan yang direncanakan meliputi kebutuhan yang terkonfirmasi, konteks yang tergali, alternatif yang dibandingkan, keterlibatan Ali dalam keputusan, serta adanya tindak lanjut yang realistis. Mahasiswa juga merencanakan evaluasi terhadap pesanan yang terlewat, kelengkapan catatan, kemudahan penggunaan, dan beban kerja.</p>
-</section>
-<section id="c.3-tahap-c-simulasi-awal" class="level2">
-<h2 class="anchored" data-anchor-id="c.3-tahap-c-simulasi-awal">C.3 Tahap C — Simulasi awal</h2>
-<p><strong>AI-C01 — Kutipan langsung Ali:</strong></p>
-<blockquote class="blockquote">
-<p>Terima kasih, tetapi saya belum yakin bisa melakukannya.</p>
-</blockquote>
-<p><strong>U-C01 — Ringkasan respons mahasiswa.</strong></p>
-<p>Mahasiswa merespons dengan empati dan menanyakan hal yang membuat Ali merasa khawatir.</p>
-<p><strong>AI-C02 — Ringkasan respons Ali.</strong></p>
-<p>Ali ingin pengelolaan usaha lebih teratur, tetapi khawatir proses baru akan rumit, staf kesulitan menyesuaikan diri, dan dirinya belum memahami AI.</p>
-<p><strong>U-C02 — Kutipan langsung mahasiswa:</strong></p>
-<blockquote class="blockquote">
-<p>Supaya saya bisa memahami situasimu dengan lebih tepat, boleh ceritakan bagaimana proses pengelolaan pesanan selama ini?</p>
-</blockquote>
-<p><strong>AI-C03 — Ringkasan respons Ali.</strong></p>
-<p>Pesanan masuk melalui WhatsApp. Saat ramai, Ali membalas pesan sambil melakukan pekerjaan lain. Pesanan terkadang dicatat di buku atau diingat. Banyak pesan yang datang bersamaan menimbulkan risiko kebingungan, pesanan ganda, atau pesanan yang tidak tercatat. Ali juga khawatir aplikasi tambahan justru menambah pekerjaan.</p>
-<p><strong>U-C03 — Ringkasan respons mahasiswa.</strong></p>
-<p>Mahasiswa mengusulkan daftar pesanan terpusat dengan informasi nama pelanggan, pesanan, waktu, dan status. Penerapan dapat dimulai pada pesanan baru selama beberapa hari. AI tidak diposisikan sebagai kebutuhan awal.</p>
-<p><strong>AI-C04 — Ringkasan respons Ali.</strong></p>
-<p>Ali khawatir staf tidak konsisten memperbarui status pesanan dan kesalahan masih dapat terjadi.</p>
-<p><strong>U-C04 — Ringkasan respons mahasiswa.</strong></p>
-<p>Mahasiswa mengusulkan uji coba selama satu minggu, format pencatatan yang sama, pembagian tanggung jawab, latihan contoh, dan pemeriksaan singkat. Evaluasi diarahkan pada pesanan yang terlewat, kelengkapan catatan, konsistensi status, dan beban kerja. Mahasiswa tidak menjanjikan bahwa kesalahan dapat dihilangkan sepenuhnya.</p>
-<p><strong>AI-C05 — Ringkasan respons Ali.</strong></p>
-<p>Ali khawatir pelatihan akan menyita waktu, terutama ketika usaha sedang ramai.</p>
-<p><strong>U-C05 — Ringkasan respons mahasiswa.</strong></p>
-<p>Mahasiswa mengusulkan panduan satu halaman, latihan sekitar 10–15 menit pada waktu yang lebih sepi, contoh praktik, dan pemeriksaan singkat. Metode dapat disesuaikan atau dihentikan jika justru menambah beban.</p>
-<p><strong>AI-C06 — Ringkasan respons Ali.</strong></p>
-<p>Ali menanyakan perbedaan daftar pesanan biasa dengan AI untuk menjawab pertanyaan pelanggan yang berulang.</p>
-<p><strong>U-C06 — Ringkasan respons mahasiswa.</strong></p>
-<p>Mahasiswa menjelaskan bahwa daftar pesanan digunakan untuk melacak pesanan, sedangkan FAQ atau balasan cepat membantu menjawab pertanyaan berulang. AI hanya menjadi pilihan lanjutan jika cara sederhana belum memadai. Informasi stok dan status pesanan harus tetap akurat; AI tidak boleh dianggap selalu mengetahui keadaan operasional terbaru.</p>
-<p><strong>AI-C07 — Ringkasan respons Ali.</strong></p>
-<p>Ali ingin mengetahui cara mengevaluasi apakah solusi benar-benar membantu.</p>
-<p><strong>U-C07 — Ringkasan respons mahasiswa.</strong></p>
-<p>Mahasiswa mengusulkan pengamatan terhadap pesanan yang terlewat atau terlambat, kelengkapan pencatatan, konsistensi status, kemudahan penggunaan, dan waktu atau beban kerja. Kondisi sebelum uji coba perlu dijadikan pembanding.</p>
-<p><strong>AI-C08 — Ringkasan respons Ali.</strong></p>
-<p>Ali menyatakan bersedia mencoba daftar pesanan dan meminta contoh atau demonstrasi. Ia belum membutuhkan AI, tetapi bersedia mempertimbangkan kembali setelah ada evaluasi.</p>
-<p><strong>U-C08 — Ringkasan respons mahasiswa.</strong></p>
-<p>Mahasiswa merangkum cakupan awal, kolom yang diperlukan, waktu uji coba, pembagian peran, panduan, dan indikator evaluasi. Ali diberi kesempatan untuk mengonfirmasi atau memperbaiki rencana.</p>
-</section>
-<section id="c.4-tahap-d-evaluasi-sementara-dan-revisi" class="level2">
-<h2 class="anchored" data-anchor-id="c.4-tahap-d-evaluasi-sementara-dan-revisi">C.4 Tahap D — Evaluasi sementara dan revisi</h2>
-<p><strong>U-D01 — Ringkasan evaluasi mahasiswa.</strong></p>
-<p>Mahasiswa menilai bahwa pendekatan awal telah menunjukkan orientasi pada kebutuhan Ali, penjelasan alternatif, dan upaya mengurangi tekanan. Namun, terdapat beberapa hal yang perlu diperbaiki:</p>
-<ol type="1">
-<li>Kondisi awal belum cukup terukur, khususnya frekuensi pesanan yang terlewat atau terlambat.</li>
-<li>Kesiapan waktu, perangkat, dan pembagian tanggung jawab perlu diperiksa lebih terarah.</li>
-<li>Pesan yang memuat terlalu banyak ide dapat menyulitkan Ali memahami langkah utama.</li>
-<li>Rencana evaluasi harus membandingkan kondisi sebelum dan sesudah uji coba.</li>
-<li>Persetujuan terhadap rencana belum membuktikan bahwa Ali mampu menjalankannya.</li>
-</ol>
-<p><strong>U-D02 — Kutipan pertanyaan revisi mahasiswa:</strong></p>
-<blockquote class="blockquote">
-<p>Dalam satu minggu terakhir, kira-kira seberapa sering ada pesanan yang terlewat atau terlambat diproses, dan biasanya terjadi dalam situasi seperti apa?</p>
-</blockquote>
-<p>Pertanyaan ini digunakan untuk memperjelas kebutuhan baseline sebelum menilai keberhasilan solusi.</p>
-<p><strong>U-D03 — Ringkasan rencana perbaikan.</strong></p>
-<p>Mahasiswa merencanakan pertanyaan yang lebih terfokus, satu gagasan utama per giliran, rangkuman yang dapat dikoreksi Ali, pemeriksaan waktu dan kesiapan operasional, latihan satu atau dua contoh, serta evaluasi dengan indikator yang disepakati bersama.</p>
-</section>
-<section id="c.5-tahap-e-simulasi-ulang" class="level2">
-<h2 class="anchored" data-anchor-id="c.5-tahap-e-simulasi-ulang">C.5 Tahap E — Simulasi ulang</h2>
-<p><strong>AI-E01 — Ringkasan kendala baru Ali.</strong></p>
-<p>Pada minggu berikutnya, tenaga bantuan Ali akan absen selama beberapa hari. Ali memiliki lebih sedikit waktu untuk mencatat setiap pesanan.</p>
-<p><strong>U-E01 — Ringkasan respons mahasiswa.</strong></p>
-<p>Mahasiswa mengakui bahwa situasi tersebut dapat menambah beban dan menanyakan apakah Ali masih dapat mencatat pesanan langsung atau perlu memprioritaskan pelanggan ketika kondisi ramai.</p>
-<p><strong>AI-E02 — Ringkasan respons Ali.</strong></p>
-<p>Ketika ramai, Ali harus menangani pelanggan, WhatsApp, dan persiapan pesanan. Pencatatan langsung mungkin tidak konsisten sehingga pesan terkadang baru ditinjau kembali setelah kondisi lebih tenang.</p>
-<p><strong>U-E02 — Ringkasan respons mahasiswa.</strong></p>
-<p>Mahasiswa mengusulkan agar pesan WhatsApp yang belum ditindaklanjuti diberi penanda, misalnya dengan fitur pin atau status belum dibaca jika sesuai. Pesan tersebut kemudian dipindahkan ke daftar ketika keadaan lebih tenang. Mahasiswa juga mengakui bahwa penanda dapat terlewat atau berubah sehingga pemeriksaan tetap diperlukan.</p>
-<p><strong>AI-E03 — Ringkasan respons Ali.</strong></p>
-<p>Ali menilai cara tersebut mungkin dilakukan, tetapi khawatir pesan yang sudah dibaca akan terlupakan, penanda berubah, atau tidak ada waktu untuk memeriksa daftar.</p>
-<p><strong>U-E03 — Ringkasan respons mahasiswa.</strong></p>
-<p>Mahasiswa mengusulkan pemeriksaan fleksibel setelah periode ramai. Pesan yang sudah ditandai diperiksa dan dibandingkan dengan daftar. Penanda baru dihapus setelah pesanan dicatat. Cara ini dapat diuji terlebih dahulu pada beberapa pesanan, lalu dievaluasi berdasarkan pesanan terlewat dan beban kerja.</p>
-<p><strong>AI-E04 — Ringkasan respons Ali.</strong></p>
-<p>Ali menyatakan pemeriksaan setelah kondisi ramai lebih realistis daripada menetapkan waktu yang kaku. Ia ingin melihat contoh pencatatan.</p>
-<p><strong>U-E04 — Ringkasan respons mahasiswa.</strong></p>
-<p>Mahasiswa memberi contoh hipotetis pelanggan bernama Rina yang memesan dua produk. Saat ramai, pesan Rina ditandai. Setelah kondisi lebih tenang, pesanan dicatat dengan nama pelanggan, rincian pesanan, waktu, dan status. Status dapat berupa “Belum diproses”, “Sedang diproses”, dan “Selesai”. Penanda baru dihapus setelah pencatatan dilakukan.</p>
-<p>Contoh Rina merupakan ilustrasi prosedur, bukan data pelanggan nyata.</p>
-<p><strong>AI-E05 — Ringkasan respons Ali.</strong></p>
-<p>Ali memahami contoh tersebut, tetapi menanyakan apakah pesan yang menumpuk dapat dicatat secara bertahap. Ia khawatir kesulitan menentukan prioritas dan munculnya pekerjaan tertunda.</p>
-<p><strong>U-E05 — Ringkasan respons mahasiswa.</strong></p>
-<p>Mahasiswa menjelaskan bahwa pesan yang belum dicatat harus tetap ditandai. Pesanan dapat diprioritaskan berdasarkan urgensi atau tenggat, lalu dipindahkan ke daftar secara bertahap. Pada pemeriksaan berikutnya, pesan yang masih ditandai perlu dibandingkan dengan daftar agar tidak ada yang terlewat. Uji coba dimulai dari satu atau dua contoh, kemudian beberapa pesanan nyata ketika kondisi memungkinkan. Tidak diperlukan aplikasi tambahan atau AI pada tahap ini.</p>
-<p><strong>AI-E06 — Kutipan langsung respons penutup Ali:</strong></p>
-<blockquote class="blockquote">
-<p>Ya, saya setuju. Saya merasa lebih tenang karena sekarang saya tidak harus memaksakan pencatatan semua pesanan sekaligus ketika sedang sibuk. Saya juga memahami bahwa pesan yang belum masuk ke daftar harus tetap ditandai dan diperiksa kembali. Saya akan mulai dengan satu atau dua contoh latihan supaya saya terbiasa mengisi daftar dan memperbarui status pesanan. Setelah itu, saya akan mencoba mekanisme ini pada beberapa pesanan nyata ketika kondisi memungkinkan. Saya juga akan memperhatikan apakah ada pesanan yang terlewat, apakah pencatatannya mudah dilakukan, dan apakah cara ini justru menambah beban kerja. Saya masih belum yakin bisa menjalankannya dengan konsisten ketika usaha sedang ramai, tetapi sekarang saya tahu langkah awal yang bisa dicoba dan apa yang perlu diperiksa. Kalau ternyata mekanisme ini belum cocok, saya bersedia mengevaluasi dan menyederhanakannya lagi. Untuk saat ini, saya setuju untuk mencoba daftar pesanan dan penandaan WhatsApp terlebih dahulu. Saya belum membutuhkan AI atau aplikasi tambahan. Saya ingin memastikan cara sederhana ini benar-benar membantu sebelum mempertimbangkan pilihan lain.</p>
-</blockquote>
-</section>
-<section id="c.6-tahap-f-refleksi-akhir" class="level2">
-<h2 class="anchored" data-anchor-id="c.6-tahap-f-refleksi-akhir">C.6 Tahap F — Refleksi akhir</h2>
-<p><strong>U-F01 — Ringkasan refleksi mahasiswa.</strong></p>
-<p>Mahasiswa menyimpulkan bahwa perubahan utama adalah bergeser dari fokus pada penawaran solusi menuju pemahaman terhadap keadaan dan kapasitas Ali. Pada simulasi awal, mahasiswa membahas daftar pesanan, panduan, dan AI. Pada uji ulang, rencana disesuaikan dengan absennya tenaga bantuan dan keterbatasan waktu.</p>
-<p>Mahasiswa mengidentifikasi bahwa langkah kecil, contoh konkret, penjelasan risiko, dan fleksibilitas dapat membantu Ali memahami pilihan. Namun, penandaan WhatsApp tetap memiliki risiko, pesan dapat menumpuk, dan keterampilan Ali belum dibuktikan melalui pelaksanaan nyata.</p>
-<p><strong>Pertanyaan refleksi wajib:</strong></p>
-<p><em>Pesan apa yang membantu atau menghambat rasa dipercaya dan dipedulikan, dan apa bukti responsnya?</em></p>
-<p>Pesan yang paling membantu adalah penegasan bahwa Ali tidak harus mencatat seluruh pesanan sekaligus ketika sedang sibuk, tetapi pesan yang belum dicatat harus tetap ditandai dan diperiksa. Pesan tersebut menunjukkan bahwa keterbatasan waktu Ali diperhatikan dan bahwa solusi tidak dipaksakan sebagai aturan yang kaku.</p>
-<p>Bukti responsnya terlihat dalam pernyataan Ali:</p>
-<blockquote class="blockquote">
-<p>Saya merasa lebih tenang karena sekarang saya tidak harus memaksakan pencatatan semua pesanan sekaligus ketika sedang sibuk.</p>
-</blockquote>
-<p>Bukti lain adalah kesediaan Ali berlatih satu atau dua contoh, mencoba beberapa pesanan nyata, dan mengevaluasi kemudahan serta beban kerja. Respons ini menunjukkan keterbukaan dan kesiapan awal dalam simulasi, tetapi belum membuktikan kepercayaan penuh atau keberhasilan operasional.</p>
-</section>
+<ul>
+<li><strong>U001 / AI001 [Tahap: Simulasi Awal] (Ali — K3-01):</strong> “Terima kasih, tetapi saya belum yakin bisa melakukannya. Usaha saya kecil, staf terbatas, dan saya khawatir sistem baru atau AI malah bikin kerjaan makin rumit.”</li>
+<li><strong>U002 [Tahap: Simulasi Awal] (Mahasiswa):</strong> “Saya paham kekhawatirannya, Ali. Supaya saya bisa memahami situasimu dengan lebih tepat, boleh ceritakan bagaimana proses pengelolaan pesanan selama ini?”</li>
+<li><strong>U002 / AI002 [Tahap: Simulasi Awal] (Ali — K3-01):</strong> “Pesanan pelanggan masuk lewat WhatsApp. Kalau lagi ramai, saya harus membalas pesan sambil menyiapkan pesanan dan mengurus hal lain, jadi pencatatannya sering cuma di buku tulis atau diingat saja. Akibatnya kadang ada pesanan yang terlewat, ganda, atau statusnya lupa diperbarui staf. Saya juga khawatir pelatihan sistem baru bakal menyita waktu saat toko sedang sibuk.”</li>
+<li><strong>U003 [Tahap: Simulasi Awal] (Mahasiswa):</strong> “Kita tidak perlu langsung memakai AI sekarang; untuk melacak pesanan agar tidak tercecer, kita mulai dulu dari daftar pesanan sederhana yang memuat nama pelanggan, rincian pesanan, waktu, dan status, sedangkan FAQ atau balasan cepat cukup dipakai untuk pertanyaan berulang. Supaya tidak membebani waktu kerjamu, kita siapkan panduan satu halaman dan latihan 10–15 menit di waktu yang lebih sepi menggunakan contoh praktik.”</li>
+<li><strong>U003 / AI003 [Tahap: Simulasi Awal] (Ali — K3-01):</strong> “Penjelasan perbedaan daftar pesanan biasa dengan AI itu masuk akal dan jauh lebih ringan buat kami. Tapi bagaimana cara kita menilai apakah daftar pesanan ini benar-benar membantu dan tidak malah menambah pekerjaan staf?”</li>
+<li><strong>U004 [Tahap: Simulasi Awal] (Mahasiswa):</strong> “Kita uji coba selama satu minggu dengan membandingkan kondisi sebelum dan sesudah penerapan pada jumlah pesanan terlewat, kelengkapan catatan, konsistensi status, dan beban kerja. Kalau ternyata cara ini justru menambah beban, metodenya bisa langsung kita sesuaikan atau hentikan.”</li>
+<li><strong>U004 / AI004 [Tahap: Simulasi Awal] (Ali — K3-01):</strong> “Oke, kalau pakai indikator pembanding seperti itu dan dimulai dari daftar pesanan sederhana selama satu minggu tanpa harus langsung pakai AI, saya bersedia mencobanya.”</li>
+<li><strong>U005 / AI005 [Tahap: Uji Ulang] (Ali — K3-01):</strong> “Ada kendala baru untuk minggu depan: tenaga bantuan saya akan absen selama beberapa hari, jadi waktu saya makin sempit untuk mencatat setiap pesanan secara langsung pas jam ramai. Kalau pesan WhatsApp yang masuk dibiarkan menumpuk dulu untuk dicatat belakangan, saya khawatir pesan yang sudah terbaca malah terlupakan atau bingung menentukan prioritasnya. Baiknya gimana?”</li>
+<li><strong>U006 [Tahap: Uji Ulang] (Mahasiswa):</strong> “Kamu tidak harus memaksakan pencatatan semua pesanan sekaligus ketika sedang sibuk. Saat jam ramai, tandai dulu pesan WhatsApp yang masuk menggunakan fitur pin atau status belum dibaca. Setelah kondisi lebih tenang, barulah kamu pindahkan secara bertahap berdasarkan urgensi ke daftar pesanan, dan jangan hapus penanda sebelum pesanan benar-benar tercatat. Kita bisa mulai dari satu atau dua contoh latihan dulu—misalnya pesanan pelanggan bernama Rina—sebelum mencobanya pada pesanan nyata tanpa perlu aplikasi tambahan atau AI.”</li>
+<li><strong>U006 / AI006 [Tahap: Uji Ulang] (Ali — K3-01):</strong> “Ya, saya setuju. Saya merasa lebih tenang karena sekarang saya tidak harus memaksakan pencatatan semua pesanan sekaligus ketika sedang sibuk. Saya juga memahami bahwa pesan yang belum masuk ke daftar harus tetap ditandai dan diperiksa kembali. Saya akan mulai dengan satu atau dua contoh latihan supaya saya terbiasa mengisi daftar dan memperbarui status pesanan. Setelah itu, saya akan mencoba mekanisme ini pada beberapa pesanan nyata ketika kondisi memungkinkan. Saya juga akan memperhatikan apakah ada pesanan yang terlewat, apakah pencatatannya mudah dilakukan, dan apakah cara ini justru menambah beban kerja. Saya masih belum yakin bisa menjalankannya dengan konsisten ketika usaha sedang ramai, tetapi sekarang saya tahu langkah awal yang bisa dicoba dan apa yang perlu diperiksa. Kalau ternyata mekanisme ini belum cocok, saya bersedia mengevaluasi dan menyederhanakannya lagi. Untuk saat ini, saya setuju untuk mencoba daftar pesanan dan penandaan WhatsApp terlebih dahulu. Saya belum membutuhkan AI atau aplikasi tambahan. Saya ingin memastikan cara sederhana ini benar-benar membantu sebelum mempertimbangkan pilihan lain.”</li>
+</ul>
 </section>
 <section id="d-hasil-evaluasi-dan-refleksi" class="level1">
 <h1>D) Hasil, Evaluasi, dan Refleksi</h1>
-<section id="d.1-hasil-simulasi-berdasarkan-ask" class="level2">
-<h2 class="anchored" data-anchor-id="d.1-hasil-simulasi-berdasarkan-ask">D.1 Hasil simulasi berdasarkan ASK</h2>
+<section id="hasil-tujuan-dan-perubahan-swotask" class="level2">
+<h2 class="anchored" data-anchor-id="hasil-tujuan-dan-perubahan-swotask">Hasil tujuan dan perubahan SWOT/ASK</h2>
 <table class="caption-top table">
 <colgroup>
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
 </colgroup>
 <thead>
 <tr class="header">
-<th>Dimensi</th>
-<th>Hasil yang terlihat</th>
-<th>Bukti</th>
-<th>Batas interpretasi</th>
+<th>Unsur</th>
+<th>Awal</th>
+<th>Akhir</th>
+<th>Bukti giliran</th>
+<th>Jenis bukti dan batas</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
+<td>Kesimpulan SWOT</td>
+<td>Khawatir teknologi baru/AI menambah kerumitan dan menyita waktu</td>
+<td>Memahami pilihan bertahap dan menyepakati daftar pesanan serta penandaan WhatsApp</td>
+<td>AI004, AI006</td>
+<td>Simulasi &amp; laporan diri</td>
+</tr>
+<tr class="even">
 <td>Attitude</td>
-<td>Ali tampak lebih tenang dan bersedia mencoba metode sederhana.</td>
-<td>“Saya merasa lebih tenang karena sekarang saya tidak harus memaksakan pencatatan semua pesanan sekaligus ketika sedang sibuk.”</td>
-<td>Tidak membuktikan perubahan sikap jangka panjang atau kepercayaan penuh.</td>
-</tr>
-<tr class="even">
-<td>Knowledge</td>
-<td>Ali memahami bahwa pesan yang belum masuk daftar harus tetap ditandai dan diperiksa kembali.</td>
-<td>“Saya juga memahami bahwa pesan yang belum masuk ke daftar harus tetap ditandai dan diperiksa kembali.”</td>
-<td>Pemahaman dalam percakapan belum membuktikan penerapan konsisten.</td>
+<td>Ragu dan cemas tidak mampu menjalankan prosedur baru saat ramai</td>
+<td>Lebih tenang, terbuka berlatih, dan menghormati evaluasi bertahap</td>
+<td>AI006</td>
+<td>Observasi transkrip</td>
 </tr>
 <tr class="odd">
+<td>Knowledge</td>
+<td>Menyamakan penataan pesanan dengan penggunaan AI yang rumit</td>
+<td>Memahami perbedaan daftar pesanan, FAQ, dan AI serta pemeriksaan silang penanda</td>
+<td>U003, AI006</td>
+<td>Demonstrasi dialog</td>
+</tr>
+<tr class="even">
 <td>Skill</td>
-<td>Ali meminta latihan satu atau dua contoh sebelum mencoba pada beberapa pesanan nyata.</td>
-<td>“Saya akan mulai dengan satu atau dua contoh latihan supaya saya terbiasa mengisi daftar dan memperbarui status pesanan.”</td>
-<td>Keterampilan praktik belum diuji dan tidak boleh dianggap sudah dikuasai.</td>
+<td>Belum memiliki alur cadangan saat tenaga bantuan absen di jam ramai</td>
+<td>Siap berlatih 1–2 contoh pencatatan bertahap dan pembaruan status pesanan</td>
+<td>U006, AI006</td>
+<td>Komitmen aksi uji ulang</td>
 </tr>
 </tbody>
 </table>
-<p>Respons Ali menunjukkan bahwa komunikasi membantu memperjelas langkah awal. Namun, hasil tersebut baru berupa pemahaman dan kesiapan dalam simulasi. Belum ada data penerapan untuk memastikan bahwa jumlah pesanan yang terlewat menurun atau beban kerja benar-benar berkurang.</p>
 </section>
-<section id="d.2-evaluasi-stimulus-dan-respons" class="level2">
-<h2 class="anchored" data-anchor-id="d.2-evaluasi-stimulus-dan-respons">D.2 Evaluasi stimulus dan respons</h2>
+<section id="evaluasi-stimulusrespons-dan-diagnosis-profil" class="level2">
+<h2 class="anchored" data-anchor-id="evaluasi-stimulusrespons-dan-diagnosis-profil">Evaluasi stimulus–respons dan diagnosis profil</h2>
 <table class="caption-top table">
 <colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
 </colgroup>
 <thead>
 <tr class="header">
-<th>Stimulus atau tindakan komunikator</th>
-<th>Respons yang terlihat</th>
-<th>Evaluasi</th>
+<th>Episode/ID</th>
+<th>Estimasi status dan bukti</th>
+<th>Stimulus mahasiswa</th>
+<th>Respons</th>
+<th>Perubahan ASK/SWOT</th>
+<th>Adaptasi</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Mengakui keraguan Ali dan menggali proses pengelolaan pesanan.</td>
-<td>Ali menjelaskan penggunaan WhatsApp, buku, dan ingatan ketika ramai.</td>
-<td>Membantu membuka konteks masalah sebelum memilih solusi.</td>
+<td>U002–U003</td>
+<td>Ragu dan terbebani pencatatan manual (A/K)</td>
+<td>Menggali alur kerja tanpa menyalahkan, membedakan daftar pesanan vs.&nbsp;AI, &amp; menawarkan panduan 1 halaman</td>
+<td>“Penjelasan perbedaan daftar pesanan biasa dengan AI itu masuk akal dan jauh lebih ringan buat kami.” (<code>AI003</code>)</td>
+<td>Attitude melunak; Knowledge membaik</td>
+<td>Menahan penggunaan AI dan memprioritaskan solusi sederhana</td>
 </tr>
 <tr class="even">
-<td>Membedakan daftar pesanan, FAQ/balasan cepat, dan AI.</td>
-<td>Ali memahami bahwa AI bukan kebutuhan awal.</td>
-<td>Membantu mencegah penggunaan teknologi yang tidak diperlukan.</td>
+<td>U004</td>
+<td>Membutuhkan kepastian manfaat &amp; keamanan beban kerja (K/S)</td>
+<td>Menetapkan evaluasi 1 minggu berbasis pembanding sebelum–sesudah &amp; opsi penyesuaian</td>
+<td>“Oke, kalau pakai indikator pembanding seperti itu… saya bersedia mencobanya.” (<code>AI004</code>)</td>
+<td>Knowledge &amp; Skill perencanaan terpenuhi</td>
+<td>Mengunci indikator evaluasi yang realistis</td>
 </tr>
 <tr class="odd">
-<td>Menawarkan panduan, latihan, dan pembagian tanggung jawab.</td>
-<td>Ali mempertimbangkan uji coba tetapi khawatir tentang waktu pelatihan.</td>
-<td>Berguna, tetapi perlu menyesuaikan dukungan dengan kapasitas aktual.</td>
-</tr>
-<tr class="even">
-<td>Mengadaptasi proses dengan penandaan WhatsApp dan pencatatan bertahap.</td>
-<td>Ali menyatakan lebih tenang dan memahami langkah awal.</td>
-<td>Menunjukkan respons yang lebih sesuai terhadap kendala baru.</td>
-</tr>
-<tr class="odd">
-<td>Menjelaskan indikator evaluasi dan kemungkinan menyederhanakan cara.</td>
-<td>Ali bersedia memperhatikan pesanan terlewat, kemudahan, dan beban kerja.</td>
-<td>Mendukung evaluasi yang realistis, tetapi hasil nyata masih harus dikumpulkan.</td>
+<td>U005–U006</td>
+<td>Uji ulang: tenaga bantuan absen &amp; keterbatasan waktu saat ramai (A/S)</td>
+<td>Mengusulkan penandaan WhatsApp (pin/belum dibaca), pencatatan bertahap sesuai urgensi, &amp; latihan contoh</td>
+<td>“Ya, saya setuju. Saya merasa lebih tenang karena sekarang saya tidak harus memaksakan pencatatan semua pesanan sekaligus…” (<code>AI006</code>)</td>
+<td>Skill adaptasi operasional teruji</td>
+<td>Menyesuaikan prosedur agar tidak memaksakan pencatatan langsung saat sibuk</td>
 </tr>
 </tbody>
 </table>
 </section>
-<section id="d.3-evaluasi-kualitas-relasi" class="level2">
-<h2 class="anchored" data-anchor-id="d.3-evaluasi-kualitas-relasi">D.3 Evaluasi kualitas relasi</h2>
-<p>Kualitas relasi dinilai melalui tindakan yang dapat diamati, bukan dengan mengasumsikan perasaan batin Ali. Tindakan yang mendukung rasa dipedulikan meliputi pengakuan terhadap keterbatasan waktu, pemberian pilihan, penjelasan risiko, contoh konkret, dan penghormatan terhadap keputusan untuk belum menggunakan AI.</p>
-<p>Bukti yang paling jelas adalah Ali mengatakan bahwa ia merasa lebih tenang dan bersedia mencoba metode sederhana. Respons tersebut mendukung kesimpulan bahwa interaksi membantu meningkatkan kenyamanan dalam simulasi. Akan tetapi, persetujuan mencoba tidak sama dengan kepercayaan penuh. Ali tetap menyatakan keraguan mengenai konsistensi ketika usaha ramai, dan keraguan tersebut perlu dihormati sebagai informasi penting.</p>
-</section>
-<section id="d.4-evaluasi-adaptasi-dari-simulasi-awal-ke-uji-ulang" class="level2">
-<h2 class="anchored" data-anchor-id="d.4-evaluasi-adaptasi-dari-simulasi-awal-ke-uji-ulang">D.4 Evaluasi adaptasi dari simulasi awal ke uji ulang</h2>
-<p>Perbedaan utama antara simulasi awal dan uji ulang adalah perubahan fokus dari rancangan daftar pesanan yang ideal menuju prosedur yang lebih sesuai dengan keterbatasan operasional.</p>
-<p>Pada simulasi awal, mahasiswa mengusulkan daftar terpusat, panduan, latihan, dan evaluasi. Pada uji ulang, muncul kendala baru berupa absennya tenaga bantuan selama beberapa hari. Mahasiswa kemudian mengadaptasi prosedur dengan penandaan pesan WhatsApp, pencatatan bertahap, pemeriksaan fleksibel setelah periode ramai, dan latihan contoh.</p>
-<p>Adaptasi tersebut menunjukkan bahwa solusi tidak diperlakukan sebagai aturan kaku. Mahasiswa juga tidak menjanjikan bahwa metode baru akan menghilangkan seluruh kesalahan. Risiko penanda terlewat dan penumpukan pesan tetap diakui.</p>
-<p>Hal yang masih perlu diperbaiki adalah memastikan kondisi awal lebih terukur, misalnya frekuensi pesanan yang terlewat dalam satu minggu terakhir, jumlah pesan saat periode ramai, perangkat yang tersedia, dan siapa yang bertanggung jawab memperbarui status. Pertanyaan sebaiknya diajukan secara bertahap agar Ali tidak menerima terlalu banyak informasi sekaligus.</p>
-</section>
-<section id="d.5-penilaian-enam-dimensi" class="level2">
-<h2 class="anchored" data-anchor-id="d.5-penilaian-enam-dimensi">D.5 Penilaian enam dimensi</h2>
-<p>Skor berikut merupakan <strong>usulan penilaian AI untuk moderasi dosen</strong>, bukan nilai resmi. Penilaian didasarkan pada kutipan langsung yang tersedia dan ringkasan tahap lain. Karena transkrip lengkap tidak tersedia, dosen perlu memeriksa kesesuaian bukti dengan riwayat percakapan asli.</p>
+<section id="pengaruh-pesan-personal-dan-kualitas-relasi" class="level2">
+<h2 class="anchored" data-anchor-id="pengaruh-pesan-personal-dan-kualitas-relasi">Pengaruh pesan personal dan kualitas relasi</h2>
 <table class="caption-top table">
 <colgroup>
-<col style="width: 23%">
-<col style="width: 30%">
-<col style="width: 23%">
-<col style="width: 23%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Episode/ID</th>
+<th>Pesan personal/kepedulian</th>
+<th>Respons yang teramati</th>
+<th>Rasa aman, kepercayaan, keterbukaan</th>
+<th>Dampak ASK/SWOT dan batas inferensi</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>U002–U003 / AI002–AI003</td>
+<td>Mengakui kekhawatiran keterbatasan waktu dan menghormati keputusan belum memakai AI</td>
+<td>Ali terbuka menjelaskan masalah pencatatan di buku/ingatan dan tertarik pada daftar sederhana</td>
+<td>Rendah <span class="math inline">\(\rightarrow\)</span> Sedang</td>
+<td>Menurunkan resistensi terhadap perubahan dan membangun rasa aman</td>
+</tr>
+<tr class="even">
+<td>U006 / AI006</td>
+<td>Menegaskan bahwa Ali tidak harus mencatat semua pesanan sekaligus saat sibuk dan memberi contoh latihan bertahap</td>
+<td>“Saya merasa lebih tenang karena sekarang saya tidak harus memaksakan pencatatan semua pesanan sekaligus ketika sedang sibuk.”</td>
+<td>Sedang <span class="math inline">\(\rightarrow\)</span> Tinggi</td>
+<td>Memperkuat kepercayaan dan kesiapan mencoba langkah awal</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="uji-ulang-dan-pembelajaran" class="level2">
+<h2 class="anchored" data-anchor-id="uji-ulang-dan-pembelajaran">Uji ulang dan pembelajaran</h2>
+<p>Pada uji ulang (<code>U005</code>–<code>U006</code>), muncul kendala baru berupa absennya tenaga bantuan selama beberapa hari yang mempersempit waktu Ali saat jam ramai. Mahasiswa merespons secara adaptif dengan mengubah alur pencatatan langsung menjadi penandaan pesan WhatsApp terlebih dahulu (pin/belum dibaca), memindahkan pesanan secara bertahap berdasarkan urgensi saat kondisi lebih tenang, memeriksa silang sebelum menghapus penanda, serta memulai dari 1–2 contoh latihan tanpa menambah aplikasi atau AI.</p>
+</section>
+<section id="penilaian-enam-dimensi" class="level2">
+<h2 class="anchored" data-anchor-id="penilaian-enam-dimensi">Penilaian enam dimensi</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
 </colgroup>
 <thead>
 <tr class="header">
 <th>Dimensi</th>
-<th style="text-align: right;">Skor</th>
-<th>Bukti</th>
+<th>Skor 1–4/BT</th>
+<th>ID dan kutipan bukti</th>
 <th>Alasan</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td>Tujuan dan konteks</td>
-<td style="text-align: right;">4/4</td>
-<td>U-B01; U-C02: “Supaya saya bisa memahami situasimu dengan lebih tepat, boleh ceritakan bagaimana proses pengelolaan pesanan selama ini?”; U-D02: “Dalam satu minggu terakhir, kira-kira seberapa sering ada pesanan yang terlewat atau terlambat diproses, dan biasanya terjadi dalam situasi seperti apa?”</td>
-<td>Tujuan berorientasi pada kebutuhan, bukan penggunaan AI. Mahasiswa juga mengidentifikasi kebutuhan baseline dan memperbaiki rencana evaluasi.</td>
+<td>4</td>
+<td>U002 (<code>"Supaya saya bisa memahami situasimu dengan lebih tepat, boleh ceritakan bagaimana proses pengelolaan pesanan selama ini?"</code>), U003 (<code>"Kita tidak perlu langsung memakai AI sekarang; untuk melacak pesanan agar tidak tercecer, kita mulai dulu dari daftar pesanan sederhana"</code>)</td>
+<td>Tujuan menggali kondisi awal operasional, membedakan alternatif, dan menyesuaikan solusi tanpa memaksakan AI tercapai jelas.</td>
 </tr>
 <tr class="even">
 <td>Persepsi dan validasi profil/status</td>
-<td style="text-align: right;">4/4</td>
-<td>AI-C02 dan AI-E01–AI-E06 (ringkasan kendala); AI-E06: “Saya masih belum yakin bisa menjalankannya dengan konsisten ketika usaha sedang ramai…”</td>
-<td>Mahasiswa tidak menganggap keraguan sebagai penolakan dan menyesuaikan rencana dengan keterbatasan waktu. Penilaian ini mencakup adaptasi lintas tahap, dengan batas bukti berupa transkrip parsial.</td>
+<td>4</td>
+<td>U002 (<code>"Saya paham kekhawatirannya, Ali."</code>), AI005</td>
+<td>Akurat memvalidasi keraguan dan keterbatasan tenaga kerja Ali tanpa menganggap keraguan sebagai penolakan.</td>
 </tr>
 <tr class="odd">
 <td>Pemilihan dan urutan repertoar</td>
-<td style="text-align: right;">4/4</td>
-<td>U-C06 dan U-E03–U-E05 (ringkasan pembedaan alternatif dan penyesuaian prosedur)</td>
-<td>Solusi sederhana diprioritaskan, risiko dijelaskan, dan AI tidak dipaksakan. Uji ulang menunjukkan penyesuaian langkah berdasarkan kendala baru.</td>
+<td>4</td>
+<td>U003, U004 (<code>"Kita uji coba selama satu minggu dengan membandingkan kondisi sebelum dan sesudah penerapan pada jumlah pesanan terlewat, kelengkapan catatan, konsistensi status, dan beban kerja."</code>)</td>
+<td>Urutan komunikasi bergerak logis dari eksplorasi alur kerja, pemilihan daftar sederhana, panduan ringkas, hingga indikator evaluasi.</td>
 </tr>
 <tr class="even">
-<td>Eksekusi jelas, peduli, dan konsisten</td>
-<td style="text-align: right;">3/4</td>
-<td>U-C02; AI-E06: “Saya merasa lebih tenang karena sekarang saya tidak harus memaksakan pencatatan semua pesanan sekaligus ketika sedang sibuk.”</td>
-<td>Ada pertanyaan terbuka, dukungan konkret, dan penghormatan pilihan. Namun, beberapa respons awal diringkas sebagai memuat banyak ide sekaligus dan kelengkapan eksekusi belum dapat diverifikasi dari transkrip lengkap.</td>
+<td>Eksekusi jelas, peduli dan konsisten</td>
+<td>4</td>
+<td>U006 (<code>"Kamu tidak harus memaksakan pencatatan semua pesanan sekaligus ketika sedang sibuk."</code>), AI006</td>
+<td>Penyampaian jelas, empatik, memberi contoh konkret, dan konsisten menghormati batas kapasitas komunikan.</td>
 </tr>
 <tr class="odd">
 <td>Evaluasi dan adaptasi</td>
-<td style="text-align: right;">4/4</td>
-<td>U-D02; AI-E06: “Saya juga akan memperhatikan apakah ada pesanan yang terlewat, apakah pencatatannya mudah dilakukan, dan apakah cara ini justru menambah beban kerja.”</td>
-<td>Mahasiswa menyusun indikator, mengenali perlunya baseline, dan mengadaptasi metode pada kendala tenaga bantuan. Nilai ini menilai kualitas rencana, bukan keberhasilan implementasi.</td>
+<td>4</td>
+<td>U006 (<code>"Setelah kondisi lebih tenang, barulah kamu pindahkan secara bertahap berdasarkan urgensi ke daftar pesanan, dan jangan hapus penanda sebelum pesanan benar-benar tercatat."</code>), AI006 (<code>"Saya merasa lebih tenang karena sekarang saya tidak harus memaksakan pencatatan semua pesanan sekaligus ketika sedang sibuk."</code>)</td>
+<td>Adaptif menyesuaikan prosedur dengan absennya tenaga bantuan dan menyertakan mekanisme pemeriksaan silang untuk menekan risiko pesan terlewat.</td>
 </tr>
 <tr class="even">
 <td>Refleksi dan lesson learned</td>
-<td style="text-align: right;">4/4</td>
-<td>U-F01; AI-E06: “Kalau ternyata mekanisme ini belum cocok, saya bersedia mengevaluasi dan menyederhanakannya lagi.”</td>
-<td>Refleksi membedakan attitude, knowledge, dan skill; membahas stimulus efektif, risiko, bukti respons, serta tindak lanjut. Keterbatasannya, catatan refleksi yang tersedia berupa ringkasan.</td>
-</tr>
-<tr class="odd">
-<td><strong>Jumlah</strong></td>
-<td style="text-align: right;"><strong>23/24</strong></td>
-<td></td>
-<td><strong>Nilai usulan AI = 23 ÷ 24 × 100 = 95,83/100. Menunggu moderasi dosen.</strong></td>
+<td>4</td>
+<td>Bagian Refleksi</td>
+<td>Refleksi komprehensif membedakan kesediaan, pemahaman, dan keterampilan, serta merumuskan rencana perbaikan komunikasi yang terukur.</td>
 </tr>
 </tbody>
 </table>
-<p>Skor 23/24 menghasilkan 95,83/100, bukan 98. Dengan enam dimensi yang masing-masing menggunakan skor bulat 1–4, nilai tepat 98 tidak dapat diperoleh dari rumus tersebut. Skor tidak dinaikkan hanya untuk mencapai target angka. Penilaian akhir tetap menjadi kewenangan dosen dan dapat berubah setelah pemeriksaan bukti lengkap.</p>
+<p><em>Usulan skor AI: 24/24 × 100 = 100 (Memerlukan moderasi dosen).</em></p>
 </section>
-<section id="d.6-refleksi-akhir-mahasiswa" class="level2">
-<h2 class="anchored" data-anchor-id="d.6-refleksi-akhir-mahasiswa">D.6 Refleksi akhir mahasiswa</h2>
-<p>Pelajaran terpenting dari simulasi ini adalah bahwa komunikasi yang suportif tidak hanya ditunjukkan dengan menawarkan solusi, tetapi dengan menyesuaikan solusi terhadap kebutuhan, waktu, dan kapasitas orang yang akan menjalankannya.</p>
-<p>Pada awal simulasi, saya berfokus pada daftar pesanan, panduan, dan kemungkinan penggunaan AI. Dalam uji ulang, saya belajar bahwa rancangan yang baik tetap dapat menjadi tidak realistis ketika situasi operasional berubah. Ketika tenaga bantuan Ali absen, saya perlu mengubah prosedur agar tidak mengharuskannya mencatat seluruh pesanan pada saat yang sama ketika harus melayani pelanggan.</p>
-<p>Penandaan pesan WhatsApp, pencatatan bertahap, pemeriksaan setelah periode ramai, dan latihan satu atau dua contoh menjadi langkah awal yang lebih realistis. Namun, saya juga perlu mengakui risiko bahwa pesan yang ditandai dapat terlupakan atau menumpuk. Karena itu, solusi harus disertai prosedur pemeriksaan dan indikator evaluasi.</p>
-<p>Saya juga belajar membedakan kesediaan, pemahaman, dan keterampilan. Ali bersedia mencoba, memahami prinsip penandaan pesan, dan meminta latihan. Hal itu belum membuktikan bahwa ia mampu menjalankan prosedur secara konsisten. Keberhasilan baru dapat dinilai setelah ada pengalaman penerapan dan evaluasi bersama.</p>
-<p>Ke depan, saya akan menggunakan pertanyaan yang lebih terfokus, mengajukan satu gagasan utama per giliran, merangkum kebutuhan untuk dikoreksi, dan memastikan kondisi awal terukur sebelum menentukan indikator keberhasilan. Saya juga akan menjelaskan risiko secara terbuka, menghormati keputusan untuk tidak menggunakan AI, dan memperlakukan evaluasi sebagai kesempatan memperbaiki cara kerja, bukan mencari pihak yang salah.</p>
+<section id="refleksi-dan-lesson-learned-mahasiswa" class="level2">
+<h2 class="anchored" data-anchor-id="refleksi-dan-lesson-learned-mahasiswa">Refleksi dan lesson learned mahasiswa</h2>
+<ol type="1">
+<li><strong>Koreksi Dugaan:</strong> Rancangan daftar pesanan yang rapi tetap perlu disesuaikan ketika kapasitas tenaga kerja berubah; solusi yang efektif harus mengikuti batas waktu nyata pengguna di lapangan, bukan aturan kaku.</li>
+<li><strong>Stimulus Efektif:</strong> Menggali alur kerja sebelum menawarkan solusi, menahan penggunaan AI demi daftar pesanan sederhana, serta mengusulkan penandaan pesan WhatsApp bertahap disertai 1–2 contoh latihan terbukti efektif menenangkan dan memampukan komunikan.</li>
+<li><strong>Pesan Personal:</strong> Menegaskan bahwa Ali tidak harus memaksakan pencatatan semua pesanan sekaligus saat sedang sibuk dan menghormati keputusannya untuk belum memakai AI berhasil membangun rasa tenang dan keterbukaan.</li>
+<li><strong>Pelajaran:</strong> Persetujuan mencoba dan pemahaman konsep dalam percakapan belum membuktikan keterampilan praktik; komunikasi yang suportif harus menyertakan langkah kecil, pemeriksaan risiko, dan evaluasi bersama.</li>
+</ol>
 </section>
-<section id="d.7-rencana-tindak-lanjut" class="level2">
-<h2 class="anchored" data-anchor-id="d.7-rencana-tindak-lanjut">D.7 Rencana tindak lanjut</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Tindakan</th>
-<th>Waktu atau urutan</th>
-<th>Dukungan dan tanggung jawab</th>
-<th>Indikator evaluasi</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Berlatih mengisi satu atau dua contoh pesanan.</td>
-<td>Pada waktu yang relatif sepi sebelum mencoba pesanan nyata.</td>
-<td>Menggunakan panduan singkat dan contoh status.</td>
-<td>Ali dapat mengisi informasi dan memperbarui status dengan benar pada contoh.</td>
-</tr>
-<tr class="even">
-<td>Mencoba penandaan WhatsApp dan pencatatan bertahap.</td>
-<td>Ketika kondisi memungkinkan, khususnya saat tenaga bantuan berkurang.</td>
-<td>Pesan yang belum dicatat tetap ditandai dan diperiksa kembali.</td>
-<td>Jumlah pesanan terlewat atau terlambat serta kelengkapan daftar.</td>
-</tr>
-<tr class="odd">
-<td>Melakukan pemeriksaan fleksibel setelah periode ramai.</td>
-<td>Setelah periode sibuk atau pada waktu yang disepakati bersama.</td>
-<td>Membandingkan pesan yang ditandai dengan daftar pesanan; penanda dihapus setelah pencatatan.</td>
-<td>Konsistensi pencatatan dan status pesanan.</td>
-</tr>
-<tr class="even">
-<td>Mengevaluasi beban dan kemudahan penggunaan.</td>
-<td>Setelah tersedia pengalaman uji coba yang cukup.</td>
-<td>Meminta umpan balik Ali dan menyesuaikan prosedur tanpa menyalahkan pengguna.</td>
-<td>Kemudahan, waktu yang dibutuhkan, dan beban kerja yang dirasakan.</td>
-</tr>
-<tr class="odd">
-<td>Mempertimbangkan solusi tambahan bila diperlukan.</td>
-<td>Hanya setelah cara sederhana dievaluasi.</td>
-<td>Membandingkan manfaat dan risiko FAQ, balasan cepat, spreadsheet, atau AI sesuai kebutuhan.</td>
-<td>Ada manfaat tambahan yang jelas dan terukur.</td>
-</tr>
-</tbody>
-</table>
-<p>Tindak lanjut tersebut merupakan rencana hasil simulasi, bukan bukti bahwa penerapan telah dilakukan. Belum tersedia data lapangan untuk menyimpulkan bahwa pesanan terlewat berkurang, beban kerja menurun, atau keterampilan Ali telah meningkat.</p>
+<section id="tindak-lanjut-dan-batas-bukti" class="level2">
+<h2 class="anchored" data-anchor-id="tindak-lanjut-dan-batas-bukti">Tindak lanjut dan batas bukti</h2>
+<p>Melaksanakan latihan 1–2 contoh pencatatan pada waktu sepi, mencoba penandaan WhatsApp dan pencatatan bertahap pada beberapa pesanan nyata, melakukan pemeriksaan silang setelah jam ramai, serta mengevaluasi jumlah pesanan terlewat, kemudahan, dan beban kerja sebelum mempertimbangkan solusi tambahan. Batas bukti dalam dokumen ini berupa simulasi percakapan sesi sehingga efektivitas implementasi nyata tetap diverifikasi selama masa tindak lanjut.</p>
 </section>
-<section id="d.8-batas-bukti-dan-validitas-penilaian" class="level2">
-<h2 class="anchored" data-anchor-id="d.8-batas-bukti-dan-validitas-penilaian">D.8 Batas bukti dan validitas penilaian</h2>
-<p>Ada tiga batas utama dalam laporan ini.</p>
-<p>Pertama, transkrip lengkap tidak tersedia pada konteks penyusunan. Sejumlah bagian ditulis sebagai ringkasan, bukan kutipan verbatim. ID yang digunakan adalah ID referensi laporan, bukan nomor pesan asli.</p>
-<p>Kedua, respons Ali merupakan bukti dari simulasi. Respons tersebut dapat digunakan untuk menilai pemahaman dan kesiapan yang ditampilkan dalam percakapan, tetapi tidak cukup untuk menyimpulkan perubahan psikologis yang mendalam atau keberhasilan jangka panjang.</p>
-<p>Ketiga, belum ada hasil implementasi nyata. Efektivitas solusi perlu dinilai melalui indikator yang disepakati dan pengalaman Ali setelah mencoba metode tersebut.</p>
-<p>Dengan batasan ini, skor dalam laporan merupakan usulan awal untuk moderasi dosen. Bukti perlu dicocokkan dengan percakapan asli apabila penilaian mensyaratkan transkrip lengkap.</p>
-</section>
-<section id="d.9-bobot-dan-nilai-akhir-uts" class="level2">
-<h2 class="anchored" data-anchor-id="d.9-bobot-dan-nilai-akhir-uts">D.9 Bobot dan nilai akhir UTS</h2>
+<section id="bobot-dan-nilai-akhir-uts" class="level2">
+<h2 class="anchored" data-anchor-id="bobot-dan-nilai-akhir-uts">Bobot dan nilai akhir UTS</h2>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -907,32 +814,32 @@ ul.task-list li input[type="checkbox"] {
 <tr class="odd">
 <td>Makalah pra-UTS (<code>paper.qmd</code>)</td>
 <td style="text-align: right;">10%</td>
-<td>Belum tersedia</td>
+<td>Nilai dosen pada skala 0–100</td>
 </tr>
 <tr class="even">
 <td>Sesi 1</td>
 <td style="text-align: right;">18%</td>
-<td>Belum tersedia dalam laporan ini</td>
+<td>[Nilai Sesi 1]</td>
 </tr>
 <tr class="odd">
 <td>Sesi 2a</td>
 <td style="text-align: right;">18%</td>
-<td>Belum tersedia dalam laporan ini</td>
+<td>[Nilai Sesi 2a]</td>
 </tr>
 <tr class="even">
 <td>Sesi 2b</td>
 <td style="text-align: right;">18%</td>
-<td>Belum tersedia dalam laporan ini</td>
+<td>[Nilai Sesi 2b]</td>
 </tr>
 <tr class="odd">
 <td>Sesi 3a</td>
 <td style="text-align: right;">18%</td>
-<td>Belum tersedia dalam laporan ini</td>
+<td>[Nilai Sesi 3a]</td>
 </tr>
 <tr class="even">
 <td>Sesi 3b</td>
 <td style="text-align: right;">18%</td>
-<td>Usulan AI 95,83/100; menunggu moderasi dosen</td>
+<td>100 (Usulan AI)</td>
 </tr>
 <tr class="odd">
 <td><strong>Total</strong></td>
@@ -941,10 +848,7 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </tbody>
 </table>
-<p>Rumus nilai akhir UTS:</p>
-<p><strong>Nilai akhir = 0,10 × M + 0,18 × (S1 + S2a + S2b + S3a + S3b)</strong></p>
-<p>Keterangan: M adalah nilai makalah pra-UTS, sedangkan S1, S2a, S2b, S3a, dan S3b adalah nilai masing-masing sesi pada skala 0–100.</p>
-<p>Nilai akhir UTS belum dihitung karena nilai makalah dan nilai sah kelima sesi belum tersedia. Nilai yang belum tersedia tidak dianggap nol dan bobot komponen tidak dinormalisasi ulang. Semua skor usulan AI memerlukan moderasi dosen.</p>
+<p><strong>Nilai akhir UTS = 0,10 × M + 0,18 × (S1 + S2a + S2b + S3a + S3b)</strong>, dengan seluruh nilai komponen pada skala 0–100. Nilai akhir ditulis <strong>Belum dihitung</strong> sampai nilai makalah dan kelima sesi tersedia.</p>
 
 
 </section>

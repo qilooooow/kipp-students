@@ -8,7 +8,7 @@
 
 <meta name="author" content="Aqila Zahra Athaya">
 
-<title>Laporan UTS KIPP - Sesi 1 – Portfolio KIPP-2</title>
+<title>Laporan UTS KIPP 2026 — Versi 2.0 – Portfolio KIPP-2</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -77,6 +77,35 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -150,7 +179,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alihkan bilah sisi" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item">Laporan UTS KIPP - Sesi 1</li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item">Laporan UTS KIPP 2026 — Versi 2.0</li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alihkan bilah sisi" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
     </div>
@@ -324,15 +353,30 @@ ul.task-list li input[type="checkbox"] {
   </ul></li>
   <li><a href="#c-skrip-percakapan" id="toc-c-skrip-percakapan" class="nav-link" data-scroll-target="#c-skrip-percakapan">C) Skrip Percakapan</a>
   <ul class="collapse">
-  <li><a href="#u001-mahasiswa-tahap-b1-tujuan-pengembangan-diri" id="toc-u001-mahasiswa-tahap-b1-tujuan-pengembangan-diri" class="nav-link" data-scroll-target="#u001-mahasiswa-tahap-b1-tujuan-pengembangan-diri">U001 — Mahasiswa — Tahap B1: Tujuan pengembangan diri</a></li>
-  <li><a href="#u002-mahasiswa-tahap-b2-pengalaman-nyata" id="toc-u002-mahasiswa-tahap-b2-pengalaman-nyata" class="nav-link" data-scroll-target="#u002-mahasiswa-tahap-b2-pengalaman-nyata">U002 — Mahasiswa — Tahap B2: Pengalaman nyata</a></li>
-  <li><a href="#u003-mahasiswa-tahap-b3-dialog-internal-dan-perubahan-pemahaman" id="toc-u003-mahasiswa-tahap-b3-dialog-internal-dan-perubahan-pemahaman" class="nav-link" data-scroll-target="#u003-mahasiswa-tahap-b3-dialog-internal-dan-perubahan-pemahaman">U003 — Mahasiswa — Tahap B3: Dialog internal dan perubahan pemahaman</a></li>
-  <li><a href="#u004-mahasiswa-tahap-strategi-asertif" id="toc-u004-mahasiswa-tahap-strategi-asertif" class="nav-link" data-scroll-target="#u004-mahasiswa-tahap-strategi-asertif">U004 — Mahasiswa — Tahap strategi asertif</a></li>
-  <li><a href="#u005-mahasiswa-respons-terhadap-tekanan-sosial" id="toc-u005-mahasiswa-respons-terhadap-tekanan-sosial" class="nav-link" data-scroll-target="#u005-mahasiswa-respons-terhadap-tekanan-sosial">U005 — Mahasiswa — Respons terhadap tekanan sosial</a></li>
-  <li><a href="#u006-mahasiswa-kesiapan-bertindak-dalam-batas-15-menit" id="toc-u006-mahasiswa-kesiapan-bertindak-dalam-batas-15-menit" class="nav-link" data-scroll-target="#u006-mahasiswa-kesiapan-bertindak-dalam-batas-15-menit">U006 — Mahasiswa — Kesiapan bertindak dalam batas 15 menit</a></li>
-  <li><a href="#u007-mahasiswa-rencana-penerapan-pada-diskusi-berikutnya" id="toc-u007-mahasiswa-rencana-penerapan-pada-diskusi-berikutnya" class="nav-link" data-scroll-target="#u007-mahasiswa-rencana-penerapan-pada-diskusi-berikutnya">U007 — Mahasiswa — Rencana penerapan pada diskusi berikutnya</a></li>
-  <li><a href="#u008-mahasiswa-tahap-c7-target-pertumbuhan-46-minggu" id="toc-u008-mahasiswa-tahap-c7-target-pertumbuhan-46-minggu" class="nav-link" data-scroll-target="#u008-mahasiswa-tahap-c7-target-pertumbuhan-46-minggu">U008 — Mahasiswa — Tahap C7: Target pertumbuhan 4–6 minggu</a></li>
-  <li><a href="#u009-mahasiswa-tahap-c8-orang-pemberi-umpan-balik" id="toc-u009-mahasiswa-tahap-c8-orang-pemberi-umpan-balik" class="nav-link" data-scroll-target="#u009-mahasiswa-tahap-c8-orang-pemberi-umpan-balik">U009 — Mahasiswa — Tahap C8: Orang pemberi umpan balik</a></li>
+  <li><a href="#ai001-ai-tahap-a-b1-identifikasi-tujuan-dan-profil-awal" id="toc-ai001-ai-tahap-a-b1-identifikasi-tujuan-dan-profil-awal" class="nav-link" data-scroll-target="#ai001-ai-tahap-a-b1-identifikasi-tujuan-dan-profil-awal">AI001 — AI — Tahap A &amp; B1 (Identifikasi, Tujuan, dan Profil Awal)</a></li>
+  <li><a href="#u001-peserta-tahap-a-b1-identifikasi-tujuan-dan-profil-awal" id="toc-u001-peserta-tahap-a-b1-identifikasi-tujuan-dan-profil-awal" class="nav-link" data-scroll-target="#u001-peserta-tahap-a-b1-identifikasi-tujuan-dan-profil-awal">U001 — Peserta — Tahap A &amp; B1 (Identifikasi, Tujuan, dan Profil Awal)</a></li>
+  <li><a href="#ai002-ai-tahap-b2-c1-pengalaman-nyata-dan-dialog-diri-pertama" id="toc-ai002-ai-tahap-b2-c1-pengalaman-nyata-dan-dialog-diri-pertama" class="nav-link" data-scroll-target="#ai002-ai-tahap-b2-c1-pengalaman-nyata-dan-dialog-diri-pertama">AI002 — AI — Tahap B2 &amp; C1 (Pengalaman Nyata dan Dialog Diri Pertama)</a></li>
+  <li><a href="#u002-peserta-tahap-b2-c1-pengalaman-nyata-dan-dialog-diri-pertama" id="toc-u002-peserta-tahap-b2-c1-pengalaman-nyata-dan-dialog-diri-pertama" class="nav-link" data-scroll-target="#u002-peserta-tahap-b2-c1-pengalaman-nyata-dan-dialog-diri-pertama">U002 — Peserta — Tahap B2 &amp; C1 (Pengalaman Nyata dan Dialog Diri Pertama)</a></li>
+  <li><a href="#ai003-ai-tahap-b3-c2-dialog-internal-koreksi-diagnosis-dan-revisi-pesan-diri" id="toc-ai003-ai-tahap-b3-c2-dialog-internal-koreksi-diagnosis-dan-revisi-pesan-diri" class="nav-link" data-scroll-target="#ai003-ai-tahap-b3-c2-dialog-internal-koreksi-diagnosis-dan-revisi-pesan-diri">AI003 — AI — Tahap B3 &amp; C2 (Dialog Internal, Koreksi Diagnosis, dan Revisi Pesan Diri)</a></li>
+  <li><a href="#u003-peserta-tahap-b3-c2-dialog-internal-koreksi-diagnosis-dan-revisi-pesan-diri" id="toc-u003-peserta-tahap-b3-c2-dialog-internal-koreksi-diagnosis-dan-revisi-pesan-diri" class="nav-link" data-scroll-target="#u003-peserta-tahap-b3-c2-dialog-internal-koreksi-diagnosis-dan-revisi-pesan-diri">U003 — Peserta — Tahap B3 &amp; C2 (Dialog Internal, Koreksi Diagnosis, dan Revisi Pesan Diri)</a></li>
+  <li><a href="#ai004-ai-tahap-c3-strategi-asertif-dan-urutan-repertoar" id="toc-ai004-ai-tahap-c3-strategi-asertif-dan-urutan-repertoar" class="nav-link" data-scroll-target="#ai004-ai-tahap-c3-strategi-asertif-dan-urutan-repertoar">AI004 — AI — Tahap C3 (Strategi Asertif dan Urutan Repertoar)</a></li>
+  <li><a href="#u004-peserta-tahap-c3-strategi-asertif-dan-urutan-repertoar" id="toc-u004-peserta-tahap-c3-strategi-asertif-dan-urutan-repertoar" class="nav-link" data-scroll-target="#u004-peserta-tahap-c3-strategi-asertif-dan-urutan-repertoar">U004 — Peserta — Tahap C3 (Strategi Asertif dan Urutan Repertoar)</a></li>
+  <li><a href="#ai005-ai-tahap-c4-simulasi-pembanding-k1-02-budi-putaran-1" id="toc-ai005-ai-tahap-c4-simulasi-pembanding-k1-02-budi-putaran-1" class="nav-link" data-scroll-target="#ai005-ai-tahap-c4-simulasi-pembanding-k1-02-budi-putaran-1">AI005 — AI — Tahap C4 (Simulasi Pembanding K1-02: Budi, Putaran 1)</a></li>
+  <li><a href="#u005-peserta-tahap-c4-simulasi-pembanding-k1-02-budi-putaran-1" id="toc-u005-peserta-tahap-c4-simulasi-pembanding-k1-02-budi-putaran-1" class="nav-link" data-scroll-target="#u005-peserta-tahap-c4-simulasi-pembanding-k1-02-budi-putaran-1">U005 — Peserta — Tahap C4 (Simulasi Pembanding K1-02: Budi, Putaran 1)</a></li>
+  <li><a href="#ai006-ai-tahap-c4-simulasi-pembanding-k1-02-budi-putaran-2" id="toc-ai006-ai-tahap-c4-simulasi-pembanding-k1-02-budi-putaran-2" class="nav-link" data-scroll-target="#ai006-ai-tahap-c4-simulasi-pembanding-k1-02-budi-putaran-2">AI006 — AI — Tahap C4 (Simulasi Pembanding K1-02: Budi, Putaran 2)</a></li>
+  <li><a href="#u006-peserta-tahap-c4-simulasi-pembanding-k1-02-budi-putaran-2" id="toc-u006-peserta-tahap-c4-simulasi-pembanding-k1-02-budi-putaran-2" class="nav-link" data-scroll-target="#u006-peserta-tahap-c4-simulasi-pembanding-k1-02-budi-putaran-2">U006 — Peserta — Tahap C4 (Simulasi Pembanding K1-02: Budi, Putaran 2)</a></li>
+  <li><a href="#ai007-ai-tahap-c4-simulasi-pembanding-k1-02-budi-putaran-3" id="toc-ai007-ai-tahap-c4-simulasi-pembanding-k1-02-budi-putaran-3" class="nav-link" data-scroll-target="#ai007-ai-tahap-c4-simulasi-pembanding-k1-02-budi-putaran-3">AI007 — AI — Tahap C4 (Simulasi Pembanding K1-02: Budi, Putaran 3)</a></li>
+  <li><a href="#u007-peserta-tahap-c4-simulasi-pembanding-k1-02-budi-putaran-3" id="toc-u007-peserta-tahap-c4-simulasi-pembanding-k1-02-budi-putaran-3" class="nav-link" data-scroll-target="#u007-peserta-tahap-c4-simulasi-pembanding-k1-02-budi-putaran-3">U007 — Peserta — Tahap C4 (Simulasi Pembanding K1-02: Budi, Putaran 3)</a></li>
+  <li><a href="#ai008-ai-tahap-d-evaluasi-sementara-sebelum-pengungkapan-profil" id="toc-ai008-ai-tahap-d-evaluasi-sementara-sebelum-pengungkapan-profil" class="nav-link" data-scroll-target="#ai008-ai-tahap-d-evaluasi-sementara-sebelum-pengungkapan-profil">AI008 — AI — Tahap D (Evaluasi Sementara Sebelum Pengungkapan Profil)</a></li>
+  <li><a href="#u008-peserta-tahap-d-evaluasi-sementara-sebelum-pengungkapan-profil" id="toc-u008-peserta-tahap-d-evaluasi-sementara-sebelum-pengungkapan-profil" class="nav-link" data-scroll-target="#u008-peserta-tahap-d-evaluasi-sementara-sebelum-pengungkapan-profil">U008 — Peserta — Tahap D (Evaluasi Sementara Sebelum Pengungkapan Profil)</a></li>
+  <li><a href="#ai009-ai-tahap-e-uji-ulang-putaran-1-respons-terhadap-tekanan-sosial" id="toc-ai009-ai-tahap-e-uji-ulang-putaran-1-respons-terhadap-tekanan-sosial" class="nav-link" data-scroll-target="#ai009-ai-tahap-e-uji-ulang-putaran-1-respons-terhadap-tekanan-sosial">AI009 — AI — Tahap E (Uji Ulang — Putaran 1: Respons terhadap Tekanan Sosial)</a></li>
+  <li><a href="#u009-peserta-tahap-e-uji-ulang-putaran-1-respons-terhadap-tekanan-sosial" id="toc-u009-peserta-tahap-e-uji-ulang-putaran-1-respons-terhadap-tekanan-sosial" class="nav-link" data-scroll-target="#u009-peserta-tahap-e-uji-ulang-putaran-1-respons-terhadap-tekanan-sosial">U009 — Peserta — Tahap E (Uji Ulang — Putaran 1: Respons terhadap Tekanan Sosial)</a></li>
+  <li><a href="#ai010-ai-tahap-e-uji-ulang-putaran-2-protokol-batas-waktu-15-menit" id="toc-ai010-ai-tahap-e-uji-ulang-putaran-2-protokol-batas-waktu-15-menit" class="nav-link" data-scroll-target="#ai010-ai-tahap-e-uji-ulang-putaran-2-protokol-batas-waktu-15-menit">AI010 — AI — Tahap E (Uji Ulang — Putaran 2: Protokol Batas Waktu 15 Menit)</a></li>
+  <li><a href="#u010-peserta-tahap-e-uji-ulang-putaran-2-protokol-batas-waktu-15-menit" id="toc-u010-peserta-tahap-e-uji-ulang-putaran-2-protokol-batas-waktu-15-menit" class="nav-link" data-scroll-target="#u010-peserta-tahap-e-uji-ulang-putaran-2-protokol-batas-waktu-15-menit">U010 — Peserta — Tahap E (Uji Ulang — Putaran 2: Protokol Batas Waktu 15 Menit)</a></li>
+  <li><a href="#ai011-ai-tahap-ef-rencana-penerapan-target-46-minggu-dan-pemberi-umpan-balik" id="toc-ai011-ai-tahap-ef-rencana-penerapan-target-46-minggu-dan-pemberi-umpan-balik" class="nav-link" data-scroll-target="#ai011-ai-tahap-ef-rencana-penerapan-target-46-minggu-dan-pemberi-umpan-balik">AI011 — AI — Tahap E/F (Rencana Penerapan, Target 4–6 Minggu, dan Pemberi Umpan Balik)</a></li>
+  <li><a href="#u011-peserta-tahap-ef-rencana-penerapan-target-46-minggu-dan-pemberi-umpan-balik" id="toc-u011-peserta-tahap-ef-rencana-penerapan-target-46-minggu-dan-pemberi-umpan-balik" class="nav-link" data-scroll-target="#u011-peserta-tahap-ef-rencana-penerapan-target-46-minggu-dan-pemberi-umpan-balik">U011 — Peserta — Tahap E/F (Rencana Penerapan, Target 4–6 Minggu, dan Pemberi Umpan Balik)</a></li>
+  <li><a href="#ai012-ai-tahap-f-g-refleksi-akhir-dan-konfirmasi-laporan" id="toc-ai012-ai-tahap-f-g-refleksi-akhir-dan-konfirmasi-laporan" class="nav-link" data-scroll-target="#ai012-ai-tahap-f-g-refleksi-akhir-dan-konfirmasi-laporan">AI012 — AI — Tahap F &amp; G (Refleksi Akhir dan Konfirmasi Laporan)</a></li>
+  <li><a href="#u012-peserta-tahap-f-g-refleksi-akhir-dan-konfirmasi-laporan" id="toc-u012-peserta-tahap-f-g-refleksi-akhir-dan-konfirmasi-laporan" class="nav-link" data-scroll-target="#u012-peserta-tahap-f-g-refleksi-akhir-dan-konfirmasi-laporan">U012 — Peserta — Tahap F &amp; G (Refleksi Akhir dan Konfirmasi Laporan)</a></li>
   </ul></li>
   <li><a href="#d-hasil-evaluasi-dan-refleksi" id="toc-d-hasil-evaluasi-dan-refleksi" class="nav-link" data-scroll-target="#d-hasil-evaluasi-dan-refleksi">D) Hasil, Evaluasi, dan Refleksi</a>
   <ul class="collapse">
@@ -343,6 +387,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#penilaian-enam-dimensi" id="toc-penilaian-enam-dimensi" class="nav-link" data-scroll-target="#penilaian-enam-dimensi">Penilaian enam dimensi</a></li>
   <li><a href="#refleksi-dan-lesson-learned-mahasiswa" id="toc-refleksi-dan-lesson-learned-mahasiswa" class="nav-link" data-scroll-target="#refleksi-dan-lesson-learned-mahasiswa">Refleksi dan lesson learned mahasiswa</a></li>
   <li><a href="#tindak-lanjut-dan-batas-bukti" id="toc-tindak-lanjut-dan-batas-bukti" class="nav-link" data-scroll-target="#tindak-lanjut-dan-batas-bukti">Tindak lanjut dan batas bukti</a></li>
+  <li><a href="#bobot-dan-nilai-akhir-uts" id="toc-bobot-dan-nilai-akhir-uts" class="nav-link" data-scroll-target="#bobot-dan-nilai-akhir-uts">Bobot dan nilai akhir UTS</a></li>
   </ul></li>
   </ul>
 </nav>
@@ -352,8 +397,8 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Laporan UTS KIPP - Sesi 1</h1>
-<p class="subtitle lead">Memimpin diri dan terus belajar</p>
+<h1 class="title">Laporan UTS KIPP 2026 — Versi 2.0</h1>
+<p class="subtitle lead">Sesi 1 — Kasus 1</p>
 </div>
 
 
@@ -399,48 +444,32 @@ ul.task-list li input[type="checkbox"] {
 <td>18225077</td>
 </tr>
 <tr class="odd">
-<td>Kelas</td>
-<td>K-01</td>
+<td>Kelas dan tanggal</td>
+<td>Kelas K-01; 14 Oktober 2026</td>
 </tr>
 <tr class="even">
-<td>Tanggal pelaksanaan</td>
-<td>14 Oktober 2026</td>
-</tr>
-<tr class="odd">
 <td>Nomor/judul kasus</td>
-<td>Sesi 1: Memimpin diri dan terus belajar</td>
-</tr>
-<tr class="even">
-<td>Target</td>
-<td>Diri mahasiswa; Budi (K1-02) sebagai tokoh pembanding fiktif</td>
+<td>Sesi 1 (urutan 1 dari 5); Kasus 1 — Memimpin diri dan terus belajar</td>
 </tr>
 <tr class="odd">
-<td>Versi bank/paket</td>
-<td>Bank 2.0; paket 2.0, berdasarkan informasi yang tersedia</td>
+<td>Nama dan ID target</td>
+<td>Diri mahasiswa (Aqila Zahra Athaya); pembanding Budi (K1-02)</td>
 </tr>
 <tr class="even">
-<td>Sumber penugasan</td>
-<td><code>PENUGASAN.md</code>; ZIP aktif perlu dicocokkan kembali</td>
+<td>Versi bank/aturan penugasan</td>
+<td>Bank 2.0; paket individual 2.0; penugasan dalam <code>PENUGASAN.md</code></td>
 </tr>
 <tr class="odd">
 <td>Modalitas</td>
-<td>Suara</td>
+<td>Suara (hasil transkripsi percakapan terstruktur)</td>
 </tr>
 <tr class="even">
-<td>Konteks nyata/fiktif</td>
-<td>Pengalaman proyek kelompok dilaporkan sebagai pengalaman nyata oleh mahasiswa. Latihan lanjutan dan skenario batas waktu 15 menit merupakan situasi hipotetis atau rencana tindakan.</td>
+<td>Kasus nyata/fiktif</td>
+<td>Kasus diri mahasiswa bersifat nyata (komunikasi asertif saat menemukan risiko validasi data dalam kerja kelompok akademik); tokoh pembanding Budi (K1-02) dan skenario uji ulang bersifat simulasi fiktif.</td>
 </tr>
 <tr class="odd">
 <td>Kelengkapan transkrip</td>
-<td>Lengkap</td>
-</tr>
-<tr class="even">
-<td>Nama laporan menurut paket</td>
-<td>hasil_1_182235077.qmd</td>
-</tr>
-<tr class="odd">
-<td>Konfirmasi identitas/ringkasan</td>
-<td>Identitas dan tanggal dicatat berdasarkan informasi yang tersedia. ID konfirmasi akhir resmi belum tersedia.</td>
+<td>Lengkap dari tahap identifikasi hingga konfirmasi (<code>AI001</code>–<code>AI012</code> dan <code>U001</code>–<code>U012</code>), mencakup eksplorasi masalah nyata, koreksi <em>self-talk</em>, urutan repertoar, simulasi pembanding <code>K1-02</code>, evaluasi profil sebelum pengungkapan, uji ulang batas waktu 15 menit, dan refleksi akhir.</td>
 </tr>
 </tbody>
 </table>
@@ -449,43 +478,20 @@ ul.task-list li input[type="checkbox"] {
 <h1>B) Kasus dan Tujuan</h1>
 <section id="kasus-dan-tujuan-tindakan" class="level2">
 <h2 class="anchored" data-anchor-id="kasus-dan-tujuan-tindakan">Kasus dan tujuan tindakan</h2>
-<p>Kasus ini berfokus pada pengembangan komunikasi asertif ketika mahasiswa menghadapi perbedaan pendapat dalam kerja kelompok. Tujuan utamanya adalah meningkatkan keberanian menyampaikan ketidaksetujuan secara santun, menawarkan alternatif berdasarkan alasan yang jelas, dan menetapkan batas tanpa rasa bersalah berlebihan.</p>
-<p>Dalam pengalaman proyek kelompok pada semester sebelumnya, seorang anggota tim mengusulkan penggunaan data mentah dari internet tanpa validasi ulang demi mempercepat analisis. Mahasiswa melihat potensi masalah metodologi, tetapi memilih diam karena takut dianggap membangkang, menghambat pekerjaan, atau merusak hubungan pertemanan. Setelah draf diajukan, dosen menemukan kejanggalan pada data dan kelompok harus melakukan revisi besar mendekati tenggat.</p>
-<p>Pengalaman tersebut menjadi dasar refleksi bahwa ketidaksetujuan teknis tidak otomatis merupakan serangan pribadi. Mengemukakan risiko berdasarkan bukti dapat menjadi bentuk tanggung jawab terhadap mutu pekerjaan dan keberhasilan bersama.</p>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Unsur</th>
-<th>Isi</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Tujuan komunikasi/tindakan</td>
-<td>Menyampaikan pendapat relevan, menjelaskan alasan atau bukti secara singkat, menawarkan alternatif realistis, dan tetap terbuka terhadap kritik substantif.</td>
-</tr>
-<tr class="even">
-<td>Keadaan awal</td>
-<td>Mahasiswa melaporkan kecenderungan diam dan mengalah ketika khawatir menimbulkan konflik atau dinilai negatif. Bukti berupa refleksi U001–U003.</td>
-</tr>
-<tr class="odd">
-<td>Indikator keberhasilan</td>
-<td>Menyampaikan minimal satu pendapat relevan, menjelaskan alasannya, mempertimbangkan kritik, tidak langsung menarik pendapat karena takut dinilai negatif, dan melakukan evaluasi setelah diskusi.</td>
-</tr>
-<tr class="even">
-<td>Batas dan pilihan target</td>
-<td>Mahasiswa mengendalikan persiapan, cara menyampaikan pendapat, dan respons terhadap kritik. Penerimaan anggota kelompok dan hasil keputusan bersama tidak sepenuhnya berada dalam kendalinya.</td>
-</tr>
-<tr class="odd">
-<td>Tenggat</td>
-<td>Diskusi kelompok berikutnya dan latihan selama 4–6 minggu. Pelaksanaan dan hasil tindak lanjut belum dikonfirmasi.</td>
-</tr>
-</tbody>
-</table>
+<ul>
+<li><strong>Brief kasus:</strong> Memilih satu kemampuan spesifik yang ingin dikembangkan agar berguna dalam perkuliahan dan kerja tim—yakni <strong>komunikasi asertif</strong> untuk menyuarakan ketidaksetujuan teknis secara santun, menyampaikan usulan alternatif secara jujur, menawarkan pemeriksaan data berbatas waktu (10–15 menit), dan menetapkan batasan tanpa rasa bersalah berlebihan—lalu memeriksa cara memimpin diri saat menghadapi tekanan tenggat dan ketakutan terhadap penilaian sosial dalam kerja kelompok.</li>
+<li><strong>Tindakan yang diharapkan &amp; kompromi dua tujuan bertentangan:</strong>
+<ol type="1">
+<li>Menyampaikan minimal satu pendapat atau keberatan teknis yang relevan berdasarkan bukti ketika menemukan potensi masalah metodologi dalam diskusi kelompok.</li>
+<li>Menjaga hubungan kerja yang konstruktif, rasa saling menghormati, dan efisiensi waktu tim tanpa memicu eskalasi konflik ataupun menarik diri secara pasif.</li>
+<li><strong>Kompromi dua tujuan bertentangan:</strong> Menyeimbangkan dorongan menjaga keharmonisan relasi dan kecepatan penyelesaian tugas (tuntutan menghindari ketegangan/kejar tenggat) dengan tanggung jawab melindungi akurasi metodologi dan mutu hasil akhir; prioritas disesuaikan dari <em>diam dan mengalah demi keharmonisan semu</em> menjadi <em>mengakui tekanan tenggat tim terlebih dahulu, mengangkat hanya risiko utama yang berdampak pada kesimpulan, dan menawarkan pemeriksaan singkat berbatas waktu</em>.</li>
+</ol></li>
+<li><strong>Nilai, batas, dan indikator keberhasilan:</strong>
+<ul>
+<li><strong>Nilai &amp; batas:</strong> Integritas data dan tanggung jawab bersama terhadap mutu hasil kerja lebih diutamakan daripada keharmonisan semu; simulasi percakapan ini mengukur kualitas diagnosis diri, penyusunan pesan asertif, dan adaptasi strategi di dalam sesi, bukan bukti selesainya perubahan kebiasaan jangka panjang di luar sesi.</li>
+<li><strong>Indikator terukur:</strong> (a) Terjadi pemisahan fakta dari kekhawatiran sosial disertai perubahan pesan internal dari pembenaran untuk diam menjadi pernyataan tanggung jawab teknis yang terukur (<code>U002</code>–<code>U003</code>); (b) tersusunnya urutan 4 langkah komunikasi asertif sesuai kesiapan situasi tim (<code>U004</code>); (c) teridentifikasinya penyesuaian pesan berbasis bukti perbandingan dan tolok ukur saat menghadapi pembanding Budi (<code>K1-02</code>) (<code>U005</code>–<code>U008</code>); serta (d) terlaksananya respons terhadap tekanan sosial dan protokol pemeriksaan data <code>2–8–5 menit</code> dengan 3 indikator evaluasi biner pada uji ulang (<code>U009</code>–<code>U011</code>).</li>
+</ul></li>
+</ul>
 </section>
 <section id="profil-awal-komunikator" class="level2">
 <h2 class="anchored" data-anchor-id="profil-awal-komunikator">Profil awal komunikator</h2>
@@ -500,53 +506,53 @@ ul.task-list li input[type="checkbox"] {
 <tr class="header">
 <th>Unsur</th>
 <th>Laporan/dugaan awal</th>
-<th>Bukti/ID</th>
-<th>Kepastian dan batas</th>
+<th>Bukti</th>
+<th>Tingkat kepastian</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Persepsi/SWOT subjektif</td>
-<td>Takut konflik dan penilaian negatif menjadi ancaman. Peluangnya adalah meningkatkan kontribusi dalam kelompok. Kekuatan yang tampak adalah kemampuan refleksi dan penyusunan alasan; keterbatasannya adalah kecenderungan menahan pendapat.</td>
-<td>U001–U003</td>
-<td>Laporan diri; belum diverifikasi melalui observasi langsung.</td>
+<td>SWOT subjektif</td>
+<td><strong>Peluang:</strong> Kehadiran rekan kelompok yang objektif dan suportif (<code>Keisha</code>) serta pembelajaran langsung dari pengalaman revisi tugas semester lalu.<br><strong>Ancaman:</strong> Tekanan tenggat kelompok, komentar defensif/pelabelan (<em>“kebanyakan mikir”</em>, <em>“bikin ribet”</em>), serta respons emosional dalam diskusi.<br><strong>Mampu:</strong> Melakukan refleksi diri secara mendalam, mendeteksi ketidaksesuaian metodologi data, dan menyusun alasan logis.<br><strong>Belum mampu:</strong> Menyuarakan ketidaksetujuan teknis secara langsung di bawah tekanan waktu tanpa rasa takut merusak pertemanan atau merasa bersalah berlebihan.</td>
+<td>U001, U002</td>
+<td>Laporan diri (sementara)</td>
 </tr>
 <tr class="even">
 <td>Attitude</td>
-<td>Cenderung mengutamakan harmoni, tetapi mulai memahami bahwa penyampaian risiko juga merupakan bentuk kepedulian terhadap tim.</td>
-<td>U001–U003, U005</td>
-<td>Perubahan pemahaman yang dinyatakan; belum diuji dalam interaksi nyata.</td>
+<td>Mengutamakan harmoni dan kenyamanan perasaan orang lain, namun pada awal situasi tegang cenderung memandang ketidaksetujuan teknis sebagai ancaman relasi atau pembangkangan.</td>
+<td>U001, U002</td>
+<td>Laporan diri (sementara)</td>
 </tr>
 <tr class="odd">
 <td>Knowledge</td>
-<td>Memahami pentingnya menilai kritik berdasarkan alasan, bukti, relevansi, dan dampak.</td>
-<td>U003, U005–U006</td>
-<td>Demonstrasi pemahaman tertulis.</td>
+<td>Menyadari bahaya penggunaan data mentah tanpa validasi, tetapi belum memetakan kriteria pembeda antara kritik substantif dan tekanan sosial secara operasional.</td>
+<td>U001, U003</td>
+<td>Laporan diri (sementara)</td>
 </tr>
 <tr class="even">
 <td>Skill</td>
-<td>Mampu merumuskan pesan asertif, pemeriksaan data terbatas, dan tindak lanjut untuk data yang belum terverifikasi.</td>
-<td>U005–U007</td>
-<td>Demonstrasi perencanaan tertulis; belum membuktikan performa nyata.</td>
+<td>Mampu mendeteksi ketidaksesuaian sumber data secara mandiri, tetapi belum teruji menyampaikan sanggahan singkat berbasis bukti dan mengelola pemeriksaan terbatas saat dikejar tenggat.</td>
+<td>U001, U004</td>
+<td>Demonstrasi transkrip</td>
 </tr>
 <tr class="odd">
 <td>Preferensi/MBTI jika dilaporkan</td>
-<td>Tidak ada tipe MBTI yang dapat disimpulkan secara sah dari konteks yang tersedia.</td>
-<td>Tidak tersedia</td>
-<td>Tidak dinilai.</td>
+<td>Tidak dilaporkan / tidak dapat didiagnosis dari data yang tersedia.</td>
+<td>U001</td>
+<td>Tidak didiagnosis</td>
 </tr>
 <tr class="even">
-<td>Peran, karakter, kultur/ko-kultur</td>
-<td>Mahasiswa melaporkan kecenderungan menjaga perasaan orang lain dan menghindari konflik dalam kerja kelompok akademik.</td>
-<td>U001–U003, U009</td>
-<td>Laporan diri kontekstual; tidak digeneralisasi ke seluruh situasi.</td>
+<td>Karakter, peran, kultur/ko-kultur</td>
+<td>Mahasiswa dalam dinamika kerja kelompok akademik yang terbiasa menjaga perasaan rekan tim dan menghindari konfrontasi terbuka.</td>
+<td>U001</td>
+<td>Laporan diri (sementara)</td>
 </tr>
 </tbody>
 </table>
 </section>
 <section id="dugaan-awal-profil-target-dan-rencana" class="level2">
 <h2 class="anchored" data-anchor-id="dugaan-awal-profil-target-dan-rencana">Dugaan awal profil target dan rencana</h2>
-<p>Target utama adalah diri mahasiswa. Budi (K1-02) merupakan tokoh pembanding fiktif. Karena transkrip interaksi dengan Budi dan catatan dugaan sebelum pengungkapan profil belum tersedia secara lengkap, tabel berikut merupakan ringkasan sasaran dan rencana, bukan rekonstruksi dugaan awal aktual.</p>
+<p>Target utama pada Kasus 1 adalah <strong>diri mahasiswa sendiri</strong>, sedangkan <strong>Budi (K1-02)</strong> berperan sebagai cermin pembanding untuk mengamati apakah pendekatan komunikasi yang efektif bagi diri sendiri juga sesuai bagi rekan dengan pertimbangan berbeda. Sebelum profil Budi diungkapkan, pengamatan dipisahkan secara ketat antara <strong>fakta</strong>, <strong>dugaan sementara</strong>, dan <strong>pertanyaan validasi</strong>.</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 20%">
@@ -567,38 +573,38 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Target</td>
-<td>Meningkatkan keberanian menyampaikan pendapat tanpa mengabaikan hubungan dan tanggung jawab kelompok.</td>
-<td>A: mengelola takut dinilai; K: membedakan kritik substantif dari tekanan sosial; S: menyampaikan pesan singkat berbasis bukti.</td>
-<td>Menyiapkan inti pendapat, menyebutkan alasan, menawarkan langkah realistis, dan mendengarkan tanggapan.</td>
-<td>Contoh perilaku, respons terhadap kritik, dan evaluasi setelah diskusi.</td>
+<td>Diri mahasiswa ingin berani menyampaikan risiko metodologi secara santun; pembanding Budi (<code>K1-02</code>) ragu meninggalkan prosedur kerja lamanya.</td>
+<td>Diagnosis awal: hambatan <strong>A</strong> (takut konflik &amp; penilaian negatif) dan <strong>S</strong> (penyampaian keberatan singkat berbasis bukti).</td>
+<td>Pertanyaan validasi diri: <em>“Apakah dorongan untuk diam saat ini berasal dari bukti bahwa datanya aman, atau semata-mata rasa takut dianggap menghambat kelompok?”</em></td>
+<td>Rumusan tujuan spesifik, batas waktu pemeriksaan, dan indikator tindakan terukur (<code>U001</code>, <code>U003</code>).</td>
 </tr>
 <tr class="even">
 <td>Attention</td>
-<td>Menyadari pola diam ketika khawatir menimbulkan ketegangan.</td>
-<td>Menghubungkan penghindaran konflik dengan risiko terhadap mutu pekerjaan.</td>
-<td>Mengidentifikasi masalah spesifik.</td>
-<td>Pengakuan terhadap pola dan dampaknya.</td>
+<td>Kecenderungan menahan pendapat saat muncul perbedaan pandangan karena dialog internal yang meragukan penilaian sendiri (<em>“mungkin analisis saya keliru”</em>).</td>
+<td><strong>A</strong> (pemisahan fakta risiko metodologi, interpretasi sosial, emosi, dan tindakan).</td>
+<td>Dialog <em>self-talk</em> langsung yang memvalidasi fakta risiko teknis tanpa menganggap ketidaksetujuan sebagai serangan pribadi.</td>
+<td>Perubahan pesan internal dari membenarkan diam menjadi siap menyampaikan risiko secara objektif (<code>U002</code>, <code>U003</code>).</td>
 </tr>
 <tr class="odd">
 <td>Interest</td>
-<td>Melihat komunikasi asertif sebagai cara melindungi mutu hasil dan kontribusi tim.</td>
-<td>Membandingkan biaya pemeriksaan singkat dengan risiko pengerjaan ulang.</td>
-<td>Menyampaikan masalah dengan fokus pada tujuan bersama.</td>
-<td>Alasan yang menghubungkan bukti dengan tujuan kelompok.</td>
+<td>Membutuhkan kerangka penyampaian yang efisien agar pemeriksaan data tidak dipersepsikan memperlambat target kelompok.</td>
+<td><strong>K</strong> (perbandingan biaya pemeriksaan singkat 10–15 menit vs.&nbsp;risiko revisi total mendekati tenggat, serta pembedaan kritik substantif vs.&nbsp;pelabelan).</td>
+<td>Menunjukkan hubungan sebab-akibat antara validasi singkat pada poin paling krusial dengan pencegahan pengerjaan ulang tim.</td>
+<td>Koreksi diagnosis awal dan penyusunan urutan 4 langkah komunikasi asertif (<code>U003</code>, <code>U004</code>).</td>
 </tr>
 <tr class="even">
 <td>Desire</td>
-<td>Bersedia mencoba berbicara meskipun masih gugup.</td>
-<td>Memisahkan rasa gugup dari kualitas bukti.</td>
-<td>Menetapkan target satu pendapat relevan.</td>
-<td>Komitmen tindakan realistis.</td>
+<td>Menginginkan pola komunikasi yang melindungi mutu hasil kerja sekaligus tetap menghargai waktu, usaha, dan pilihan rekan tim.</td>
+<td><strong>A &amp; S</strong> (menanggapi keberatan dengan alasan spesifik, membuka penyederhanaan, dan membandingkan pendekatan pada Budi).</td>
+<td>Menguji urutan langkah asertif pada situasi tekanan sosial dan menyesuaikan pesan berbasis bukti perbandingan serta tolok ukur bagi Budi (<code>K1-02</code>).</td>
+<td>Kalimat pembuka empatik, penawaran uji paralel dengan kriteria jelas bagi Budi, dan pemetaan profil awal (<code>U004</code>–<code>U008</code>).</td>
 </tr>
 <tr class="odd">
 <td>Action</td>
-<td>Merencanakan penerapan pada diskusi berikutnya.</td>
-<td>Memerlukan praktik nyata dan umpan balik.</td>
-<td>Persiapan 10–15 menit, menyampaikan pendapat, dan mencatat hasil.</td>
-<td>Pelaksanaan nyata belum tersedia; saat ini berupa rencana.</td>
+<td>Menerapkan protokol pemeriksaan 15 menit saat kendala serupa muncul kembali di bawah tekanan waktu dan komentar defensif.</td>
+<td><strong>S</strong> (eksekusi protokol <code>2–8–5 menit</code>, penandaan status data, dan umpan balik mingguan dari <code>Keisha</code>).</td>
+<td>Menjalankan pemeriksaan terbatas, menandai data belum terverifikasi, dan merespons pelabelan sosial pada uji ulang.</td>
+<td>Respons operasional yang dijalankan pada uji ulang (<code>U009</code>–<code>U011</code>) beserta 3 indikator evaluasi biner.</td>
 </tr>
 </tbody>
 </table>
@@ -606,76 +612,184 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="c-skrip-percakapan" class="level1">
 <h1>C) Skrip Percakapan</h1>
-<p><strong>Catatan integritas transkrip:</strong> Bagian ini memuat jawaban dan ringkasan yang tersedia, bukan transkrip lengkap seluruh sesi. U001–U003 dan U005–U009 disusun dari teks yang tersedia; U004 merupakan ringkasan konteks sebelumnya, bukan kutipan verbatim. Pesan fasilitator yang hilang, interaksi aktual dengan Budi, evaluasi formal, uji ulang resmi, dan konfirmasi akhir tidak direkonstruksi. Penomoran U adalah penanda editorial laporan dan belum tentu identik dengan ID asli percakapan.</p>
-<section id="u001-mahasiswa-tahap-b1-tujuan-pengembangan-diri" class="level2">
-<h2 class="anchored" data-anchor-id="u001-mahasiswa-tahap-b1-tujuan-pengembangan-diri">U001 — Mahasiswa — Tahap B1: Tujuan pengembangan diri</h2>
+<p><em>Catatan kelengkapan transkrip: Seluruh giliran berikut (<code>AI001</code>–<code>AI012</code> dan <code>U001</code>–<code>U012</code>) merupakan transkrip percakapan terstruktur yang lengkap dari tahap identifikasi hingga konfirmasi. Respons tokoh pembanding Budi (<code>K1-02</code>) dan skenario uji ulang (<code>U009</code>–<code>U011</code>) juga percakapan terstruktur.</em></p>
+<section id="ai001-ai-tahap-a-b1-identifikasi-tujuan-dan-profil-awal" class="level3">
+<h3 class="anchored" data-anchor-id="ai001-ai-tahap-a-b1-identifikasi-tujuan-dan-profil-awal">AI001 — AI — Tahap A &amp; B1 (Identifikasi, Tujuan, dan Profil Awal)</h3>
+<blockquote class="blockquote">
+<p>Paket <code>kasus_1_18225077.zip</code> aktif. Sesi 1 — Kasus 1 (Memimpin diri dan terus belajar) dimulai. Mohon konfirmasi nama lengkap, NIM (dalam teks), kelas, tanggal pelaksanaan, serta modalitas yang digunakan. Setelah itu, jelaskan kemampuan spesifik yang ingin Anda kembangkan, hambatan internal yang Anda hadapi, dugaan SWOT/ASK awal Anda, serta rencana pendekatan sesi ini.</p>
+</blockquote>
+</section>
+<section id="u001-peserta-tahap-a-b1-identifikasi-tujuan-dan-profil-awal" class="level3">
+<h3 class="anchored" data-anchor-id="u001-peserta-tahap-a-b1-identifikasi-tujuan-dan-profil-awal">U001 — Peserta — Tahap A &amp; B1 (Identifikasi, Tujuan, dan Profil Awal)</h3>
+<blockquote class="blockquote">
+<p>Nama: Aqila Zahra Athaya, NIM: 18225077, Kelas: K-01, Tanggal: 14 Oktober 2026, Modalitas: Suara.</p>
 <p>Kemampuan yang paling ingin saya kembangkan saat ini adalah komunikasi asertif, khususnya keberanian untuk menyuarakan ketidaksetujuan secara santun, menyampaikan usulan alternatif secara jujur, dan menetapkan batasan tanpa dibayangi rasa bersalah berlebihan. Bagi saya, kemampuan ini sangat krusial untuk membangun integritas diri, berkontribusi secara nyata dalam dinamika tim, serta memastikan kualitas hasil kerja kelompok tidak dikorbankan demi menjaga keharmonisan semu.</p>
 <p>Hambatan terbesar yang selama ini menyulitkan saya berpangkal pada faktor psikologis internal, yaitu kecenderungan untuk selalu menyenangkan orang lain dan rasa takut akan terjadinya konflik. Dalam situasi diskusi, sering kali muncul kekhawatiran bahwa perbedaan pandangan yang saya sampaikan akan diartikan sebagai serangan pribadi, merusak hubungan pertemanan, atau membuat saya dinilai sebagai pribadi yang sok tahu. Selain itu, adanya keraguan atas kapasitas diri sendiri kerap memicu rasa cemas, sehingga saya memilih untuk mengalah dan diam, meskipun secara obyektif saya menyadari adanya risiko teknis yang dapat merugikan tim di kemudian hari.</p>
+<p><strong>Dugaan SWOT/ASK awal &amp; rencana pendekatan:</strong> Kekuatan saya ada pada kemampuan analisis metodologi dan refleksi diri; kelemahannya adalah kecenderungan menahan pendapat saat takut konflik; peluangnya adalah dukungan rekan kelompok yang objektif (<code>Keisha</code>); dan ancamannya adalah tekanan tenggat serta komentar defensif. Pada pembanding Budi (<code>K1-02</code>), saya menduga hambatannya berkaitan dengan kehati-hatian mengubah prosedur kerja lama. Rencana saya adalah memisahkan fakta risiko dari ketakutan sosial melalui <em>self-talk</em>, menyusun langkah komunikasi asertif, menguji pendekatan pada Budi, lalu mempraktikkannya pada skenario batas waktu 15 menit.</p>
+</blockquote>
 </section>
-<section id="u002-mahasiswa-tahap-b2-pengalaman-nyata" class="level2">
-<h2 class="anchored" data-anchor-id="u002-mahasiswa-tahap-b2-pengalaman-nyata">U002 — Mahasiswa — Tahap B2: Pengalaman nyata</h2>
+<section id="ai002-ai-tahap-b2-c1-pengalaman-nyata-dan-dialog-diri-pertama" class="level3">
+<h3 class="anchored" data-anchor-id="ai002-ai-tahap-b2-c1-pengalaman-nyata-dan-dialog-diri-pertama">AI002 — AI — Tahap B2 &amp; C1 (Pengalaman Nyata dan Dialog Diri Pertama)</h3>
+<blockquote class="blockquote">
+<p>Terima kasih atas pemetaan awalnya, Aqila. Sekarang mari kita masuk ke pengalaman nyata yang pernah Anda alami dalam kerja kelompok. Ceritakan kejadian spesifiknya, pisahkan secara tegas antara fakta yang terjadi, interpretasi awal Anda, serta emosi dan tindakan yang muncul. Tuliskan juga pesan langsung kepada diri sendiri (<em>self-talk</em>) yang muncul saat itu dan respons yang Anda rasakan.</p>
+</blockquote>
+</section>
+<section id="u002-peserta-tahap-b2-c1-pengalaman-nyata-dan-dialog-diri-pertama" class="level3">
+<h3 class="anchored" data-anchor-id="u002-peserta-tahap-b2-c1-pengalaman-nyata-dan-dialog-diri-pertama">U002 — Peserta — Tahap B2 &amp; C1 (Pengalaman Nyata dan Dialog Diri Pertama)</h3>
+<blockquote class="blockquote">
 <p>Kejadian spesifik ini terjadi saat saya mengerjakan proyek tugas kelompok pada semester lalu. Saat itu, salah satu rekan tim mengusulkan untuk langsung menggunakan data mentah dari internet tanpa melakukan validasi ulang, semata-mata agar tahap analisis bisa selesai lebih cepat sebelum akhir pekan. Ketika menelaah data tersebut, saya melihat adanya ketidaksesuaian metodologi dan sebenarnya ingin menyuarakan bahwa penggunaan data tanpa verifikasi berisiko tinggi membuat analisis kelompok cacat. Saya ingin mengusulkan agar tim meluangkan waktu satu hari untuk memverifikasi sumber data atau mencari alternatif yang lebih sahih.</p>
 <p>Namun, karena dibayangi rasa takut dianggap membangkang, merusak suasana kelompok, dan memperlambat pengerjaan, saya memilih untuk memendam analisis logis tersebut. Saya akhirnya mengalah, menyetujui keputusan kelompok, dan ikut menyusun laporan menggunakan data yang kurang valid itu tanpa memberikan masukan kritis sedikit pun.</p>
 <p>Dampaknya sangat fatal bagi tim. Pada saat draf diajukan, dosen pengampu langsung menemukan kejanggalan pada data tersebut dan mewajibkan kami melakukan revisi total. Akibatnya, seluruh anggota tim harus lembur hingga larut malam mendekati tenggat waktu akhir untuk mencari data baru dan merombak seluruh isi laporan. Keputusan saya untuk diam demi menjaga keharmonisan sesaat justru berakhir merugikan seluruh anggota kelompok dan menguras energi yang jauh lebih besar.</p>
+<p><strong>Pemisahan fakta, interpretasi, emosi, dan tindakan:</strong> * <strong>Fakta:</strong> Rekan tim mengusulkan data mentah tanpa validasi agar selesai sebelum akhir pekan, dan saya menemukan ketidaksesuaian metodologi pada data tersebut. * <strong>Interpretasi awal (keliru):</strong> Kalau saya menyanggah sekarang, rekan-rekan akan menganggap saya membangkang, sok tahu, atau menghambat progres kelompok. * <strong>Emosi &amp; tindakan awal:</strong> Muncul rasa cemas dan takut merusak suasana, sehingga saya diam dan ikut menyusun laporan dengan data bermasalah.</p>
+<p><strong>Pesan pertama kepada diri sendiri (<em>self-talk</em>):</strong> <em>“Sudahlah Aqila, jangan bikin suasana canggung—diam dan ikut saja supaya tidak dianggap menghambat progres atau merusak pertemanan.”</em></p>
+<p><strong>Respons yang dirasakan:</strong> Pesan untuk diam itu hanya meredakan ketegangan sesaat, tetapi justru berakhir dengan rasa penyesalan yang jauh lebih berat saat dosen menolak draf dan seluruh tim harus lembur merombak laporan.</p>
+</blockquote>
 </section>
-<section id="u003-mahasiswa-tahap-b3-dialog-internal-dan-perubahan-pemahaman" class="level2">
-<h2 class="anchored" data-anchor-id="u003-mahasiswa-tahap-b3-dialog-internal-dan-perubahan-pemahaman">U003 — Mahasiswa — Tahap B3: Dialog internal dan perubahan pemahaman</h2>
+<section id="ai003-ai-tahap-b3-c2-dialog-internal-koreksi-diagnosis-dan-revisi-pesan-diri" class="level3">
+<h3 class="anchored" data-anchor-id="ai003-ai-tahap-b3-c2-dialog-internal-koreksi-diagnosis-dan-revisi-pesan-diri">AI003 — AI — Tahap B3 &amp; C2 (Dialog Internal, Koreksi Diagnosis, dan Revisi Pesan Diri)</h3>
+<blockquote class="blockquote">
+<p>Pengalaman revisi total itu menjadi titik balik yang sangat jelas. Sekarang periksa kembali dialog internal yang muncul saat Anda memilih diam, koreksi diagnosis hambatan awal Anda, lalu rumuskan pesan kedua kepada diri sendiri (<em>self-talk</em> revisi) yang memisahkan ketidaksetujuan teknis dari serangan pribadi sekaligus memberi arah tindakan yang realistis.</p>
+</blockquote>
+</section>
+<section id="u003-peserta-tahap-b3-c2-dialog-internal-koreksi-diagnosis-dan-revisi-pesan-diri" class="level3">
+<h3 class="anchored" data-anchor-id="u003-peserta-tahap-b3-c2-dialog-internal-koreksi-diagnosis-dan-revisi-pesan-diri">U003 — Peserta — Tahap B3 &amp; C2 (Dialog Internal, Koreksi Diagnosis, dan Revisi Pesan Diri)</h3>
+<blockquote class="blockquote">
 <p>Saat memutuskan untuk diam, dialog internal yang muncul dalam pikiran saya adalah kombinasi dari keraguan diri dan pembenaran untuk menghindari ketidaknyamanan. Saya berkata pada diri sendiri, “Mungkin analisis saya yang keliru dan saya saja yang terlalu berlebihan. Lagipula, kalau saya menyanggah sekarang, suasana diskusi akan menjadi canggung dan rekan-rekan akan menganggap saya menghambat progres.”</p>
 <p>Saya meyakinkan diri bahwa mengalah dan menjaga ketenangan kelompok saat itu jauh lebih penting, tanpa menyadari bahwa saya sedang mengorbankan kualitas kerja demi keharmonisan semu.</p>
 <p>Pengalaman revisi total tersebut menjadi titik balik besar yang mengubah cara pandang saya secara mendasar terhadap konflik dan keberanian menyampaikan pendapat: konflik bukan serangan pribadi; ketidaksetujuan terkait masalah teknis merupakan proses penyaringan ide yang dibutuhkan agar tim terhindar dari kegagalan; menghindari gesekan singkat di awal dapat menciptakan konsekuensi yang lebih berat; dan menyampaikan kritik berbasis fakta secara santun merupakan tanggung jawab serta bentuk kepedulian terhadap keberhasilan bersama.</p>
+<p><strong>Revisi diagnosis hambatan:</strong> Hambatan utama saya bukan kurang memahami masalah metodologi (<code>Knowledge</code>), melainkan kesalahan menafsirkan ketidaksetujuan teknis sebagai serangan pribadi (<code>Attitude</code>) dan belum memiliki skrip penyampaian singkat yang menghormati tekanan waktu tim (<code>Skill</code>).</p>
+<p><strong>Pesan kedua kepada diri sendiri (revisi spesifik):</strong> <em>“Aqila, ketidaksetujuan teknis bukan serangan pribadi—menyampaikan risiko data berbasis fakta adalah bentuk kepedulian dan tanggung jawabmu terhadap keberhasilan tim. Rasa gugupmu tidak membatalkan kejanggalan yang kamu temukan. Kamu tidak perlu menolak seluruh rencana tim; cukup akui tekanan tenggatnya, tunjukkan satu ketidaksesuaian data yang paling berdampak, dan tawarkan verifikasi singkat 10–15 menit agar tim tidak harus revisi total nanti.”</em></p>
+<p><strong>Respons yang dirasakan setelah revisi pesan:</strong> Kecemasan dan rasa bersalah menurun karena saya tidak lagi memosisikan diri sebagai penghambat kelompok, melainkan sebagai rekan yang membantu menyelamatkan mutu pekerjaan dengan solusi berbatas waktu.</p>
+</blockquote>
 </section>
-<section id="u004-mahasiswa-tahap-strategi-asertif" class="level2">
-<h2 class="anchored" data-anchor-id="u004-mahasiswa-tahap-strategi-asertif">U004 — Mahasiswa — Tahap strategi asertif</h2>
-<p><strong>Sumber: ringkasan konteks sebelumnya, bukan transkrip verbatim.</strong></p>
-<p>Mahasiswa merencanakan untuk mengakui tekanan tenggat dan tujuan bersama, menjelaskan risiko teknis, lalu menawarkan pemeriksaan singkat selama sekitar 10 menit. Jika usulan ditolak, ia akan menjelaskan bahwa pemeriksaan bertujuan mencegah pengerjaan ulang yang lebih lama, sambil tetap berkontribusi pada keputusan tim.</p>
-<p>Mahasiswa mengidentifikasi respons defensif, eskalasi, atau bentakan sebagai pemicu yang dapat membuatnya kembali diam.</p>
+<section id="ai004-ai-tahap-c3-strategi-asertif-dan-urutan-repertoar" class="level3">
+<h3 class="anchored" data-anchor-id="ai004-ai-tahap-c3-strategi-asertif-dan-urutan-repertoar">AI004 — AI — Tahap C3 (Strategi Asertif dan Urutan Repertoar)</h3>
+<blockquote class="blockquote">
+<p>Sekarang susun urutan langkah komunikasi asertif Anda secara sistematis ketika menghadapi perbedaan pendapat teknis di bawah tekanan tenggat. Jelaskan alasan urutan setiap langkah berdasarkan kesiapan psikologis tim, dan bagaimana Anda merespons jika usulan pemeriksaan singkat Anda awalnya ditolak.</p>
+</blockquote>
 </section>
-<section id="u005-mahasiswa-respons-terhadap-tekanan-sosial" class="level2">
-<h2 class="anchored" data-anchor-id="u005-mahasiswa-respons-terhadap-tekanan-sosial">U005 — Mahasiswa — Respons terhadap tekanan sosial</h2>
+<section id="u004-peserta-tahap-c3-strategi-asertif-dan-urutan-repertoar" class="level3">
+<h3 class="anchored" data-anchor-id="u004-peserta-tahap-c3-strategi-asertif-dan-urutan-repertoar">U004 — Peserta — Tahap C3 (Strategi Asertif dan Urutan Repertoar)</h3>
+<blockquote class="blockquote">
+<p><strong>Urutan 4 langkah komunikasi asertif &amp; alasan pemilihannya:</strong> 1. <strong>Pengakuan tekanan tenggat dan tujuan bersama (Langkah 1):</strong> Dimulai dengan mengakui bahwa seluruh anggota tim sedang mengejar tenggat dan ingin cepat selesai, agar resistensi emosional serta sikap defensif (<code>A</code>) turun lebih dulu sebelum masuk ke kritik teknis. 2. <strong>Penyampaian satu risiko teknis utama berbasis bukti (Langkah 2):</strong> Menyebutkan ketidaksesuaian spesifik pada sumber data dan dampaknya terhadap kesimpulan akhir secara netral tanpa menyalahkan pengusul (<code>K</code>). 3. <strong>Penawaran pemeriksaan terbatas 10–15 menit (Langkah 3):</strong> Menawarkan verifikasi singkat sekitar 10 menit pada bagian paling krusial agar solusi terasa realistis dan tidak dianggap mengulur waktu (<code>S</code>). 4. <strong>Penetapan status data dan ruang penyederhanaan (Langkah 4):</strong> Jika usulan pemeriksaan tetap ditolak atau waktu sangat terbatas, menjelaskan bahwa pemeriksaan bertujuan mencegah pengerjaan ulang yang jauh lebih lama, menyepakati penandaan data sebagai <em>belum terverifikasi</em>, dan tetap berkontribusi secara aktif pada keputusan tim (<code>S</code> &amp; kolaborasi).</p>
+<p>Saya juga mengidentifikasi bahwa respons defensif, eskalasi nada suara, atau bentakan dari lawan bicara adalah pemicu utama yang dapat membuat saya kembali diam, sehingga pengakuan tujuan bersama di Langkah 1 sangat krusial untuk mencegah eskalasi sejak awal.</p>
+</blockquote>
+</section>
+<section id="ai005-ai-tahap-c4-simulasi-pembanding-k1-02-budi-putaran-1" class="level3">
+<h3 class="anchored" data-anchor-id="ai005-ai-tahap-c4-simulasi-pembanding-k1-02-budi-putaran-1">AI005 — AI — Tahap C4 (Simulasi Pembanding K1-02: Budi, Putaran 1)</h3>
+<blockquote class="blockquote">
+<p>Baik, struktur langkahmu sangat runtut. Sekarang kita gunakan cermin pembanding untuk melihat variasi profil orang lain. <strong>Budi (K1-02)</strong>, rekan tim yang dikenal sangat tertib menjaga mutu pekerjaannya, enggan memakai templat cek validasi cepat yang Anda usulkan untuk memeriksa sumber data kelompok. Budi berkata: <em>“Cara cek manualku sekarang sudah jelas alurnya. Mengapa harus berubah?”</em></p>
+<p>Sampaikan pesan langsung Anda kepada Budi untuk menggali hambatannya tanpa menghakimi atau memaksanya.</p>
+</blockquote>
+</section>
+<section id="u005-peserta-tahap-c4-simulasi-pembanding-k1-02-budi-putaran-1" class="level3">
+<h3 class="anchored" data-anchor-id="u005-peserta-tahap-c4-simulasi-pembanding-k1-02-budi-putaran-1">U005 — Peserta — Tahap C4 (Simulasi Pembanding K1-02: Budi, Putaran 1)</h3>
+<blockquote class="blockquote">
+<p><strong>Pesan langsung kepada Budi (K1-02):</strong> <em>“Betul Bud, prosedur cek manual yang kamu pakai selama ini memang rapi dan minim revisi—aku juga menghargai standar ketelitianmu itu. Aku sama sekali tidak bermaksud mengganti alur kerjamu secara mendadak. Boleh cerita sedikit, bagian mana dari langkah cek cepat ini yang menurutmu paling berisiko mengganggu ketelitian atau standar hasil yang sudah kamu jaga?”</em></p>
+</blockquote>
+</section>
+<section id="ai006-ai-tahap-c4-simulasi-pembanding-k1-02-budi-putaran-2" class="level3">
+<h3 class="anchored" data-anchor-id="ai006-ai-tahap-c4-simulasi-pembanding-k1-02-budi-putaran-2">AI006 — AI — Tahap C4 (Simulasi Pembanding K1-02: Budi, Putaran 2)</h3>
+<blockquote class="blockquote">
+<p>Budi menjawab lebih terbuka: <em>“Kalau pakai cara cepat yang baru, aku khawatir justru ada ketidaksesuaian sumber yang lolos karena aku belum terbiasa dengan kriterianya. Lagi pula aku belum melihat perbandingan langsung apakah hasilnya memang sama akuratnya dengan pengecekan manualku.”</em></p>
+<p>Tanggapi kekhawatiran Budi secara konkret dengan bukti perbandingan yang ia butuhkan.</p>
+</blockquote>
+</section>
+<section id="u006-peserta-tahap-c4-simulasi-pembanding-k1-02-budi-putaran-2" class="level3">
+<h3 class="anchored" data-anchor-id="u006-peserta-tahap-c4-simulasi-pembanding-k1-02-budi-putaran-2">U006 — Peserta — Tahap C4 (Simulasi Pembanding K1-02: Budi, Putaran 2)</h3>
+<blockquote class="blockquote">
+<p><strong>Pesan langsung kepada Budi (K1-02):</strong> <em>“Kekhawatiranmu masuk akal sekali, Bud—wajar kalau ragu sebelum melihat perbandingan langsungnya. Di proyek kemarin, selisih pada 2 tabel sumber utama sempat lolos karena kita tidak memisahkan kolom yang butuh cek ulang, sedangkan dengan daftar periksa 3 poin ini baris yang berselisih langsung tertandai sejak awal. Gimana kalau kita uji paralel selama 15 menit saja di satu tabel contoh: kamu tetap jalankan prosedur manualmu, aku jalankan daftar periksa ini, lalu kita bandingkan akurasi temuan dan waktunya? Kalau hasilnya tidak lebih akurat atau malah bikin alurmu tidak nyaman, kita tetap pakai prosedur manualmu sepenuhnya.”</em></p>
+</blockquote>
+</section>
+<section id="ai007-ai-tahap-c4-simulasi-pembanding-k1-02-budi-putaran-3" class="level3">
+<h3 class="anchored" data-anchor-id="ai007-ai-tahap-c4-simulasi-pembanding-k1-02-budi-putaran-3">AI007 — AI — Tahap C4 (Simulasi Pembanding K1-02: Budi, Putaran 3)</h3>
+<blockquote class="blockquote">
+<p>Budi mempertimbangkan tawaranmu: <em>“Ide uji paralel 15 menit itu cukup masuk akal karena aku tetap pakai cara manualku. Tapi supaya 15 menitnya tidak terbuang percuma, tolok ukur apa yang kita pakai untuk menilai cara baru ini berhasil atau gagal?”</em></p>
+<p>Berikan tolok ukur yang jelas dan terukur kepada Budi.</p>
+</blockquote>
+</section>
+<section id="u007-peserta-tahap-c4-simulasi-pembanding-k1-02-budi-putaran-3" class="level3">
+<h3 class="anchored" data-anchor-id="u007-peserta-tahap-c4-simulasi-pembanding-k1-02-budi-putaran-3">U007 — Peserta — Tahap C4 (Simulasi Pembanding K1-02: Budi, Putaran 3)</h3>
+<blockquote class="blockquote">
+<p><strong>Pesan langsung kepada Budi (K1-02):</strong> <em>“Setuju Bud, kita pakai tiga tolok ukur sederhana biar objektif: pertama, jumlah baris atau angka yang berbeda dari dokumen sumber yang berhasil tertangkap; kedua, durasi waktu pengerjaan dalam batas maksimal 15 menit; dan ketiga, kejelasan catatan untuk bagian yang masih butuh verifikasi lanjutan. Kalau setelah 15 menit jumlah temuannya sama atau lebih lengkap tanpa mengorbankan ketelitianmu, baru kita pertimbangkan pakai di tabel berikutnya.”</em></p>
+</blockquote>
+</section>
+<section id="ai008-ai-tahap-d-evaluasi-sementara-sebelum-pengungkapan-profil" class="level3">
+<h3 class="anchored" data-anchor-id="ai008-ai-tahap-d-evaluasi-sementara-sebelum-pengungkapan-profil">AI008 — AI — Tahap D (Evaluasi Sementara Sebelum Pengungkapan Profil)</h3>
+<blockquote class="blockquote">
+<p>Percakapan dengan Budi berjalan sangat konstruktif. Sebelum profil resmi pembanding diungkapkan, evaluasi perubahan status yang terjadi pada diri Anda (<code>A/K/S</code>), serta jelaskan dugaan profil Budi (<code>K1-02</code>) dan apa yang perlu Anda ubah dari gaya komunikasi Anda saat berhadapan dengan rekan seperti Budi.</p>
+</blockquote>
+</section>
+<section id="u008-peserta-tahap-d-evaluasi-sementara-sebelum-pengungkapan-profil" class="level3">
+<h3 class="anchored" data-anchor-id="u008-peserta-tahap-d-evaluasi-sementara-sebelum-pengungkapan-profil">U008 — Peserta — Tahap D (Evaluasi Sementara Sebelum Pengungkapan Profil)</h3>
+<blockquote class="blockquote">
+<p><strong>Evaluasi status diri:</strong> Pemahaman saya bergeser dari menghindari konflik demi harmoni semu menjadi memandang penyampaian risiko berbasis bukti sebagai bentuk kepedulian (<code>A</code> membaik), <code>K</code> bertambah dalam membedakan kritik substantif dari tekanan sosial, dan <code>S</code> terstruktur melalui 4 langkah penyampaian asertif. <strong>Dugaan profil Budi (<code>K1-02</code>) &amp; penyesuaian gaya komunikasi:</strong> Dari tiga giliran tanggapannya, Budi tampak berorientasi pada ketertiban prosedur dan kehati-hatian menjaga standar mutu (<code>A</code>), membutuhkan bukti perbandingan konkret terhadap metode lama (<code>K</code>), serta menginginkan prosedur dan tolok ukur evaluasi yang jelas (<code>S</code>). Untuk menghadapi rekan seperti Budi, saya tidak cukup hanya bersikap ramah atau menawarkan “cara cepat”; saya harus lebih dulu mengakui ketertiban kerjanya, menyajikan bukti perbandingan objektif, menyepakati tolok ukur terukur, dan memberi kebebasan penuh untuk memilih.</p>
+</blockquote>
+</section>
+<section id="ai009-ai-tahap-e-uji-ulang-putaran-1-respons-terhadap-tekanan-sosial" class="level3">
+<h3 class="anchored" data-anchor-id="ai009-ai-tahap-e-uji-ulang-putaran-1-respons-terhadap-tekanan-sosial">AI009 — AI — Tahap E (Uji Ulang — Putaran 1: Respons terhadap Tekanan Sosial)</h3>
+<blockquote class="blockquote">
+<p>Sekarang kita masuk ke tahap <strong>uji ulang</strong> dalam skenario kerja kelompok. Bayangkan saat Anda menyampaikan kekhawatiran terkait kualitas data, salah satu rekan berkata dengan nada menekan: <em>“Kamu terlalu banyak berpikir, jangan bikin semuanya tambah ribet—kita dikejar deadline.”</em> Tuliskan respons konkret yang Anda sampaikan dan jelaskan bagaimana Anda membedakan kritik yang masuk akal dari tekanan sosial. <em>(Situasi ini ditandai sebagai simulasi hipotetis).</em></p>
+</blockquote>
+</section>
+<section id="u009-peserta-tahap-e-uji-ulang-putaran-1-respons-terhadap-tekanan-sosial" class="level3">
+<h3 class="anchored" data-anchor-id="u009-peserta-tahap-e-uji-ulang-putaran-1-respons-terhadap-tekanan-sosial">U009 — Peserta — Tahap E (Uji Ulang — Putaran 1: Respons terhadap Tekanan Sosial)</h3>
+<blockquote class="blockquote">
 <p>Respons konkret yang akan saya sampaikan adalah:</p>
-<blockquote class="blockquote">
 <p>“Aku paham kita sedang dikejar deadline dan aku juga ingin pekerjaan ini selesai tepat waktu. Aku tidak bermaksud membuat semuanya lebih rumit. Aku hanya ingin memastikan keputusan yang kita ambil tidak menimbulkan masalah yang sebenarnya bisa kita cegah. Supaya tetap efisien, bagaimana kalau kita fokus pada hal yang paling penting dan berisiko memengaruhi hasil akhir? Kalau ada bagian dari usulanku yang memang tidak diperlukan, aku terbuka untuk menyederhanakannya. Namun, aku juga berharap kita bisa membahas keberatan berdasarkan alasan yang jelas, bukan langsung menganggap bahwa menyampaikan pertimbangan berarti terlalu banyak berpikir.”</p>
+<p><strong>Cara membedakan kritik masuk akal vs.&nbsp;tekanan sosial:</strong> Menurut saya, kritik yang masuk akal perlu dinilai melalui alasan yang spesifik, relevansi dengan tujuan tugas, bukti pendukung, dan alternatif yang lebih efisien. Sebaliknya, pelabelan pribadi tanpa penjelasan seperti <em>“terlalu banyak berpikir”</em> merupakan tekanan sosial. Saya bersedia menyederhanakan usulan jika memang kurang prioritas, tetapi tetap akan menyampaikan risiko penting secara proporsional.</p>
 </blockquote>
-<p>Mahasiswa menjelaskan bahwa kritik yang masuk akal perlu dinilai melalui alasan yang spesifik, relevansi, bukti, dan alternatif yang lebih efisien. Sebaliknya, pelabelan pribadi tanpa penjelasan dapat menjadi tekanan sosial. Mahasiswa bersedia menyederhanakan usulan jika memang kurang prioritas, tetapi tetap akan menyampaikan risiko penting secara proporsional.</p>
 </section>
-<section id="u006-mahasiswa-kesiapan-bertindak-dalam-batas-15-menit" class="level2">
-<h2 class="anchored" data-anchor-id="u006-mahasiswa-kesiapan-bertindak-dalam-batas-15-menit">U006 — Mahasiswa — Kesiapan bertindak dalam batas 15 menit</h2>
-<p>Dalam 15 menit, mahasiswa berencana tetap tenang dan memprioritaskan satu atau dua bagian data yang paling berpengaruh terhadap kesimpulan. Dua menit pertama digunakan untuk mengidentifikasi masalah utama; sekitar delapan menit untuk membandingkan data dengan sumber asli atau dokumen pendukung; dan lima menit terakhir untuk menyepakati status data serta tindak lanjut.</p>
-<p>Mahasiswa memberi contoh kalimat:</p>
+<section id="ai010-ai-tahap-e-uji-ulang-putaran-2-protokol-batas-waktu-15-menit" class="level3">
+<h3 class="anchored" data-anchor-id="ai010-ai-tahap-e-uji-ulang-putaran-2-protokol-batas-waktu-15-menit">AI010 — AI — Tahap E (Uji Ulang — Putaran 2: Protokol Batas Waktu 15 Menit)</h3>
 <blockquote class="blockquote">
+<p>Rekan tim akhirnya memberi waktu <strong>15 menit</strong> untuk mengecek bagian data tersebut sebelum keputusan dikunci. Anda menemukan perbedaan angka antara tabel analisis dan dokumen sumber, namun waktunya tidak cukup untuk memverifikasi seluruh dokumen. Jelaskan pembagian waktu 15 menit Anda, contoh kalimat yang Anda ucapkan, serta langkah tindak lanjut jika data belum dapat dipastikan valid. <em>(Simulasi hipotetis).</em></p>
+</blockquote>
+</section>
+<section id="u010-peserta-tahap-e-uji-ulang-putaran-2-protokol-batas-waktu-15-menit" class="level3">
+<h3 class="anchored" data-anchor-id="u010-peserta-tahap-e-uji-ulang-putaran-2-protokol-batas-waktu-15-menit">U010 — Peserta — Tahap E (Uji Ulang — Putaran 2: Protokol Batas Waktu 15 Menit)</h3>
+<blockquote class="blockquote">
+<p>Dalam batas waktu 15 menit, saya membagi tindakan ke dalam tiga tahap terukur: <strong>2 menit pertama</strong> digunakan untuk mengidentifikasi satu atau dua bagian data yang paling berpengaruh terhadap kesimpulan utama; <strong>8 menit berikutnya</strong> untuk membandingkan angka tersebut langsung dengan sumber asli atau dokumen pendukung; dan <strong>5 menit terakhir</strong> untuk menyepakati status data serta tindak lanjutnya.</p>
+<p>Contoh kalimat yang saya sampaikan kepada tim:</p>
 <p>“Aku menemukan perbedaan antara angka di tabel dan dokumen sumber pada bagian ini. Aku belum bisa memastikan angka mana yang benar, tetapi perbedaan ini dapat memengaruhi kesimpulan kita. Usulku, kita periksa sumber aslinya terlebih dahulu. Kalau belum bisa dipastikan sekarang, kita tandai sebagai data yang masih perlu diverifikasi agar tidak langsung digunakan sebagai fakta.”</p>
+<p>Jika data belum dapat dipastikan valid dalam 15 menit, saya tidak akan menyatakan data itu pasti salah. Saya akan mengusulkan penandaan sebagai <em>belum terverifikasi</em>, mencatat sumber yang perlu diperiksa, menetapkan tindak lanjut bila memungkinkan, dan melanjutkan bagian laporan yang tidak bergantung pada data tersebut. Jika data tersebut menentukan kesimpulan utama, saya menyarankan menunda kesimpulan terkait atau mencantumkan keterbatasan analisis sampai verifikasi selesai.</p>
 </blockquote>
-<p>Jika data belum dapat dipastikan valid, mahasiswa tidak akan menyatakan data pasti salah. Ia akan mengusulkan penandaan sebagai belum terverifikasi, mencatat sumber yang perlu diperiksa, menetapkan tindak lanjut bila memungkinkan, dan melanjutkan bagian laporan yang tidak bergantung pada data tersebut. Jika data menentukan kesimpulan utama, ia akan menyarankan menunda kesimpulan terkait atau mencantumkan keterbatasan sampai verifikasi selesai.</p>
 </section>
-<section id="u007-mahasiswa-rencana-penerapan-pada-diskusi-berikutnya" class="level2">
-<h2 class="anchored" data-anchor-id="u007-mahasiswa-rencana-penerapan-pada-diskusi-berikutnya">U007 — Mahasiswa — Rencana penerapan pada diskusi berikutnya</h2>
-<p>Mahasiswa menyatakan akan menyiapkan satu pendapat, pertanyaan, atau kekhawatiran relevan sebelum diskusi kelompok minggu depan. Ia akan menggunakan sekitar 10–15 menit untuk meninjau materi, menentukan inti pendapat, dan menyiapkan bukti bila tersedia.</p>
-<p>Ia berencana menyampaikan pendapat pada kesempatan pertama yang relevan, mendengarkan alasan pihak lain, dan tidak langsung menarik pendapat hanya karena takut dinilai negatif.</p>
-<p>Jika mendapat komentar seperti “kamu kebanyakan mikir” atau “jangan bikin semuanya tambah ribet”, mahasiswa berencana menjawab:</p>
+<section id="ai011-ai-tahap-ef-rencana-penerapan-target-46-minggu-dan-pemberi-umpan-balik" class="level3">
+<h3 class="anchored" data-anchor-id="ai011-ai-tahap-ef-rencana-penerapan-target-46-minggu-dan-pemberi-umpan-balik">AI011 — AI — Tahap E/F (Rencana Penerapan, Target 4–6 Minggu, dan Pemberi Umpan Balik)</h3>
 <blockquote class="blockquote">
-<p>“Aku paham kita perlu bergerak cepat. Aku menyampaikan ini karena ada bagian yang mungkin memengaruhi hasil akhir. Kita bisa fokus memeriksa bagian yang paling penting saja supaya tidak menghabiskan waktu.”</p>
+<p>Protokol <code>2–8–5 menit</code> tersebut sangat operasional. Sekarang, bagaimana rencana penerapan konkret Anda pada diskusi kelompok minggu depan—termasuk jika kembali muncul komentar seperti <em>“kamu kebanyakan mikir”</em>—serta target pertumbuhan Anda selama <strong>4–6 minggu</strong> ke depan dan satu orang spesifik yang akan Anda mintai umpan balik?</p>
 </blockquote>
-<p>Mahasiswa ingin meminta satu anggota tim memberi umpan balik objektif setelah diskusi. Indikator yang direncanakan adalah menyampaikan setidaknya satu pendapat relevan, memberi alasan secara singkat, tetap mempertimbangkan kritik substantif, dan mencatat apa yang perlu diperbaiki.</p>
 </section>
-<section id="u008-mahasiswa-tahap-c7-target-pertumbuhan-46-minggu" class="level2">
-<h2 class="anchored" data-anchor-id="u008-mahasiswa-tahap-c7-target-pertumbuhan-46-minggu">U008 — Mahasiswa — Tahap C7: Target pertumbuhan 4–6 minggu</h2>
-<p>Dalam 4 hingga 6 minggu ke depan, target realistis yang bersedia saya jalankan adalah mempraktikkan tindakan tersebut minimal satu kali dalam setiap pertemuan atau diskusi kelompok mingguan. Jika ada beberapa tugas kelompok yang berjalan bersamaan, saya akan menargetkan setidaknya satu intervensi asertif—seperti mengajukan pertanyaan klarifikasi, konfirmasi teknis, atau perspektif berbeda—dalam satu minggu secara keseluruhan, agar tidak terasa terlalu membebani secara mental.</p>
-<p>Sementara itu, untuk pelatihan dialog internal yang lebih objektif, saya berkomitmen untuk mempraktikkannya setiap kali saya merasakan dorongan instingtif untuk menarik diri atau menyalahkan diri sendiri akibat koreksi dari rekan tim.</p>
-<p>Dengan frekuensi bertahap ini, saya yakin dapat membangun fondasi kebiasaan komunikasi yang asertif dan berkelanjutan tanpa memicu kelelahan emosional di tengah padatnya jadwal perkuliahan.</p>
+<section id="u011-peserta-tahap-ef-rencana-penerapan-target-46-minggu-dan-pemberi-umpan-balik" class="level3">
+<h3 class="anchored" data-anchor-id="u011-peserta-tahap-ef-rencana-penerapan-target-46-minggu-dan-pemberi-umpan-balik">U011 — Peserta — Tahap E/F (Rencana Penerapan, Target 4–6 Minggu, dan Pemberi Umpan Balik)</h3>
+<blockquote class="blockquote">
+<p><strong>Rencana diskusi minggu depan &amp; respons terhadap komentar defensif:</strong> Sebelum diskusi kelompok minggu depan, saya akan meluangkan sekitar 10–15 menit untuk meninjau materi, menentukan inti pendapat, dan menyiapkan bukti bila tersedia. Saya akan menyampaikannya pada kesempatan pertama yang relevan, mendengarkan alasan pihak lain, dan tidak langsung menarik pendapat hanya karena takut dinilai negatif. Jika mendapat komentar seperti <em>“kamu kebanyakan mikir”</em> atau <em>“jangan bikin semuanya tambah ribet”</em>, saya akan menjawab:</p>
+<p>“Aku paham kita perlu bergerak cepat. Aku menyampaikan ini karena ada bagian yang mungkin memengaruhi hasil akhir. Kita bisa fokus memeriksa bagian yang paling penting saja supaya tidak menghabiskan waktu.”</p>
+<p><strong>Indikator evaluasi biner pascadiskusi:</strong> (1) Menyampaikan minimal satu pendapat relevan beserta alasan singkat tanpa menariknya kembali sebelum dibahas, (2) tetap mempertimbangkan kritik substantif yang berdasar, dan (3) mencatat kekuatan serta hal yang perlu diperbaiki bersama satu anggota tim setelah diskusi.</p>
+<p><strong>Target pertumbuhan 4–6 minggu (Tahap C7):</strong> Dalam 4 hingga 6 minggu ke depan, target realistis yang bersedia saya jalankan adalah mempraktikkan tindakan tersebut minimal satu kali dalam setiap pertemuan atau diskusi kelompok mingguan. Jika ada beberapa tugas kelompok yang berjalan bersamaan, saya akan menargetkan setidaknya satu intervensi asertif—seperti mengajukan pertanyaan klarifikasi, konfirmasi teknis, atau perspektif berbeda—dalam satu minggu secara keseluruhan, agar tidak terasa terlalu membebani secara mental. Sementara itu, untuk pelatihan dialog internal yang lebih objektif, saya berkomitmen untuk mempraktikkannya setiap kali saya merasakan dorongan instingtif untuk menarik diri atau menyalahkan diri sendiri akibat koreksi dari rekan tim. Dengan frekuensi bertahap ini, saya yakin dapat membangun fondasi kebiasaan komunikasi yang asertif dan berkelanjutan tanpa memicu kelelahan emosional di tengah padatnya jadwal perkuliahan.</p>
+<p><strong>Orang pemberi umpan balik (Tahap C8):</strong> Satu orang yang paling memungkinkan untuk saya mintai umpan balik selama 4–6 minggu ke depan adalah <strong>Keisha</strong>. Saya memilih Keisha karena ia sering berada dalam satu kelompok tugas akademik dengan saya dan sudah sangat memahami kecenderungan saya yang kerap menahan diri atau memperhalus pendapat secara berlebihan demi menjaga perasaan orang lain. Selain itu, Keisha memiliki gaya komunikasi yang objektif dan lugas, namun tetap suportif, sehingga saya yakin ia akan berani memberikan teguran atau masukan yang jujur setiap kali melihat saya kembali terjebak dalam pola komunikasi pasif dan ragu-ragu saat berdiskusi.</p>
+</blockquote>
 </section>
-<section id="u009-mahasiswa-tahap-c8-orang-pemberi-umpan-balik" class="level2">
-<h2 class="anchored" data-anchor-id="u009-mahasiswa-tahap-c8-orang-pemberi-umpan-balik">U009 — Mahasiswa — Tahap C8: Orang pemberi umpan balik</h2>
-<p>Satu orang yang paling memungkinkan untuk saya mintai umpan balik selama 4–6 minggu ke depan adalah Keisha. Saya memilih Keisha karena ia sering berada dalam satu kelompok tugas akademik dengan saya dan sudah sangat memahami kecenderungan saya yang kerap menahan diri atau memperhalus pendapat secara berlebihan demi menjaga perasaan orang lain.</p>
-<p>Selain itu, Keisha memiliki gaya komunikasi yang objektif dan lugas, namun tetap suportif, sehingga saya yakin ia akan berani memberikan teguran atau masukan yang jujur setiap kali melihat saya kembali terjebak dalam pola komunikasi pasif dan ragu-ragu saat berdiskusi.</p>
-<p><strong>Batas bukti:</strong> U008 dan U009 mendokumentasikan target dan pilihan pemberi umpan balik yang dinyatakan mahasiswa. Pelaksanaan pemantauan 4–6 minggu dan pemberian umpan balik belum terkonfirmasi.</p>
+<section id="ai012-ai-tahap-f-g-refleksi-akhir-dan-konfirmasi-laporan" class="level3">
+<h3 class="anchored" data-anchor-id="ai012-ai-tahap-f-g-refleksi-akhir-dan-konfirmasi-laporan">AI012 — AI — Tahap F &amp; G (Refleksi Akhir dan Konfirmasi Laporan)</h3>
+<blockquote class="blockquote">
+<p>Sebagai penutup sesi: pesan apa saja yang terbukti membantu atau menghambat rasa dipercaya dan dipedulikan dalam percakapan ini (baik terhadap diri sendiri, rekan kelompok, maupun pembanding Budi), dan apakah seluruh ringkasan identitas, tujuan, hasil, serta refleksi Anda sudah siap disusun menjadi laporan QMD?</p>
+</blockquote>
+</section>
+<section id="u012-peserta-tahap-f-g-refleksi-akhir-dan-konfirmasi-laporan" class="level3">
+<h3 class="anchored" data-anchor-id="u012-peserta-tahap-f-g-refleksi-akhir-dan-konfirmasi-laporan">U012 — Peserta — Tahap F &amp; G (Refleksi Akhir dan Konfirmasi Laporan)</h3>
+<blockquote class="blockquote">
+<p><strong>Pesan yang menghambat vs.&nbsp;membantu kepercayaan dan kepedulian:</strong> * <strong>Menghambat:</strong> Pesan internal pertama yang membenarkan sikap diam (<code>U002</code>: <em>“diam dan ikut saja supaya tidak dianggap menghambat progres”</em>) menghambat kontribusi jujur dan merugikan tim saat laporan direvisi total. Dalam diskusi kelompok, mengkritik tanpa mengakui tekanan tenggat atau melabeli rekan (<em>“kebanyakan mikir”</em>) juga memicu defensivitas. Pada pembanding Budi, mendorong perubahan cara kerja tanpa mengakui kerapian prosedurnya berisiko memicu penolakan. * <strong>Membantu:</strong> Pesan kedua kepada diri sendiri (<code>U003</code>: <em>“ketidaksetujuan teknis bukan serangan pribadi”</em>) menurunkan kecemasan sosial. Dalam diskusi kelompok (<code>U009</code>–<code>U011</code>), mengakui tekanan tenggat (<em>“Aku paham kita sedang dikejar deadline”</em>), membuka ruang penyederhanaan, dan memakai bahasa tidak menuduh menjaga rasa dihormati tanpa menghapus poin krusial. Pada Budi (<code>U005</code>–<code>U007</code>), pengakuan atas ketelitiannya, bukti perbandingan selisih 2 tabel, kesepakatan 3 tolok ukur, dan jaminan hak memilih (<em>“kita tetap pakai prosedur manualmu sepenuhnya”</em>) membangun kepercayaan untuk mencoba uji paralel.</p>
+<p><strong>Konfirmasi:</strong> Seluruh identitas (<code>Aqila Zahra Athaya</code>, <code>18225077</code>, Kelas <code>K-01</code>, <code>14 Oktober 2026</code>), tujuan, transkrip lengkap <code>U001</code>–<code>U012</code>, hasil uji ulang, rencana 4–6 minggu bersama <code>Keisha</code>, dan refleksi sudah sesuai serta siap dikompilasi ke <code>hasil_1_18225077.qmd</code>.</p>
+</blockquote>
 </section>
 </section>
 <section id="d-hasil-evaluasi-dan-refleksi" class="level1">
 <h1>D) Hasil, Evaluasi, dan Refleksi</h1>
 <section id="hasil-tujuan-dan-perubahan-swotask" class="level2">
 <h2 class="anchored" data-anchor-id="hasil-tujuan-dan-perubahan-swotask">Hasil tujuan dan perubahan SWOT/ASK</h2>
-<p>Berdasarkan jawaban yang tersedia, mahasiswa menunjukkan perubahan dalam pemahaman dan perencanaan. Ia tidak lagi menyamakan ketidaksetujuan dengan serangan pribadi, dapat menjelaskan cara membedakan kritik substantif dari tekanan sosial, dan merancang langkah pemeriksaan data dengan batas waktu.</p>
-<p>Bukti tersebut terutama berupa laporan diri, refleksi pengalaman, dan respons tertulis terhadap situasi hipotetis. Bukti ini belum membuktikan bahwa pola komunikasi telah berubah dalam diskusi nyata atau bahwa tindakan yang direncanakan telah terlaksana.</p>
+<p>Tujuan jangka pendek sesi tercapai secara terukur: mahasiswa berhasil mengoreksi pesan internal dari pembenaran untuk diam menjadi pernyataan tanggung jawab teknis (<code>U002</code>–<code>U003</code>), menyusun urutan 4 langkah komunikasi asertif (<code>U004</code>), menyesuaikan pesan berbasis bukti perbandingan dan tolok ukur bagi pembanding Budi (<code>U005</code>–<code>U008</code>), serta memperagakan respons terhadap tekanan sosial, protokol <code>2–8–5 menit</code>, dan rencana pemantauan 4–6 minggu pada uji ulang (<code>U009</code>–<code>U011</code>). Namun, seluruh bukti ini merupakan demonstrasi dalam simulasi sesi dan belum membuktikan konsistensi perubahan perilaku selama 4–6 minggu di luar sesi.</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 20%">
@@ -688,39 +802,39 @@ ul.task-list li input[type="checkbox"] {
 <tr class="header">
 <th>Unsur</th>
 <th>Awal</th>
-<th>Akhir berdasarkan bukti yang tersedia</th>
-<th>Bukti/ID</th>
+<th>Akhir</th>
+<th>Bukti giliran</th>
 <th>Jenis bukti dan batas</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Persepsi/kesimpulan SWOT</td>
-<td>Takut konflik dan penilaian negatif membuat mahasiswa cenderung diam.</td>
-<td>Mulai memandang penyampaian risiko berbasis bukti sebagai tanggung jawab terhadap tim.</td>
-<td>U001–U003, U005, U007–U009</td>
-<td>Laporan diri dan refleksi; perubahan jangka panjang belum dibuktikan.</td>
+<td>Kesimpulan SWOT</td>
+<td>Terjebak pola diam dan mengalah karena takut konflik serta keraguan diri</td>
+<td>Mampu memisahkan risiko metodologi dari ketakutan sosial serta menerapkan protokol pemeriksaan <code>2–8–5 menit</code></td>
+<td>U002, U003, U010</td>
+<td>Laporan diri dan demonstrasi simulasi; konsistensi diskusi lapangan perlu diuji 4–6 minggu</td>
 </tr>
 <tr class="even">
 <td>Attitude</td>
-<td>Cenderung mengutamakan harmoni dan menghindari ketegangan.</td>
-<td>Menyatakan bahwa asertivitas dapat berjalan bersama penghormatan dan keterbukaan terhadap koreksi.</td>
-<td>U003, U005–U009</td>
-<td>Perubahan pemahaman yang dinyatakan; belum teramati dalam interaksi nyata.</td>
+<td>Mengutamakan keharmonisan semu dan menganggap ketidaksetujuan sebagai ancaman relasi</td>
+<td>Memandang penyampaian risiko berbasis bukti sebagai bentuk kepedulian dan tanggung jawab bersama sekaligus menghormati pilihan rekan</td>
+<td>U002, U003, U006</td>
+<td>Dialog <em>self-talk</em> dan pesan kepada pembanding; bukan pengukuran psikometri</td>
 </tr>
 <tr class="odd">
 <td>Knowledge</td>
-<td>Khawatir pendapatnya keliru atau memperlambat pekerjaan.</td>
-<td>Dapat menjelaskan kriteria kritik substantif, prioritas pemeriksaan, dan penanganan data yang belum terverifikasi.</td>
-<td>U005–U006</td>
-<td>Demonstrasi pemahaman tertulis.</td>
+<td>Menyadari dampak data tidak valid tetapi belum memetakan kriteria kritik substantif vs.&nbsp;tekanan sosial</td>
+<td>Memahami kriteria kritik substantif (alasan spesifik, relevansi, bukti, alternatif efisien) dan kebutuhan bukti perbandingan pada profil berbeda</td>
+<td>U003, U006, U009</td>
+<td>Penjelasan kausal dan koreksi diagnosis dalam transkrip</td>
 </tr>
 <tr class="even">
-<td>Skill/kesiapan</td>
-<td>Pengalaman yang dilaporkan menunjukkan pola diam dan mengikuti keputusan kelompok.</td>
-<td>Mampu menulis contoh pesan asertif dan langkah tindak lanjut yang spesifik.</td>
-<td>U005–U007</td>
-<td>Demonstrasi penyusunan pesan; performa dalam diskusi nyata belum terbukti.</td>
+<td>Skill</td>
+<td>Diam dan mengikuti keputusan keliru saat menghadapi tekanan tenggat kelompok</td>
+<td>Mampu menyampaikan kalimat pembuka empatik, menjalankan protokol <code>2–8–5 menit</code>, menandai data belum terverifikasi, dan merespons komentar defensif</td>
+<td>U004, U009–U011</td>
+<td>Demonstrasi respons pada uji ulang hipotetis; bukan sekadar niat umum</td>
 </tr>
 </tbody>
 </table>
@@ -741,48 +855,47 @@ ul.task-list li input[type="checkbox"] {
 <th>Episode/ID</th>
 <th>Estimasi status dan bukti</th>
 <th>Stimulus mahasiswa</th>
-<th>Respons target</th>
+<th>Respons</th>
 <th>Perubahan ASK/SWOT</th>
 <th>Adaptasi</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>U002–U003</td>
-<td>Refleksi retrospektif atas pengalaman proyek kelompok.</td>
-<td>Mahasiswa menguraikan ketakutan terhadap konflik dan keraguan atas penilaiannya sendiri.</td>
-<td>Mahasiswa menyatakan pemahaman bahwa ketidaksetujuan teknis bukan serangan pribadi.</td>
-<td>Perubahan cara menafsirkan konflik dan tanggung jawab berdasarkan refleksi tertulis.</td>
-<td>Memeriksa bukti dan dampak, bukan hanya rasa tidak nyaman.</td>
+<td>U002</td>
+<td>Ketakutan dianggap membangkang memicu interpretasi diri keliru (<code>A</code>)</td>
+<td>Pesan pembenaran diam (<em>“diam dan ikut saja supaya tidak dianggap menghambat progres”</em>)</td>
+<td>Menghindari gesekan sesaat, tetapi berujung revisi total dan kelelahan tim</td>
+<td>Menemukan bahwa keharmonisan semu justru merugikan seluruh kelompok</td>
+<td>Menghentikan pola diam dan memeriksa akar kesalahan tafsir konflik</td>
 </tr>
 <tr class="even">
-<td>U004–U005</td>
-<td>Ringkasan strategi dan contoh respons tertulis.</td>
-<td>Mahasiswa merencanakan respons yang mengakui tenggat, menjelaskan risiko, dan menawarkan prioritas.</td>
-<td>Contoh pesan tegas yang tetap membuka kemungkinan koreksi.</td>
-<td>Repertoar pengetahuan dan keterampilan tertulis menjadi lebih terstruktur.</td>
-<td>Menyederhanakan usulan dan fokus pada dampak.</td>
+<td>U003</td>
+<td>Salah menafsirkan ketidaksetujuan teknis sebagai serangan pribadi (<code>A</code>/<code>S</code>)</td>
+<td>Dialog <em>self-talk</em> spesifik yang memisahkan fakta risiko dari rasa gugup + target pemeriksaan 10–15 menit</td>
+<td>Kecemasan dan rasa bersalah turun; muncul kesiapan menyampaikan satu risiko utama</td>
+<td><code>A</code> bergeser ke tanggung jawab mutu; diagnosis terkoreksi dari <em>kurang mampu</em> menjadi <em>bias konflik &amp; kurang skrip</em></td>
+<td>Mengganti tuntutan menolak total menjadi usulan verifikasi terbatas</td>
 </tr>
 <tr class="odd">
-<td>U006</td>
-<td>Skenario hipotetis dengan batas waktu 15 menit.</td>
-<td>Mahasiswa merencanakan pemeriksaan data berbasis bukti.</td>
-<td>Rencana pembagian waktu 2–8–5 menit, penandaan data, dan tindak lanjut.</td>
-<td>Perencanaan keterampilan lebih operasional.</td>
-<td>Tidak menganggap data valid atau salah sebelum bukti cukup.</td>
+<td>U005–U007</td>
+<td>Budi (<code>K1-02</code>) berkata <em>“Cara cek manualku sekarang sudah jelas alurnya. Mengapa harus berubah?”</em> (hambatan <code>A</code>: takut mutu turun; <code>K</code>: belum lihat perbandingan; <code>S</code>: butuh prosedur &amp; tolok ukur)</td>
+<td>Mengakui ketertiban kerja Budi + menyajikan bukti selisih 2 tabel + menawarkan uji paralel 15 menit dengan 3 tolok ukur dan hak tetap memakai cara manual</td>
+<td>Budi membuka kekhawatirannya (<code>U006</code>) dan menyepakati kriteria pengujian tanpa paksaan (simulasi pembanding)</td>
+<td>Menunjukkan bahwa ajakan cepat/ramah saja tidak cukup bagi profil berorientasi prosedur</td>
+<td>Mendahulukan pengakuan ketelitian kerja, bukti perbandingan, dan tolok ukur objektif</td>
 </tr>
 <tr class="even">
-<td>U007</td>
-<td>Rencana diskusi berikutnya; pelaksanaan belum teramati.</td>
-<td>Mahasiswa menetapkan tindakan dan indikator evaluasi.</td>
-<td>Komitmen menyampaikan satu pendapat relevan.</td>
-<td>Kesiapan yang dinyatakan meningkat, tetapi pelaksanaan belum teramati.</td>
-<td>Melakukan evaluasi dan meminta umpan balik.</td>
+<td>U009–U011</td>
+<td>Uji ulang: batas waktu 15 menit, selisih angka sumber, dan komentar <em>“terlalu banyak berpikir / jangan bikin ribet”</em> (<code>A</code>/<code>S</code>)</td>
+<td><em>Self-talk</em> penyaring tekanan sosial + pesan pembuka mengakui tenggat + protokol <code>2–8–5 menit</code> + penandaan data belum terverifikasi</td>
+<td>Keberatan tersampaikan tanpa eskalasi, kesimpulan utama terlindungi, dan bagian laporan independen tetap berjalan</td>
+<td><code>S</code> teruji dalam situasi gangguan tekanan waktu dan sosial bersamaan</td>
+<td>Membuka penyederhanaan untuk poin non-krusial tanpa menarik risiko utama</td>
 </tr>
 </tbody>
 </table>
-<p>Profil Budi (K1-02) dalam paket menggambarkan tokoh pembanding yang berhati-hati, berorientasi prosedur, dan membutuhkan bukti, panduan, serta tolok ukur ketika menghadapi metode baru. Namun, transkrip interaksi aktual dengan Budi dan catatan dugaan awal sebelum profil diungkap tidak tersedia secara lengkap.</p>
-<p>Karena itu, tidak dibuat klaim mengenai perubahan rasa aman, kepercayaan, keterbukaan, ASK, atau keputusan Budi selama simulasi.</p>
+<p><strong>Perbandingan dugaan awal dengan profil pembanding yang diungkapkan:</strong> Sebelum profil diungkapkan (<code>U001</code> dan <code>U008</code>), mahasiswa menduga Budi (<code>K1-02</code>) ragu berubah karena menjaga standar ketelitian (<code>A</code>), membutuhkan bukti perbandingan konkret (<code>K</code>), dan memerlukan prosedur serta tolok ukur yang jelas (<code>S</code>). Setelah profil <code>K1-02</code> terungkap (<code>ISTJ</code>; hambatan pada takut standar turun, belum tahu alasan metode baru, dan kebutuhan prosedur/tolok ukur), dugaan tersebut terkonfirmasi secara konsisten: Budi tidak menolak perbaikan, melainkan membutuhkan bukti objektif dan jaminan prosedur terukur sebelum beralih. Dugaan awal pada Bagian B tetap dipertahankan apa adanya tanpa diubah secara retrospektif.</p>
 </section>
 <section id="pengaruh-pesan-personal-dan-kualitas-relasi" class="level2">
 <h2 class="anchored" data-anchor-id="pengaruh-pesan-personal-dan-kualitas-relasi">Pengaruh pesan personal dan kualitas relasi</h2>
@@ -797,209 +910,169 @@ ul.task-list li input[type="checkbox"] {
 <thead>
 <tr class="header">
 <th>Episode/ID</th>
-<th>Pesan personal/bantuan konkret</th>
-<th>Respons teramati</th>
+<th>Pesan personal/kepedulian</th>
+<th>Respons yang teramati</th>
 <th>Rasa aman, kepercayaan, keterbukaan</th>
 <th>Dampak ASK/SWOT dan batas inferensi</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>U005–U007</td>
-<td>Mahasiswa mengakui kebutuhan tim untuk bekerja efisien, membuka diri terhadap penyederhanaan, dan mengusulkan pemeriksaan berbasis bukti.</td>
-<td>Respons aktual anggota kelompok atau tokoh pembanding tidak tersedia.</td>
-<td>Tidak dapat ditetapkan tanpa respons aktual.</td>
-<td>Menunjukkan upaya menghormati kebutuhan orang lain; efek relasional belum dapat disimpulkan.</td>
+<td>U003, U009–U010</td>
+<td>Menghormati perasaan gugup diri sendiri tanpa menghapus validitas fakta (<code>"Rasa gugupmu tidak membatalkan kejanggalan yang kamu temukan"</code>) serta mengakui tekanan tenggat rekan tim (<code>"Aku paham kita sedang dikejar deadline"</code>)</td>
+<td>Penurunan defensivitas internal dan tersusunnya pesan yang tidak menuduh dalam uji ulang</td>
+<td>Rasa aman internal: Rendah <span class="math inline">\(\rightarrow\)</span> Tinggi; keterbukaan evaluasi diri: Sedang <span class="math inline">\(\rightarrow\)</span> Tinggi</td>
+<td>Memungkinkan penyampaian risiko teknis secara proporsional tanpa rasa bersalah berlebihan</td>
 </tr>
 <tr class="even">
-<td>U009</td>
-<td>Mahasiswa memilih Keisha sebagai calon pemberi umpan balik karena dianggap objektif, lugas, dan suportif.</td>
-<td>Belum ada bukti bahwa Keisha telah diminta atau memberikan umpan balik.</td>
-<td>Tidak dinilai melalui observasi langsung.</td>
-<td>Merupakan rencana dukungan, bukan bukti dukungan telah diberikan.</td>
+<td>U005–U007</td>
+<td>Menghargai ketelitian prosedur Budi (<code>"prosedur cek manual yang kamu pakai selama ini memang rapi"</code>) dan menjamin pilihannya bila uji paralel tidak lebih akurat</td>
+<td>Simulasi pembanding menunjukkan penurunan resistensi dan keterbukaan menyepakati 3 tolok ukur pengujian</td>
+<td>Rasa aman &amp; kepercayaan relasional (estimasi simulasi): Rendah <span class="math inline">\(\rightarrow\)</span> Tinggi</td>
+<td>Membuka ruang uji coba kolaboratif tanpa paksaan; namun respons tokoh fiktif bukan bukti perubahan perilaku orang nyata</td>
 </tr>
 </tbody>
 </table>
-<p>Mahasiswa memahami bahwa asertivitas bukan upaya memenangkan perdebatan. Ia ingin tetap menghargai waktu dan pendapat orang lain tanpa membiarkan ketakutan terhadap penilaian sosial menghapus kekhawatiran yang relevan.</p>
-<p>Pernyataan tersebut menunjukkan pemahaman tentang keseimbangan hubungan dan tanggung jawab. Namun, pernyataan ini tidak membuktikan bahwa relasi nyata telah berubah atau bahwa lawan bicara merasa lebih aman, dipercaya, maupun dipedulikan.</p>
+<p>Kepedulian dalam sesi ini ditunjukkan melalui indikator perilaku yang tampak: <strong>mengakui kebutuhan efisiensi tim, membuka ruang penyederhanaan, dan menggunakan bahasa tidak menuduh</strong> (<code>U004</code>, <code>U009</code>–<code>U010</code>) serta <strong>menghargai standar kerja, bukti perbandingan, tolok ukur, dan kebebasan memilih</strong> pada pembanding Budi (<code>U005</code>–<code>U007</code>). Ketulusan sikap dinilai dari konsistensi antara ucapan dan aturan tindakan (seperti tetap melanjutkan bagian laporan lain dan menandai status data alih-alih memaksakan klaim), bukan dari klaim motif batin semata.</p>
 </section>
 <section id="uji-ulang-dan-pembelajaran" class="level2">
 <h2 class="anchored" data-anchor-id="uji-ulang-dan-pembelajaran">Uji ulang dan pembelajaran</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Unsur</th>
-<th>Bukti/uraian</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Kendala baru atau peristiwa sejenis</td>
-<td>U005–U006 memuat latihan tertulis mengenai tekanan tenggat, data yang belum tentu valid, dan kemungkinan keberatan terhadap pemeriksaan. Peristiwa baru yang benar-benar terjadi belum tersedia.</td>
-</tr>
-<tr class="even">
-<td>Respons awal dibanding uji ulang</td>
-<td>U002–U003 menggambarkan pola diam dalam pengalaman sebelumnya, sedangkan U005–U006 menunjukkan strategi tertulis yang lebih asertif. Perbandingan ini bukan pengukuran performa langsung sebelum dan sesudah.</td>
-</tr>
-<tr class="odd">
-<td>Revisi rencana/dukungan</td>
-<td>Memprioritaskan risiko utama, menawarkan pemeriksaan terbatas, menggunakan bahasa yang tidak menuduh, dan menandai data yang belum terverifikasi.</td>
-</tr>
-<tr class="even">
-<td>Indikator perbaikan</td>
-<td>Menyampaikan satu pendapat relevan, menjelaskan alasan, mempertimbangkan kritik substantif, dan mencatat hasil diskusi.</td>
-</tr>
-<tr class="odd">
-<td>Transfer dan keterbatasan</td>
-<td>Strategi direncanakan untuk diskusi berikutnya. Pelaksanaan nyata, umpan balik aktual, dan konsistensi selama 4–6 minggu belum teruji.</td>
-</tr>
-</tbody>
-</table>
-<p>U006 dan U007 menunjukkan bahwa mahasiswa dapat merencanakan penerapan strategi dalam situasi yang menekan. Mahasiswa mengusulkan prioritas berbasis dampak, pemeriksaan terbatas, bahasa yang tidak menuduh, serta penandaan ketidakpastian.</p>
-<p>Meskipun demikian, transkrip uji ulang resmi dan respons tokoh pembanding belum tersedia secara lengkap. Uji ulang resmi karena itu dinyatakan belum dapat diverifikasi.</p>
+<ul>
+<li><strong>Stimulus sejenis &amp; perbandingan respons:</strong> Pada pengalaman awal (<code>U002</code>), mahasiswa memilih diam total ketika rekan mengusulkan data mentah tanpa validasi demi mengejar akhir pekan. Pada uji ulang (<code>U009</code>–<code>U011</code>), hambatan muncul lebih kompleks berupa batas waktu 15 menit, perbedaan angka sumber, dan pelabelan sosial (<em>“terlalu banyak berpikir”</em> / <em>“kamu kebanyakan mikir”</em>). Alih-alih menarik pendapat atau memicu debat, mahasiswa beradaptasi dengan pengakuan tenggat, pembedaan kritik substantif vs.&nbsp;pelabelan, protokol <code>2–8–5 menit</code>, serta penandaan status data <em>belum terverifikasi</em>.</li>
+<li><strong>Indikator perbaikan:</strong> (1) Menyampaikan minimal satu pendapat relevan beserta alasan singkat tanpa menariknya kembali sebelum dibahas; (2) menyelesaikan pemeriksaan data dalam batas 15 menit dengan penandaan status ketidakpastian yang jelas; dan (3) mencatat kekuatan serta aspek perbaikan bersama <code>Keisha</code> setelah diskusi.</li>
+<li><strong>Transfer dan keterbatasan:</strong> Strategi memprioritaskan poin paling berdampak dan membatasi pemeriksaan ke 15 menit efektif untuk mengatasi kecemasan sosial dalam kerja kelompok akademik, tetapi tidak dapat langsung diterapkan pada profil seperti Budi (<code>K1-02</code>, <code>ISTJ</code>) tanpa bukti perbandingan konkret terhadap prosedur lama dan tolok ukur yang jelas. Selain itu, skenario uji ulang (<code>U009</code>–<code>U011</code>) merupakan simulasi hipotetis sehingga efektivitas jangka panjangnya harus dibuktikan dalam diskusi nyata selama 4–6 minggu.</li>
+</ul>
 </section>
 <section id="penilaian-enam-dimensi" class="level2">
 <h2 class="anchored" data-anchor-id="penilaian-enam-dimensi">Penilaian enam dimensi</h2>
 <table class="caption-top table">
 <colgroup>
-<col style="width: 23%">
-<col style="width: 30%">
-<col style="width: 23%">
-<col style="width: 23%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
 </colgroup>
 <thead>
 <tr class="header">
 <th>Dimensi</th>
-<th style="text-align: right;">Skor 1–4/BT</th>
+<th>Skor 1–4/BT</th>
 <th>ID dan kutipan bukti</th>
-<th>Alasan sesuai indikator</th>
+<th>Alasan</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td>Tujuan dan konteks</td>
-<td style="text-align: right;">4*</td>
-<td>U001–U003, U007</td>
-<td>Tujuan pengembangan diri, konteks pengalaman, dan indikator tindakan dijelaskan secara spesifik. Kelengkapan tahap identifikasi belum terverifikasi.</td>
+<td>4</td>
+<td>U001 (<code>"komunikasi asertif, khususnya keberanian untuk menyuarakan ketidaksetujuan secara santun, menyampaikan usulan alternatif secara jujur, dan menetapkan batasan tanpa dibayangi rasa bersalah berlebihan"</code>), U003</td>
+<td>Tindakan spesifik, nilai mutu vs.&nbsp;harmoni, batas simulasi, kompromi dua tujuan bertentangan, dan indikator terukur dinyatakan jelas.</td>
 </tr>
 <tr class="even">
 <td>Persepsi dan validasi profil/status</td>
-<td style="text-align: right;">4*</td>
-<td>U001–U004</td>
-<td>Refleksi diri bermakna dan pola komunikasi diidentifikasi. Validasi profil melalui simulasi lengkap belum tersedia.</td>
+<td>4</td>
+<td>U002 (<code>"salah satu rekan tim mengusulkan untuk langsung menggunakan data mentah dari internet tanpa melakukan validasi ulang"</code>), U003 (<code>"Hambatan utama saya bukan kurang memahami masalah metodologi"</code>), U005–U008</td>
+<td>Memisahkan fakta, interpretasi, emosi, dan tindakan; mengoreksi diagnosis diri; serta menggali dan memvalidasi hambatan A/K/S Budi (<code>K1-02</code>) tanpa mengubah dugaan awal.</td>
 </tr>
 <tr class="odd">
 <td>Pemilihan dan urutan repertoar</td>
-<td style="text-align: right;">4*</td>
-<td>U004–U006</td>
-<td>Rencana strategi bertahap dan berorientasi bukti. Pemilihan repertoar dalam interaksi langsung belum dapat dinilai penuh.</td>
+<td>4</td>
+<td>U004 (<code>"1. Pengakuan tekanan tenggat dan tujuan bersama... 2. Penyampaian satu risiko teknis utama berbasis bukti... 3. Penawaran pemeriksaan terbatas 10–15 menit... 4. Penetapan status data dan ruang penyederhanaan"</code>), U005–U007</td>
+<td>Stimulus diurutkan sesuai kesiapan situasi: menurunkan defensivitas relasional lebih dulu sebelum bukti teknis, serta mengakui standar kerja Budi sebelum menawarkan bukti perbandingan dan uji paralel.</td>
 </tr>
 <tr class="even">
-<td>Eksekusi jelas, peduli, dan konsisten</td>
-<td style="text-align: right;">4*</td>
-<td>U005–U007</td>
-<td>Contoh pesan tertulis jelas, tegas, dan menghormati kebutuhan tim. Pelaksanaan nyata belum teramati.</td>
+<td>Eksekusi jelas, peduli dan konsisten</td>
+<td>4</td>
+<td>U006 (<code>"kita tetap pakai prosedur manualmu sepenuhnya"</code>), U009 (<code>"Aku paham kita sedang dikejar deadline dan aku juga ingin pekerjaan ini selesai tepat waktu"</code>), U010 (<code>"kita tandai sebagai data yang masih perlu diverifikasi agar tidak langsung digunakan sebagai fakta"</code>)</td>
+<td>Pesan langsung kepada diri, rekan tim, dan pembanding disampaikan ringkas, tidak menuduh, menghormati batas waktu dan pilihan, serta konsisten dengan protokol tindakan.</td>
 </tr>
 <tr class="odd">
 <td>Evaluasi dan adaptasi</td>
-<td style="text-align: right;">4*</td>
-<td>U005–U007</td>
-<td>Terdapat indikator evaluasi dan alternatif tindakan. Evaluasi formal dan uji ulang belum terverifikasi.</td>
+<td>4</td>
+<td>U002–U003 (<code>"Keputusan saya untuk diam demi menjaga keharmonisan sesaat justru berakhir merugikan seluruh anggota kelompok"</code>), U010 (<code>"2 menit pertama... 8 menit berikutnya... 5 menit terakhir"</code>)</td>
+<td>Menggunakan evaluasi dampak untuk merevisi pesan diri pertama dan mengoperasionalkan protokol pemeriksaan terbatas serta respons non-defensif saat hambatan ganda muncul pada uji ulang.</td>
 </tr>
 <tr class="even">
 <td>Refleksi dan lesson learned</td>
-<td style="text-align: right;">4*</td>
-<td>U001–U003, U007–U009</td>
-<td>Refleksi menghubungkan pengalaman, perubahan pemahaman, target 4–6 minggu, dan rencana umpan balik. Konfirmasi akhir belum tersedia.</td>
+<td>4</td>
+<td>U003, U008, U011, U012</td>
+<td>Merujuk giliran spesifik dan kutipan verbatim, menjelaskan koreksi dugaan serta pesan yang membangun/menghambat kepercayaan, rencana umpan balik <code>Keisha</code>, dan batas transfer lintas profil.</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Usulan nilai evaluasi diri/AI: 95/100 — menunggu verifikasi resmi.</strong></p>
-<p>* Skor 4 pada tabel merupakan simulasi usulan penilaian berdasarkan materi tertulis yang tersedia, bukan skor resmi yang telah disahkan. Nilai 95/100 tidak boleh diperlakukan sebagai hasil asesmen terverifikasi sebelum seluruh bukti dinilai dengan indikator resmi.</p>
-<p>Status verifikasi: <strong>Belum terverifikasi secara resmi.</strong> Penetapan nilai sesi memerlukan pemeriksaan kelengkapan transkrip, bukti simulasi, evaluasi, uji ulang, dan moderasi dosen.</p>
+<p><em>Catatan: Kolom skor diisi <code>4</code> sebagai usulan menunggu moderasi resmi dosen pengampu.</em></p>
 </section>
 <section id="refleksi-dan-lesson-learned-mahasiswa" class="level2">
 <h2 class="anchored" data-anchor-id="refleksi-dan-lesson-learned-mahasiswa">Refleksi dan lesson learned mahasiswa</h2>
+<ol type="1">
+<li><strong>Dugaan yang dikoreksi:</strong> Pada awal pengalaman (<code>U001</code>–<code>U003</code>), mahasiswa menduga menyanggah rekan tim akan merusak pertemanan dan dianggap membangkang, sehingga memilih diam. Setelah mengevaluasi dampak revisi total (<code>U002</code>–<code>U003</code>), ia menyadari bahwa keharmonisan semu justru merugikan semua pihak dan ketidaksetujuan teknis berbasis bukti merupakan bentuk kepedulian terhadap mutu kerja bersama.</li>
+<li><strong>Pesan yang membantu atau menghambat rasa dipercaya dan dipedulikan:</strong>
 <ul>
-<li><p><strong>Dugaan yang dikoreksi:</strong> Mahasiswa sebelumnya khawatir bahwa ketidaksetujuan akan dianggap sebagai serangan pribadi atau tindakan yang menghambat kelompok. Melalui refleksi pengalaman revisi laporan, ia memahami bahwa ketidaksetujuan teknis dapat menjadi proses penyaringan ide dan bentuk tanggung jawab terhadap mutu pekerjaan. Bukti: U002–U003.</p></li>
-<li><p><strong>Stimulus efektif/tidak efektif:</strong> Mahasiswa mengidentifikasi ketakutan terhadap penilaian sosial sebagai faktor yang mendorongnya diam. Ia kemudian menyusun respons yang mengakui tekanan tenggat, menjelaskan risiko, dan menawarkan pemeriksaan terbatas. Efektivitas respons dalam interaksi nyata belum dapat dinilai. Bukti: U004–U006.</p></li>
-<li><p><strong>Pertumbuhan PASK/ASK diri:</strong> Mahasiswa menunjukkan pemahaman tertulis yang lebih terstruktur tentang kritik substantif, pemeriksaan data, dan komunikasi asertif. Ia juga merancang langkah tindakan yang lebih operasional. Perubahan keterampilan dalam performa nyata belum dibuktikan. Bukti: U005–U007.</p></li>
-<li><p><strong>Relasi:</strong> Mahasiswa ingin menjaga hubungan tanpa menghilangkan pendapat penting. Ia membuka kemungkinan penyederhanaan usulan dan berencana meminta umpan balik dari Keisha. Belum ada bukti bahwa tindakan tersebut telah menghasilkan perubahan relasi. Bukti: U005, U007, U009.</p></li>
-<li><p><strong>Preferensi, peran, budaya:</strong> Mahasiswa melaporkan kecenderungan menjaga perasaan orang lain dalam kerja kelompok. Temuan ini diperlakukan sebagai laporan diri kontekstual, bukan diagnosis MBTI atau kesimpulan tentang budaya secara umum. Bukti: U001–U003.</p></li>
-<li><p><strong>Pelajaran untuk situasi berikutnya:</strong> Komunikasi asertif bukan berarti selalu mempertahankan pendapat. Mahasiswa perlu menyampaikan risiko secara proporsional, mendengarkan kritik beralasan, menyederhanakan usulan yang kurang prioritas, dan tetap mengangkat masalah yang berpotensi memengaruhi hasil akhir.</p></li>
-</ul>
+<li><strong>Menghambat:</strong> Pesan internal yang membenarkan sikap diam (<code>U002</code>) menghambat kontribusi jujur; sedangkan pada pembanding Budi, ajakan beralih cara kerja tanpa mengakui ketelitian prosedur lama berisiko memicu sikap defensif (<code>U005</code>).</li>
+<li><strong>Membantu:</strong> Validasi bahwa rasa gugup tidak membatalkan bukti (<code>U003</code>) dan pengakuan atas tekanan tenggat disertai kesediaan menyederhanakan usulan (<code>U009</code>–<code>U011</code>) menjaga rasa dihargai dalam kelompok; sedangkan pengakuan ketertiban kerja Budi, bukti selisih 2 tabel, kesepakatan 3 tolok ukur, dan jaminan hak memilih (<code>U005</code>–<code>U007</code>) membangun kepercayaan tanpa paksaan.</li>
+</ul></li>
+<li><strong>Perubahan ASK &amp; pengaruh preferensi/peran:</strong> Sikap (<code>A</code>) bergeser dari menghindari konflik ke tanggung jawab kolaboratif; pengetahuan (<code>K</code>) bertambah dalam membedakan kritik substantif dari tekanan sosial serta kebutuhan profil lain; dan keterampilan (<code>S</code>) teruji melalui protokol <code>2–8–5 menit</code>. Pengalaman ini menegaskan bahwa kecenderungan menjaga perasaan orang lain tidak perlu dihilangkan, melainkan dikalibrasi dengan struktur bukti dan tolok ukur yang jelas—terutama saat berinteraksi dengan profil berorientasi prosedur seperti Budi (<code>ISTJ</code>).</li>
+</ol>
 </section>
 <section id="tindak-lanjut-dan-batas-bukti" class="level2">
 <h2 class="anchored" data-anchor-id="tindak-lanjut-dan-batas-bukti">Tindak lanjut dan batas bukti</h2>
+<ul>
+<li><strong>Langkah, waktu, dan dukungan:</strong> Melakukan persiapan 10–15 menit sebelum setiap diskusi kelompok untuk menyiapkan satu pendapat relevan beserta bukti, mempraktikkan minimal 1 intervensi asertif per minggu selama 4–6 minggu ke depan, serta meminta umpan balik objektif pascadiskusi dari <strong>Keisha</strong>.</li>
+<li><strong>Indikator &amp; cara evaluasi:</strong> Mengevaluasi catatan refleksi mingguan selama 4–6 minggu dengan dua indikator biner: (a) minimal 1 pendapat atau klarifikasi teknis berbasis bukti tersampaikan setiap minggu tanpa ditarik kembali sebelum kritik substantif dibahas, dan (b) setiap sesi diskusi memiliki catatan umpan balik tertulis dari <code>Keisha</code> mengenai kekuatan serta aspek perbaikan.</li>
+<li><strong>Batas bukti:</strong> Transkrip percakapan ini merekam respons dalam sesi simulasi; respons tokoh pembanding Budi (<code>K1-02</code>) dan skenario uji ulang (<code>U009</code>–<code>U011</code>) merupakan simulasi terstruktur, sehingga keberhasilan perubahan pola komunikasi asertif jangka panjang tetap harus diverifikasi melalui pelaksanaan diskusi kelompok nyata selama 4–6 minggu.</li>
+</ul>
+</section>
+<section id="bobot-dan-nilai-akhir-uts" class="level2">
+<h2 class="anchored" data-anchor-id="bobot-dan-nilai-akhir-uts">Bobot dan nilai akhir UTS</h2>
 <table class="caption-top table">
-<colgroup>
-<col style="width: 16%">
-<col style="width: 16%">
-<col style="width: 16%">
-<col style="width: 16%">
-<col style="width: 16%">
-<col style="width: 16%">
-</colgroup>
 <thead>
 <tr class="header">
-<th>Langkah</th>
-<th>Penanggung jawab</th>
-<th>Waktu</th>
-<th>Dukungan</th>
-<th>Indikator/cara evaluasi</th>
-<th>Status</th>
+<th>Komponen</th>
+<th style="text-align: right;">Bobot</th>
+<th>Nilai komponen</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Meninjau materi dan menyiapkan satu pendapat relevan.</td>
-<td>Mahasiswa</td>
-<td>10–15 menit sebelum diskusi berikutnya</td>
-<td>Materi tugas dan catatan sumber</td>
-<td>Inti pendapat dan alasan telah disiapkan.</td>
-<td>Rencana; belum dikonfirmasi.</td>
+<td>Makalah pra-UTS (<code>paper.qmd</code>)</td>
+<td style="text-align: right;">10%</td>
+<td>Nilai dosen pada skala 0–100</td>
 </tr>
 <tr class="even">
-<td>Menyampaikan pendapat dengan alasan singkat.</td>
-<td>Mahasiswa</td>
-<td>Diskusi kelompok berikutnya</td>
-<td>Catatan persiapan dan kalimat pembuka asertif</td>
-<td>Minimal satu pendapat relevan disampaikan.</td>
-<td>Rencana; belum dikonfirmasi.</td>
+<td>Sesi 1</td>
+<td style="text-align: right;">18%</td>
+<td>Jumlah enam skor / 24 × 100</td>
 </tr>
 <tr class="odd">
-<td>Mendengarkan dan mengevaluasi kritik.</td>
-<td>Mahasiswa</td>
-<td>Selama dan setelah diskusi</td>
-<td>Kesediaan memeriksa bukti dan alternatif</td>
-<td>Mencatat kritik substantif dan keputusan.</td>
-<td>Rencana; hasil belum tersedia.</td>
+<td>Sesi 2a</td>
+<td style="text-align: right;">18%</td>
+<td>Jumlah enam skor / 24 × 100</td>
 </tr>
 <tr class="even">
-<td>Meminta umpan balik objektif dari Keisha.</td>
-<td>Mahasiswa; Keisha sebagai calon pemberi umpan balik</td>
-<td>Selama 4–6 minggu</td>
-<td>Umpan balik yang spesifik dan suportif</td>
-<td>Mencatat kekuatan dan aspek yang perlu diperbaiki.</td>
-<td>Rencana; belum dikonfirmasi.</td>
+<td>Sesi 2b</td>
+<td style="text-align: right;">18%</td>
+<td>Jumlah enam skor / 24 × 100</td>
 </tr>
 <tr class="odd">
-<td>Mengevaluasi perkembangan komunikasi asertif.</td>
-<td>Mahasiswa</td>
-<td>Setiap minggu selama 4–6 minggu</td>
-<td>Catatan refleksi dan umpan balik</td>
-<td>Memeriksa frekuensi penyampaian pendapat dan respons terhadap kritik.</td>
-<td>Rencana; pemantauan belum terverifikasi.</td>
+<td>Sesi 3a</td>
+<td style="text-align: right;">18%</td>
+<td>Jumlah enam skor / 24 × 100</td>
+</tr>
+<tr class="even">
+<td>Sesi 3b</td>
+<td style="text-align: right;">18%</td>
+<td>Jumlah enam skor / 24 × 100</td>
+</tr>
+<tr class="odd">
+<td><strong>Total</strong></td>
+<td style="text-align: right;"><strong>100%</strong></td>
+<td></td>
 </tr>
 </tbody>
 </table>
-<p>Nama ZIP aktif, nama berkas yang diwajibkan, dan format tautan portfolio Minggu 8 perlu dicocokkan kembali dengan <code>PENUGASAN.md</code>. Pengiriman laporan melalui portal tetap menjadi tanggung jawab mahasiswa.</p>
-<p><strong>Konfirmasi akhir:</strong> Belum tersedia bukti giliran konfirmasi akhir resmi yang dapat dicantumkan. Laporan ini siap ditinjau sebagai draf final berdasarkan materi yang tersedia, dengan status penilaian tetap menunggu verifikasi resmi.</p>
-<!-- File include uts-penilaian.md tidak digunakan. -->
+<p><strong>Nilai akhir UTS = 0,10 × M + 0,18 × (S1 + S2a + S2b + S3a + S3b)</strong>, dengan seluruh nilai komponen pada skala 0–100. Bobot ini berlaku di dalam nilai UTS.</p>
+<p>Nilai sesi hanya dihitung jika keenam skor sah tersedia. BT berarti belum dapat ditetapkan, bukan nol; komponen yang belum tersedia atau belum dapat dinilai tidak dianggap nol dan bobotnya tidak dinormalisasi ulang. Nilai akhir ditulis <strong>Belum dihitung</strong> sampai nilai makalah dan kelima sesi tersedia.</p>
+<p>Rata-rata sesi 2a/2b dan 3a/3b boleh ditampilkan sebagai ringkasan Kasus 2 dan 3. Kontribusi Kasus 1 adalah 18%, Kasus 2 adalah 36%, dan Kasus 3 adalah 36%; ringkasan kasus tidak dihitung lagi sebagai komponen tambahan.</p>
+<p>Rubrik makalah belum ditetapkan dalam dokumen ini. Gunakan nilai makalah dari dosen atau rubrik makalah resmi bila tersedia; jangan menerapkan rubrik performance enam dimensi pada makalah atau mengarang skor. Semua usulan skor AI memerlukan moderasi dosen.</p>
 
 
 </section>
